@@ -9,11 +9,11 @@
  "organizerUrl": "https://udx-akibaspace.jp/",
  "bizintokyoSlug": "akihabara_udx",
  "accessSummary": "秋葉原駅（JR）電気街口 徒歩2分／秋葉原駅（つくばエクスプレス）A1出口 徒歩3分／秋葉原駅（日比谷線）徒歩4分／末広町駅（銀座線）1番出口 徒歩3分",
- "notice": "2026年11月19日（木）から施設名称が変わる（アキバ・スクエア→UDXスクエアホール、UDXシアター→UDXシアターホール、UDXギャラリー→UDXギャラリーホール、4FのUDXギャラリーネクスト→UDXカンファレンス。6FのUDXカンファレンスは変更なし。施設の総称は「UDXホール＆カンファレンス」）",
+ "notice": "2026年11月19日（木）に施設名称が変わった（アキバ・スクエア→UDXスクエアホール、UDXシアター→UDXシアターホール、UDXギャラリー→UDXギャラリーホール、4FのUDXギャラリーネクスト→UDXカンファレンス。6FのUDXカンファレンスは変更なし。施設の総称は「UDX AKIHABARA SPACE」から「UDXホール＆カンファレンス」に変わった）",
  "hours": "全施設24時間利用可（メンテナンスやビル休館日は貸出できない場合がある）。ビルの閉館時間は平日7:00〜22:00、土日祝7:00〜18:00で、それ以降の退館は時間外通路から（退館後の再入館は不可）",
  "rooms": [
   {
-   "name": "6F UDXカンファレンス A+B+C",
+   "name": "6F UDXカンファレンス6F 601+602+603",
    "areaM2": 353,
    "ceilingM": 2.85,
    "theater": 216,
@@ -24,7 +24,7 @@
    "note": "スクールは2名掛け。ロの字 80席、島型 168席（6名28島）。A 122㎡＋B 127㎡＋C 104㎡。最低利用3時間"
   },
   {
-   "name": "6F UDXカンファレンス A+B",
+   "name": "6F UDXカンファレンス6F 601+602",
    "areaM2": 249,
    "ceilingM": 2.85,
    "theater": 132,
@@ -35,7 +35,7 @@
    "note": "スクールは2名掛け。ロの字 64席、島型 96席（6名16島）。A 122㎡＋B 127㎡。最低利用3時間"
   },
   {
-   "name": "6F UDXカンファレンス D・E・F（各）",
+   "name": "6F UDXカンファレンス6F 604・605・606（各）",
    "areaM2": 120,
    "ceilingM": 2.85,
    "theater": 60,
@@ -46,7 +46,7 @@
    "note": "スクールは2名掛け。ロの字 36席、島型 36席（6名6島）。最低利用3時間"
   },
   {
-   "name": "6F UDXカンファレンス 控室",
+   "name": "6F UDXカンファレンス6F 控室",
    "areaM2": 7.7,
    "ceilingM": null,
    "theater": null,
@@ -57,7 +57,7 @@
    "note": "最大6名。椅子・テーブル・ハンガーラック。9:00-18:00 12,650円／3時間 4,950円／5時間 7,700円（税込）。単体利用はできない"
   },
   {
-   "name": "4F UDXギャラリー イベントホールL",
+   "name": "4F UDXギャラリーホール（旧UDXギャラリー）Hall A+B+C",
    "areaM2": 725,
    "ceilingM": 3.9,
    "theater": 288,
@@ -65,10 +65,10 @@
    "ushape": 90,
    "standing": 420,
    "banquet": null,
-   "note": "スクールは3名掛け。ロの字 102席、島型 324席（9名36島）。椅子は最大400席まで貸出可。ホール560㎡＋ホワイエ165㎡（料金表）。L字型の会場を可動壁で2部屋に分けられ、N+SとE+Wの2通りがある。最低利用5時間"
+   "note": "スクールは3名掛け。ロの字 102席、島型 324席（9名36島）。椅子は最大400席まで貸出可。ホール560㎡＋ホワイエ165㎡（料金表）。L字型の会場を可動壁で2部屋に分けられ、Hall A / B+C と Hall A+B / C の2通りがある。最低利用5時間"
   },
   {
-   "name": "4F UDXギャラリー イベントホールE",
+   "name": "4F UDXギャラリーホール Hall A+B",
    "areaM2": 410,
    "ceilingM": 3.9,
    "theater": 288,
@@ -79,7 +79,7 @@
    "note": "スクールは3名掛け。ロの字 102席、島型 216席（9名24島）。最低利用5時間。隣の部屋を他社が使うとお互いの音が聞こえる場合がある"
   },
   {
-   "name": "4F UDXギャラリー イベントホールW",
+   "name": "4F UDXギャラリーホール Hall C",
    "areaM2": 150,
    "ceilingM": 3.9,
    "theater": 108,
@@ -90,7 +90,7 @@
    "note": "スクールは3名掛け。ロの字 54席、島型 81席（9名9島）。最低利用5時間。隣の部屋を他社が使うとお互いの音が聞こえる場合がある"
   },
   {
-   "name": "4F UDXギャラリー イベントホールN",
+   "name": "4F UDXギャラリーホール Hall A",
    "areaM2": 270,
    "ceilingM": 3.9,
    "theater": 192,
@@ -101,7 +101,7 @@
    "note": "スクールは3名掛け。ロの字 72席、島型 135席（9名15島）。最低利用5時間。隣の部屋を他社が使うとお互いの音が聞こえる場合がある"
   },
   {
-   "name": "4F UDXギャラリー イベントホールS",
+   "name": "4F UDXギャラリーホール Hall B+C",
    "areaM2": 290,
    "ceilingM": 3.9,
    "theater": 240,
@@ -112,7 +112,7 @@
    "note": "スクールは3名掛け。ロの字 90席、島型 189席（9名21島）。最低利用5時間。隣の部屋を他社が使うとお互いの音が聞こえる場合がある"
   },
   {
-   "name": "4F UDXギャラリー 控室1（ホールL・S・W用）",
+   "name": "4F UDXギャラリーホール 控室1",
    "areaM2": 13,
    "ceilingM": 2.7,
    "theater": null,
@@ -123,7 +123,7 @@
    "note": "最大12名。椅子・テーブル・ハンガーラック。単体利用はできない。他社が同時に使う場合は会場に相談"
   },
   {
-   "name": "4F UDXギャラリー 控室2（ホールL・N・E用）",
+   "name": "4F UDXギャラリーホール 控室2",
    "areaM2": 13,
    "ceilingM": 3.9,
    "theater": null,
@@ -131,10 +131,10 @@
    "ushape": null,
    "standing": null,
    "banquet": null,
-   "note": "最大9名（料金表 2026年10月現在）。会場ページは天高2.7m・最大12名と表記。窓際で外気温の影響を受けやすい。単体利用はできない。他社が同時に使う場合は会場に相談"
+   "note": "最大9名（料金表 2026年11月現在）。会場ページは天高2.7m・最大12名と表記。窓際で外気温の影響を受けやすい。単体利用はできない。他社が同時に使う場合は会場に相談"
   },
   {
-   "name": "4F UDXギャラリー クローク",
+   "name": "4F UDXギャラリーホール クローク",
    "areaM2": null,
    "ceilingM": null,
    "theater": null,
@@ -142,10 +142,10 @@
    "ushape": null,
    "standing": null,
    "banquet": null,
-   "note": "上着・荷物置き場。単体利用はできない（ホールL・N・Eのページ）"
+   "note": "上着・荷物置き場。単体利用はできない（Hall A+B+Cのページ）"
   },
   {
-   "name": "4F UDXギャラリーネクスト カンファレンスNEXT1",
+   "name": "4F UDXカンファレンス4F（旧UDXギャラリーネクスト）401",
    "areaM2": 215,
    "ceilingM": "3.6-4.0",
    "theater": 180,
@@ -156,7 +156,7 @@
    "note": "スクールは3名掛け。ロの字 72席、島型 135席（9名15島）。天高は料金表が前方3.6m・後方4.0m、会場ページは4.0m。最低利用3時間"
   },
   {
-   "name": "4F UDXギャラリーネクスト カンファレンスNEXT2",
+   "name": "4F UDXカンファレンス4F 402",
    "areaM2": 140,
    "ceilingM": 4.0,
    "theater": 120,
@@ -167,7 +167,7 @@
    "note": "スクールは3名掛け。ロの字 54席、島型 81席（9名9島）。最低利用3時間"
   },
   {
-   "name": "4F UDXギャラリーネクスト カンファレンスNEXT3",
+   "name": "4F UDXカンファレンス4F 403",
    "areaM2": 140,
    "ceilingM": 4.0,
    "theater": 80,
@@ -178,7 +178,7 @@
    "note": "スクールは2名掛け。ロの字 40席、島型 54席（6名9島）。最低利用3時間"
   },
   {
-   "name": "4F UDXシアター",
+   "name": "4F UDXシアターホール（旧UDXシアター）",
    "areaM2": 190,
    "ceilingM": 7.0,
    "theater": 172,
@@ -189,7 +189,7 @@
    "note": "固定席172席（全席に可動テーブル）＋車いすスペース2席。最低利用5時間"
   },
   {
-   "name": "4F UDXシアター ロビー",
+   "name": "4F UDXシアターホール ロビー",
    "areaM2": 60,
    "ceilingM": 4.2,
    "theater": null,
@@ -200,7 +200,7 @@
    "note": "受付カウンター付き（受付用）"
   },
   {
-   "name": "4F UDXシアター 控室",
+   "name": "4F UDXシアターホール 控室",
    "areaM2": 7.5,
    "ceilingM": null,
    "theater": null,
@@ -211,7 +211,7 @@
    "note": "最大6名"
   },
   {
-   "name": "2F アキバ・スクエア 屋内スペース",
+   "name": "2F UDXスクエアホール（旧アキバ・スクエア）屋内スペース",
    "areaM2": 1010,
    "ceilingM": "3.0-7.8",
    "theater": 600,
@@ -219,10 +219,10 @@
    "ushape": null,
    "standing": 700,
    "banquet": null,
-   "note": "高天井7.8m・低天井3.0m。スタンディングは最大800名。料金表ではスクール200-300、シアター400-600、立食700、スタンディング700-800（ステージの構成・レイアウトによる）。標準レイアウトでは机・椅子の配置なし（レスト用テーブル・スタッキングチェアの貸出あり）。最低利用8時間"
+   "note": "高天井7.8m・低天井3.0m。スタンディングは最大800名。料金表ではスクール200-300、シアター400-600、立食700、スタンディング700-800（ステージの構成・レイアウトによる）。備品はレスト用テーブル、レスト用スタッキングチェア。最低利用8時間"
   },
   {
-   "name": "2F アキバ・スクエア オープンスペース",
+   "name": "2F UDXスクエアホール オープンスペース",
    "areaM2": 280,
    "ceilingM": "8.2-14.1",
    "theater": null,
@@ -230,10 +230,10 @@
    "ushape": null,
    "standing": 280,
    "banquet": null,
-   "note": "スタンディング280名。全面・半面の料金設定あり。最低利用8時間。アキバ・スクエアの紹介文は屋外スペース280㎡（合計1,290㎡）、トップページの紹介文は260㎡（合計1,270㎡）と表記"
+   "note": "スタンディング280名。全面・半面の料金設定あり。最低利用8時間。UDXスクエアホールの紹介文は屋外スペース280㎡（合計1,290㎡）、トップページの紹介文は260㎡（合計1,270㎡）と表記"
   },
   {
-   "name": "2F アキバ・スクエア 控室",
+   "name": "2F UDXスクエアホール 控室",
    "areaM2": 25,
    "ceilingM": null,
    "theater": null,
@@ -273,7 +273,7 @@
  ],
  "ops": {
   "prevDaySetup": {
-   "text": "ギャラリーには準備日料金（9:00-20:00、税込）が設定されていて、ホールL 524,700円、E 419,100円、W 157,300円、N 261,800円、S 319,000円。アキバ・スクエアには準備・撤去料金があり、屋内スペースは平日が全日（9:00-22:00）385,000円・午前（9:00-17:00）277,200円・午後（13:00-22:00）308,000円、土日祝が全日550,000円・午前396,000円・午後440,000円、オープンスペースは全面の全日220,000円・半面の全日110,000円（税込）。利用時間には準備・後片づけの時間がすべて含まれ、荷物の発送・受け取りは利用時間内に限られる。時間外の利用は事前に担当者との打合せが必要。（出典：利用料金一覧表 2026年10月現在、利用規約 2026年8月24日現在、各会場ページ）",
+   "text": "UDXギャラリーホールには準備日料金（9:00-20:00、税込）が設定されていて、Hall A+B+C 524,700円、A+B 419,100円、C 157,300円、A 261,800円、B+C 319,000円。UDXスクエアホールには準備・撤去料金があり、屋内スペースは平日が全日（9:00-22:00）385,000円・午前（9:00-17:00）277,200円・午後（13:00-22:00）308,000円、土日祝が全日550,000円・午前396,000円・午後440,000円、オープンスペースは全面の全日220,000円・半面の全日110,000円（税込）。利用時間には準備・後片づけの時間がすべて含まれ、荷物の発送・受け取りは利用時間内に限られる。時間外の利用は事前に担当者との打合せが必要。（出典：料金表 2026年11月現在、利用規約 2026年8月24日現在、各会場ページ）",
    "source": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/cmn/facility/pdf/facility_price_list.pdf"
   },
   "loadingHours": {
@@ -289,7 +289,7 @@
    "source": "https://udx.jp/access/"
   },
   "waitingRooms": {
-   "text": "カンファレンスは控室1室（7.7㎡・最大6名、椅子・テーブル・ハンガーラック。9:00-18:00 12,650円、3時間 4,950円、5時間 7,700円〈税込〉）。ギャラリーは控室2室（各13㎡。控室1はホールL・S・W用、控室2はホールL・N・E用）とクローク。シアターは4F控室（7.5㎡・最大6名）と、受付カウンター付きのロビー（約60㎡）。アキバ・スクエアは控室（25㎡・最大15名）で、27,500円（税込）はオープンスペースのみ利用の場合に発生する。カンファレンスとギャラリーの控室は単体利用ができない。（出典：利用料金一覧表 2026年10月現在、各会場ページ）",
+   "text": "UDXカンファレンス6Fは控室1室（7.7㎡・最大6名、椅子・テーブル・ハンガーラック。9:00-18:00 12,650円、3時間 4,950円、5時間 7,700円〈税込〉）。UDXギャラリーホールは控室2室（各13㎡）とクローク。UDXシアターホールは4F控室（7.5㎡・最大6名）と、受付カウンター付きのロビー（約60㎡）。UDXスクエアホールは控室（25㎡・最大15名）で、27,500円（税込）はオープンスペースのみ利用の場合に発生する。UDXカンファレンス6FとUDXギャラリーホールの控室は単体利用ができない。（出典：料金表 2026年11月現在、各会場ページ）",
    "source": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/cmn/facility/pdf/facility_price_list.pdf"
   },
   "catering": {
@@ -303,36 +303,36 @@
  },
  "documents": [
   {
-   "title": "利用料金一覧表（2026年10月現在）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/cmn/facility/pdf/facility_price_list.pdf"
+   "title": "料金表（2026年11月現在）",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/cmn/facility/pdf/facility_price_list.pdf"
   },
   {
-   "title": "利用規約（2026年8月24日現在）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/1_application_form/udx_kiyaku.pdf"
+   "title": "利用規約",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/application/udx_kiyaku.pdf"
   },
   {
-   "title": "搬入出案内（2020年10月）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/6_logistics/udx_loading_unloading_information_202010.pdf"
+   "title": "搬入出案内",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/logistics/udx_loading_unloading_guide.pdf"
   },
   {
-   "title": "時間外導線案内（UDXカンファレンス）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/2_guide/1_conference/udx_out-of-hours_route_information.pdf"
+   "title": "時間外導線案内",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/guide/udx_after_hours_route.pdf"
   },
   {
-   "title": "案内表記設置場所（UDXカンファレンス）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/2_guide/1_conference/udx_information_sign_installation_location.pdf"
+   "title": "案内表記設置場所",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/guide/udx_signage_locations.pdf"
   },
   {
-   "title": "席番号（UDXシアター）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/2_guide/2_theater/theater_seat_numbers.pdf"
+   "title": "席番号（UDXシアターホール）",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/guide/theater/theater_seat_numbers.pdf"
   },
   {
-   "title": "全施設ネット環境一覧表（2026年8月時点）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/3_facility_information/udx_internet.pdf"
+   "title": "全施設ネット環境一覧表",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/facility/udx_internet.pdf"
   },
   {
-   "title": "その他有料備品リスト UDXカンファレンス（2026年6月現在）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/3_facility_information/1_conference/equipment_list_conference.pdf"
+   "title": "備品リスト（UDXカンファレンス6F）",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/facility/c6f/c6f_equipment_list.pdf"
   },
   {
    "title": "会場レイアウト図面 A+B+C",
@@ -347,64 +347,64 @@
    "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/3_facility_information/1_conference/layout_def.pdf"
   },
   {
-   "title": "その他有料備品リスト UDXギャラリー（2026年9月現在）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/3_facility_information/2_gallery/equipment_list_gallery.pdf"
+   "title": "備品リスト（UDXギャラリーホール）",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/facility/gallery/gallery_equipment_list.pdf"
   },
   {
-   "title": "会場レイアウト図面 UDXギャラリー",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/3_facility_information/2_gallery/layout_gallery.pdf"
+   "title": "会場レイアウト図面（UDXギャラリーホール）",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/facility/gallery/gallery_layout.pdf"
   },
   {
-   "title": "その他有料備品リスト UDXギャラリーネクスト（2026年9月現在）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/3_facility_information/3_next/equipment_list_gallery-n.pdf"
+   "title": "備品リスト（UDXカンファレンス4F）",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/facility/c4f/c4f_equipment_list.pdf"
   },
   {
-   "title": "会場レイアウト図面 UDXギャラリーネクスト",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/3_facility_information/3_next/layout_next.pdf"
+   "title": "会場レイアウト図面（UDXカンファレンス4F）",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/facility/c4f/c4f_layout.pdf"
   },
   {
-   "title": "その他有料備品リスト UDXシアター（2026年4月現在）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/3_facility_information/4_theater/equipment_list_theater.pdf"
+   "title": "備品リスト（UDXシアターホール）",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/facility/theater/theater_equipment_list.pdf"
   },
   {
-   "title": "その他有料備品リスト アキバ・スクエア（2026年4月現在）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/3_facility_information/5_akibasquare/equipment_list_akibasquare.pdf"
+   "title": "備品リスト（UDXスクエアホール）",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/facility/akibasquare/square_equipment_list.pdf"
   },
   {
-   "title": "アキバ・スクエア 会場全体図",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/3_facility_information/5_akibasquare/akibasquare_zentaizu_201610.pdf"
+   "title": "UDXスクエアホール 会場全体図",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/facility/akibasquare/square_zentai.pdf"
   },
   {
-   "title": "アキバ・スクエア 会場設備図",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/3_facility_information/5_akibasquare/akibasquare_setsubi.pdf"
+   "title": "UDXスクエアホール 会場設備図",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/facility/akibasquare/square_setsubi.pdf"
   },
   {
-   "title": "アキバ・スクエア 会場展開図",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/3_facility_information/5_akibasquare/akibasquare_tenkai.pdf"
+   "title": "UDXスクエアホール 会場展開図",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/facility/akibasquare/square_tenkai.pdf"
   },
   {
-   "title": "アキバ・スクエア 会場平面非常設備",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/3_facility_information/5_akibasquare/akibasquare_hijou.pdf"
+   "title": "UDXスクエアホール 会場平面非常設備",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/facility/akibasquare/square_hijou.pdf"
   },
   {
-   "title": "アキバ・スクエア 会場照明平面配置図",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/3_facility_information/5_akibasquare/akibasquare_shoumei.pdf"
+   "title": "UDXスクエアホール 会場照明平面配置図",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/facility/akibasquare/square_shoumei.pdf"
   },
   {
-   "title": "フロアマップ UDX全施設（2024年10月29日）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/4_floormap/floormap_udx_all_facilities_20241029.pdf"
+   "title": "フロアマップ（UDX全施設）",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/floormap/other/floormap_udx_all_facilities.pdf"
   },
   {
    "title": "秋葉原UDXまでの道案内（4F）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/4_floormap/access_to_udx_4f.pdf"
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/floormap/other/udx_access_4f.pdf"
   },
   {
-   "title": "地下パーキングマップ（2024年12月）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/4_floormap/underground_parking_map_udx_2412.pdf"
+   "title": "地下パーキングマップ",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/floormap/other/underground_parking_map.pdf"
   },
   {
-   "title": "フロアマップ UDXカンファレンス（2023年12月2日）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/4_floormap/1_conference/floormap_conference_20231202.pdf"
+   "title": "フロアマップ（UDXカンファレンス6F）",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/floormap/c6f/c6f_floormap.pdf"
   },
   {
    "title": "館内フロアマップ（UDXカンファレンス）",
@@ -412,103 +412,103 @@
   },
   {
    "title": "秋葉原UDXまでの道案内（6F）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/4_floormap/1_conference/access_to_conference.pdf"
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/floormap/other/udx_access_6f.pdf"
   },
   {
-   "title": "フロアマップ UDXギャラリー（2023年12月2日）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/4_floormap/2_gallery/floormap_gallery_20231202.pdf"
+   "title": "フロアマップ（UDXギャラリーホール）",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/floormap/gallery/gallery_floormap.pdf"
   },
   {
-   "title": "フロアマップ UDXギャラリーネクスト（2023年12月2日）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/4_floormap/3_next/floormap_next_20231202.pdf"
+   "title": "フロアマップ（UDXカンファレンス4F）",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/floormap/c4f/c4f_floormap.pdf"
   },
   {
-   "title": "フロアマップ UDXシアター（2023年12月2日）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/4_floormap/4_theater/floormap_theater_20231202.pdf"
+   "title": "フロアマップ（UDXシアターホール）",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/floormap/theater/theater_floormap.pdf"
   },
   {
-   "title": "フロアマップ アキバ・スクエア（2023年12月2日）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/4_floormap/5_akibasquare/floormap_akibasquare_20231202.pdf"
+   "title": "フロアマップ（UDXスクエアホール）",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/floormap/akibasquare/square_floormap.pdf"
   },
   {
-   "title": "全施設フロアマップ（デイ・ナイト運営）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/cmn/facility/pdf/facilitiy_floormap.pdf"
+   "title": "全施設フロアマップ",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/cmn/facility/pdf/facilitiy_floormap.pdf"
   },
   {
-   "title": "UDXカンファレンス スケール図",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/5_equipment/1_conference/conference_a-f_scale.pdf"
+   "title": "UDXカンファレンス6F スケール図",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/equipment/c6f/c6f_scale.pdf"
   },
   {
-   "title": "UDXカンファレンス 電源図・ピクチャーレール・ネットワーク（2025年2月）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/5_equipment/1_conference/conference_a-f_dengen_picturerail_network_2502.pdf"
+   "title": "UDXカンファレンス6F 電源図・ピクチャーレール・ネットワーク",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/equipment/c6f/c6f_dengen_picturerail_network.pdf"
   },
   {
-   "title": "UDXカンファレンス 白図（ABC）",
+   "title": "UDXカンファレンス6F 白図（ABC）",
    "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/5_equipment/1_conference/conference_abc_hakuzu.pdf"
   },
   {
-   "title": "UDXカンファレンス 白図（DEF）",
+   "title": "UDXカンファレンス6F 白図（DEF）",
    "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/5_equipment/1_conference/conference_def_hakuzu.pdf"
   },
   {
-   "title": "UDXギャラリー スケール図",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/5_equipment/2_gallery/gallery_scale.pdf"
+   "title": "UDXギャラリーホール スケール図",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/equipment/gallery/gallery_scale.pdf"
   },
   {
-   "title": "UDXギャラリー 電源図・ネットワーク",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/5_equipment/2_gallery/gallery_dengen_network.pdf"
+   "title": "UDXギャラリーホール 電源図・ネットワーク",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/equipment/gallery/gallery_dengen_network.pdf"
   },
   {
-   "title": "UDXギャラリー 白図",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/5_equipment/2_gallery/gallery_hakuzu.pdf"
+   "title": "UDXギャラリーホール 白図",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/equipment/gallery/gallery_hakuzu.pdf"
   },
   {
-   "title": "UDXギャラリー 仮設分電盤",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/5_equipment/2_gallery/gallery_bundenban.pdf"
+   "title": "UDXギャラリーホール 仮設分電盤",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/equipment/gallery/gallery_bundenban.pdf"
   },
   {
-   "title": "UDXギャラリー バトン図・ピクチャーレール",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/5_equipment/2_gallery/gallery_baton_picturerail.pdf"
+   "title": "UDXギャラリーホール バトン図・ピクチャーレール",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/equipment/gallery/gallery_baton_picturerail.pdf"
   },
   {
-   "title": "UDXギャラリーネクスト スケール図",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/5_equipment/3_next/next_scale.pdf"
+   "title": "UDXカンファレンス4F スケール図",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/equipment/c4f/c4f_scale.pdf"
   },
   {
-   "title": "UDXギャラリーネクスト 電源図（2025年2月）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/5_equipment/3_next/next_dengen_2502.pdf"
+   "title": "UDXカンファレンス4F 電源図",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/equipment/c4f/c4f_dengen.pdf"
   },
   {
-   "title": "UDXギャラリーネクスト ピクチャーレール・ネットワーク・その他",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/5_equipment/3_next/next_picturerail_network_other.pdf"
+   "title": "UDXカンファレンス4F ピクチャーレール・ネットワーク・その他",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/equipment/c4f/c4f_picturerail_network_other.pdf"
   },
   {
-   "title": "UDXギャラリーネクスト 白図",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/5_equipment/3_next/next_hakuzu.pdf"
+   "title": "UDXカンファレンス4F 白図",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/equipment/c4f/c4f_hakuzu.pdf"
   },
   {
-   "title": "UDXシアター スケール図",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/5_equipment/4_theater/theater_scale_911.pdf"
+   "title": "UDXシアターホール スケール図",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/equipment/theater/theater_scale.pdf"
   },
   {
-   "title": "UDXシアター 電源図・ネットワーク",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/5_equipment/4_theater/theater_dengen_network.pdf"
+   "title": "UDXシアターホール 電源図・ネットワーク",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/equipment/theater/theater_dengen_network.pdf"
   },
   {
-   "title": "UDXシアター 断面図",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/5_equipment/4_theater/theater_danmen.pdf"
+   "title": "UDXシアターホール 断面図",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/equipment/theater/theater_danmen.pdf"
   },
   {
-   "title": "UDX広場 運営マニュアル（2024年11月）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/akibasquare/UDX_hiroba_manual_202411.pdf"
+   "title": "UDX広場 運営マニュアル",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/akibasquare/udx_hiroba_manual.pdf"
   },
   {
-   "title": "UDXパーキングについて（2026年6月）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/udxparking.pdf"
+   "title": "UDXパーキングについて",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/access/udxparking.pdf"
   },
   {
-   "title": "アクセスマップ（2026年6月）",
-   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa/assets/pdf/accessmap.pdf"
+   "title": "アクセスマップ",
+   "url": "https://udx-akibaspace.jp/udxa/wp-content/themes/udxa2026/assets/pdf/access/udx_accessmap.pdf"
   },
   {
    "title": "資料ダウンロード（公式一覧）",
