@@ -68,7 +68,7 @@ For Sanbo Hamamatsucho, the official materials do not say how the chairs are set
 
 For the B1F HALL at Bellesalle Shiodome, the figure of 1,260 is from the venue page on the official website. The facility list page on the same website gives a maximum of 1,036 seats in theater style.
 
-For directions to Bellesalle Shibakoen, the venue page on the official website says "directly connected to Shibakoen Station Exit A1b", while the facility list page says "1 min walk from Shibakoen Station Exit A1". The website also says the new entrance on the site with a direct connection is "scheduled for completion in August 2026".
+For directions to Bellesalle Shibakoen, the venue page on the official website says "directly connected to Shibakoen Station Exit A1b" in its access section and "1 min walk from Shibakoen Station" in its features section.
 
 Bellesalle Shiodome and Bellesalle Tokyo Shiodome Conference Center are two different venues in different locations. Tokyo Prince Hotel and Prince Park Tower Tokyo are also two different hotels.
 

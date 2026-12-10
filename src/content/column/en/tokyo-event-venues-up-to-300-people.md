@@ -188,7 +188,7 @@ https://bizintokyo.com/en/venues/taito-millennium-hall/
 
 - Largest room: Millennium Hall
 - Capacity: 300 fixed seats
-- Note: closed for renovation until November 14, 2026 (per Taito City)
+- Note: closed for renovation, then reopened on November 15, 2026 (per Taito City)
 - Nearest station: about 8 minutes' walk from Iriya Station Exit 1 (Hibiya Line); about 8 minutes' walk from Asakusa Station Exit A2 (Tsukuba Express)
 
 ---

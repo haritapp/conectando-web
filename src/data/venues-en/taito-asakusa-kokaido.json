@@ -4,7 +4,7 @@
  "address": "Tokyo 111-0032 1-38-6 Asakusa, Taito-ku, Tokyo",
  "accessSummary": "Tokyo Metro Ginza Line Asakusa Station Exits 1 and 3: 5 min walk / Tsukuba Express Asakusa Station Exit A1: 3 min walk / Toei Asakusa Line Asakusa Station Exit A4: 7 min walk / Tobu Railway Asakusa Station North Exit: 5 min walk",
  "hours": "Hall and meeting room hours are 9:00-21:00 (morning 9:00-11:30 / afternoon 12:30-16:00 / evening 17:00-21:00; includes setup and cleanup). Counter and telephone reception 9:00-17:00. The only closures are the year-end and New Year period (December 29 to January 3) and closures for maintenance inspection",
- "notice": "Closed on Monday, November 9, 2026 for in-building equipment inspection (telephone, email and counter service are also closed).",
+ "notice": null,
  "rooms": [
   {"name": "Hall", "note": "Seating: 1,070 seats (1F 545 seats / 469 seats when the temporary hanamichi walkway is used, 2F 336 seats, 3F 189 seats). Separately, wheelchair spaces for 4 seats. 458 seats when the orchestra pit is used (Stage Equipment / Fixtures List, as of January 4, 2022). The stage is about 18.2 m wide, 7.3 m high and 11 m deep. Standing is prohibited on the 2F and 3F; it is allowed on the 1F (jumping is not allowed)"},
   {"name": "Exhibition Hall (1F)", "note": "Waiting room: 2.1㎡. Used by the day (the facility usage fee page gives A 9:00-17:00 or B 10:00-18:00; the FAQ gives 10:00-18:00). Free of charge: 30 triple-panel exhibition panels and 10 freestanding exhibition panels, display tables, and 20 folding chairs. Spotlights are 50 yen per light (Meeting Sheet, September 2022)"},
@@ -41,7 +41,6 @@
   {"title": "Frequently Asked Questions (Meeting Rooms)"},
   {"title": "Frequently Asked Questions (Exhibition Hall, Parking, Loading Entrance)"},
   {"title": "Frequently Asked Questions (Parking)"},
-  {"title": "Notice of Closure on Monday, November 9 (October 28, 2026)"},
   {"title": "Document Downloads (official list)"},
   {"title": "Loading Area Layout (no version stated)"},
   {"title": "Asakusa Public Hall Floor Map, B1-5F (no version stated)"},

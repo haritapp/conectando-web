@@ -53,7 +53,7 @@ Journey times and fares change by time of day, so check each operator's official
 
 Capacities are the figures published on each venue's official website. The official sources are listed in each venue guide. Theater style (chairs only) holds the most people; layouts with desks or food hold fewer.
 
-Taito Millennium Hall (Taito Lifelong Learning Center) is closed for renovation until November 14, 2026 (according to Taito City).
+Taito Millennium Hall (Taito Lifelong Learning Center) was closed for renovation and reopened on November 15, 2026 (according to Taito City).
 
 For the Tokyo Metropolitan Industrial Trade Center Taito Building, the figure of 600 does not say which layout it is for.
 

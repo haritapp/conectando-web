@@ -53,7 +53,7 @@ keywords: ["神田 イベント会場", "秋葉原 イベント会場", "飯田�
 | [一ツ橋ホール](https://bizintokyo.com/venues/nihon-kyoiku-kaikan-hall/) | 貸しホール | 一ツ橋ホール（日本教育会館）：802席（固定席が基本で、一部の列は動かせる席） | 「神保町駅」A1出口から徒歩3分 |
 | [ベルサール飯田橋ファースト](https://bizintokyo.com/venues/bellesalle-iidabashi-first/) | 貸しホール | HALL全体：シアター形式 712人 | 大江戸線「飯田橋駅」C3出口から徒歩3分／JR飯田橋駅 東口から徒歩5分 |
 | [御茶ノ水ソラシティ カンファレンスセンター](https://bizintokyo.com/venues/ochanomizu_solacity/) | 貸しホール | sola city Hall 全体：シアター形式 624人 | 千代田線「新御茶ノ水駅」B2出口から直結／JR御茶ノ水駅 聖橋口から徒歩1分 |
-| [秋葉原UDX](https://bizintokyo.com/venues/akihabara_udx/) | 貸しホール | アキバ・スクエア（屋内スペース）：シアター形式 600人／立食 700人 | JR秋葉原駅 電気街口から徒歩3分／銀座線「末広町駅」1番出口から徒歩3分 |
+| [秋葉原UDX](https://bizintokyo.com/venues/akihabara_udx/) | 貸しホール | UDXスクエアホール（旧アキバ・スクエア）屋内スペース：シアター形式 600人／立食 700人 | JR秋葉原駅 電気街口から徒歩3分／銀座線「末広町駅」1番出口から徒歩3分 |
 | [ベルサール神田](https://bizintokyo.com/venues/bellesalle-kanda/) | 貸しホール | 2F HALL全体：シアター形式 572人 | 「小川町駅」「新御茶ノ水駅」「淡路町駅」B6出口から徒歩2分 |
 | [ベルサール飯田橋駅前](https://bizintokyo.com/venues/bellesalle-iidabashi-ekimae/) | 貸しホール | HALL全体：シアター形式 540人 | 「飯田橋駅」A2出口から徒歩2分／JR飯田橋駅 東口から徒歩3分 |
 | [一橋講堂](https://bizintokyo.com/venues/hitotsubashi-hall/) | 貸しホール | 一橋講堂：521席（固定席。全席に引き出し式の机あり） | 「神保町駅」A8・A9出口から徒歩4分／東西線「竹橋駅」1b出口から徒歩4分 |

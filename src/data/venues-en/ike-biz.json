@@ -4,7 +4,7 @@
  "address": "Tokyo 171-0021 2-37-4 Nishi-Ikebukuro, Toshima-ku",
  "accessSummary": "Ikebukuro Station West Exit: about 10 min walk / about 7 min from the Metropolitan Gate (Metropolitan Exit)",
  "hours": "Usage hours are 9:00-21:30 (the front gate is open 8:45-21:45). Closed from December 29 to January 3 and on the last Monday of every month (the previous Monday if it is a holiday). Groups from outside the ward can also rent the facility if they register as a group in advance (ward groups can book first; for groups from outside the ward, booking opens at 10:00 on the 20th, three months before the month of use for meeting rooms and similar, and six months before for the multipurpose hall). Usage fees are doubled for events involving product sales or contracts, and for events charging an admission fee of 2,001 yen or more.",
- "notice": "The gymnasium is scheduled to be closed for renovation work from November 24, 2026, and is expected to reopen on March 11, 2027 (subject to change depending on the progress of the work). The multipurpose hall and meeting rooms are not affected.",
+ "notice": "The gymnasium has been closed for renovation work since November 24, 2026, and is expected to reopen on Thursday, March 11, 2027 (subject to change depending on the progress of the work). The multipurpose hall and meeting rooms are not affected.",
  "rooms": [
   {
    "name": "6F Multipurpose Hall",
@@ -48,7 +48,7 @@
   },
   {
    "name": "B2F Gymnasium",
-   "note": "Capacity 40. Food, drink and alcohol not allowed. Scheduled to close for renovation work from November 24, 2026."
+   "note": "Capacity 40. Food, drink and alcohol not allowed. Closed for renovation work since November 24, 2026 (expected to reopen on March 11, 2027)."
   }
  ],
  "ops": {

@@ -144,7 +144,7 @@ https://bizintokyo.com/venues/ariake-central-tower-hall-conference/
 
 https://bizintokyo.com/venues/akihabara_udx/
 
-- 一番大きい部屋：アキバ・スクエア（屋内スペース）
+- 一番大きい部屋：UDXスクエアホール（旧アキバ・スクエア）の屋内スペース
 - 椅子だけ：600人／立食：700人
 - 最寄り駅：JR秋葉原駅 電気街口 徒歩2分、銀座線「末広町駅」2番出口 徒歩3分
 

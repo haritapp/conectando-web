@@ -9,7 +9,7 @@
  "organizerUrl": "https://asakusa-koukaidou.net/home/how.html",
  "bizintokyoSlug": "asakusa-public-hall",
  "accessSummary": "地下鉄銀座線「浅草駅」1番・3番出口 徒歩5分／つくばエクスプレス「浅草駅」A1出口 徒歩3分／都営浅草線「浅草駅」A4出口 徒歩7分／東武鉄道「浅草駅」北口 徒歩5分",
- "notice": "2026年11月9日（月）は館内設備点検のため休館（電話・メール・窓口も休業）。",
+ "notice": null,
  "hours": "ホール・集会室の利用時間は9:00〜21:00（午前9:00〜11:30／午後12:30〜16:00／夜間17:00〜21:00。準備・撤収を含む）。窓口・電話受付は9:00〜17:00。休館日は年末年始（12月29日〜1月3日）と保守点検による休館のみ",
  "rooms": [
   {
@@ -221,10 +221,6 @@
   {
    "title": "よくあるご質問（駐車場）",
    "url": "https://asakusa-koukaidou.net/home/qa_parking.html"
-  },
-  {
-   "title": "11月9日（月）休館のお知らせ（2026年10月28日）",
-   "url": "https://asakusa-koukaidou.net/news/20261028-1/index.html"
   },
   {
    "title": "資料ダウンロード一覧",

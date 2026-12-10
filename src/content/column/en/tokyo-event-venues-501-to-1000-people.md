@@ -144,7 +144,7 @@ https://bizintokyo.com/en/venues/ariake-central-tower-hall-conference/
 
 https://bizintokyo.com/en/venues/akihabara_udx/
 
-- Largest room: Akiba Square (indoor space)
+- Largest room: UDX Square Hall (formerly Akiba Square), indoor space
 - Chairs only: 600 / Standing reception: 700
 - Nearest station: 2 minutes' walk from the Electric Town Exit of JR Akihabara Station; 3 minutes' walk from Suehirocho Station, Exit 2 (Ginza Line)
 
