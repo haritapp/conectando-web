@@ -453,17 +453,6 @@
     "verified": true,
     "source": "https://www.areamarker.com/lawson/info/381870",
     "note": "距離は公式の店舗位置で計算"
-   },
-   {
-    "name": "ファミリーマート 大宮桜木町一丁目店",
-    "brand": "ファミリーマート",
-    "distanceM": 108,
-    "walkMin": 2,
-    "hours": "24時間営業",
-    "address": "埼玉県さいたま市大宮区桜木町 1-8-3",
-    "verified": true,
-    "source": "https://store.family.co.jp/points/26141",
-    "note": "距離は公式の店舗位置で計算"
    }
   ],
   "copyshop": [
