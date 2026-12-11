@@ -211,17 +211,6 @@
     "verified": true,
     "source": "https://store.family.co.jp/points/18585",
     "note": "距離は公式の店舗位置で計算"
-   },
-   {
-    "name": "ファミリーマート 汐留シオサイト店",
-    "brand": "ファミリーマート",
-    "distanceM": 185,
-    "walkMin": 3,
-    "hours": "6:00-1:00",
-    "address": "東京都港区東新橋1丁目5番 25号地先",
-    "verified": true,
-    "source": "https://store.family.co.jp/points/59440",
-    "note": "距離は公式の店舗位置で計算"
    }
   ],
   "copyshop": [

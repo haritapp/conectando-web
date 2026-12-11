@@ -98,8 +98,7 @@
  ],
  "nearby": {
   "convenience": [
-   {"name": "7-Eleven Akihabara Fukoku Seimei Building", "hours": "Open 24 hours", "note": "The official name is \"Akihabara Fukoku Seimei Building\" (秋葉原フコク生命ビル). Distance is calculated from the address location."},
-   {"name": "FamilyMart Sotokanda 3-chome Higashi", "hours": "Open 24 hours", "note": "Distance is calculated from the address location."}
+   {"name": "7-Eleven Akihabara Fukoku Seimei Building", "hours": "Open 24 hours", "note": "The official name is \"Akihabara Fukoku Seimei Building\" (秋葉原フコク生命ビル). Distance is calculated from the address location."}
   ],
   "copyshop": [
    {"name": "Kinko's Akihabara", "hours": "Weekdays 9:00-19:00 / Sat, Sun & holidays 10:00-19:00 (reception until 30 min before closing)", "note": "Distance is calculated from the address location."},

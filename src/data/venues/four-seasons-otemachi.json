@@ -135,17 +135,6 @@
  "nearby": {
   "convenience": [
    {
-    "name": "ファミマ大手町パークビル店",
-    "brand": "ファミリーマート",
-    "distanceM": 106,
-    "walkMin": 2,
-    "hours": "7:00-23:00",
-    "address": "東京都千代田区大手町1丁目1-1",
-    "verified": true,
-    "source": "https://store.family.co.jp/points/23533",
-    "note": "距離は公式の店舗位置で計算"
-   },
-   {
     "name": "ナチュラルローソン 大手町西メトロピア店",
     "brand": "ナチュラルローソン",
     "distanceM": 129,

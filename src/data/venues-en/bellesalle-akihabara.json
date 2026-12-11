@@ -55,8 +55,7 @@
  "nearby": {
   "convenience": [
    {"name": "Lawson Sotokanda 3-chome", "hours": "Open 24 hours", "note": "Distance is calculated from the address location."},
-   {"name": "FamilyMart Sotokanda 1-chome", "hours": "Open 24 hours", "note": "Distance is calculated from the address location."},
-   {"name": "FamilyMart Sotokanda 3-chome Higashi", "hours": "Open 24 hours", "note": "Distance is calculated from the address location."}
+   {"name": "FamilyMart Sotokanda 1-chome", "hours": "Open 24 hours", "note": "Distance is calculated from the address location."}
   ],
   "copyshop": [
    {"name": "Accea Akihabara", "hours": "Weekdays, Sat, Sun & holidays 8:00-22:00", "note": "Distance is calculated from the address location."},
