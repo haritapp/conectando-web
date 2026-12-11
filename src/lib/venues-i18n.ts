@@ -247,7 +247,7 @@ export const UI = {
     relatedArea: (a: string) => `${a}のイベント会場（エリア別まとめ）`,
     mitsumoriHref: '/column/mitsumori/', mitsumoriTitle: '見積もり、金額だけ見ていませんか？比べる時に確認したいこと',
     bizintokyo: (n: string) => `参加者向け：${n}への行き方・近くのホテル（BizinTokyo）`,
-    bizintokyoBase: 'https://www.bizintokyo.com/venues/',
+    bizintokyoBase: 'https://bizintokyo.com/venues/',
     back: '← 会場リストに戻る',
     detailTitle: (n: string, info: DetailInfo) => {
       const parts = [info.cap ? '収容人数（キャパ）' : null, info.hasFee ? '料金' : null, info.hasLoad ? '搬入' : null].filter(Boolean);
@@ -273,7 +273,7 @@ export const UI = {
     sortNote: '並び順：最大収容人数の多い順', didYouMean: 'もしかして：',
     countSuffix: ' 会場', capLayout: (layout: string) => `（${layout}）`, specMax: '最大', specRoom: '一番広い部屋', specRooms: '部屋数',
     empty: '条件に合う会場がありません。条件をゆるめるか、下のボタンで条件をクリアしてください。',
-    noteHtml: '人数・広さは各会場の公式サイトの数字です。運営ルールは公式サイト・公式PDFに書かれているものだけを載せています。会場は順次追加しています。参加者向けのアクセス・ホテル情報は <a href="https://www.bizintokyo.com/" target="_blank" rel="noopener">BizinTokyo</a> にあります。',
+    noteHtml: '人数・広さは各会場の公式サイトの数字です。運営ルールは公式サイト・公式PDFに書かれているものだけを載せています。会場は順次追加しています。参加者向けのアクセス・ホテル情報は <a href="https://bizintokyo.com/" target="_blank" rel="noopener">BizinTokyo</a> にあります。',
   },
   en: {
     home: 'Home', homeHref: '/en/', crumbAria: 'Breadcrumb', listName: 'Venue list', listHref: '/en/venues/',
@@ -309,7 +309,7 @@ export const UI = {
     relatedArea: (a: string) => `Event venues in ${a} (area guide)`,
     mitsumoriHref: '/en/column/how-to-compare-event-quotes-in-tokyo/', mitsumoriTitle: 'How to Compare Event Quotes in Tokyo: Look Beyond the Price',
     bizintokyo: (n: string) => `For attendees: getting to ${n} and nearby hotels (BizinTokyo)`,
-    bizintokyoBase: 'https://www.bizintokyo.com/en/venues/',
+    bizintokyoBase: 'https://bizintokyo.com/en/venues/',
     back: '← Back to the venue list',
     detailTitle: (n: string, info: DetailInfo) => {
       const parts = [info.cap ? 'Capacity' : null, info.hasFee ? 'Rates' : null, info.hasLoad ? 'Load-in' : null].filter(Boolean) as string[];
@@ -335,6 +335,6 @@ export const UI = {
     sortNote: 'Sorted by maximum capacity, largest first', didYouMean: 'Did you mean: ',
     countSuffix: ' venues', capLayout: (layout: string) => ` (${layout})`, specMax: 'Max', specRoom: 'Largest room', specRooms: 'Rooms',
     empty: 'No venues match. Try loosening the filters, or clear them with the button below.',
-    noteHtml: 'Capacities and sizes are the figures on each venue’s official website. Operating rules are limited to what the official website and official PDFs state. Venues are added over time. For access and hotel information for attendees, see <a href="https://www.bizintokyo.com/en/" target="_blank" rel="noopener">BizinTokyo</a>.',
+    noteHtml: 'Capacities and sizes are the figures on each venue’s official website. Operating rules are limited to what the official website and official PDFs state. Venues are added over time. For access and hotel information for attendees, see <a href="https://bizintokyo.com/en/" target="_blank" rel="noopener">BizinTokyo</a>.',
   },
 } as const;
