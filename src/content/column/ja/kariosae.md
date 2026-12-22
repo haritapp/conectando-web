@@ -49,3 +49,4 @@ keywords: ["仮押さえとは", "会場 仮押さえ", "仮押さえ 期間", "
 
 - 人数から会場を探す：[300人まで](/column/kaijo-300/)／[301〜500人](/column/kaijo-500/)／[501〜1,000人](/column/kaijo-1000/)／[1,001人以上](/column/kaijo-1001/)
 - [イベント運営者向け会場リスト](/venues/)
+- 会場を探す順番：[イベント会場の探し方](/column/kaijo-sagashikata/)
