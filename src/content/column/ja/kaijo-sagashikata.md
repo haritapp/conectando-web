@@ -8,8 +8,8 @@ category: "venue"
 author: "shintaro"
 altSlug: "what-to-decide-before-choosing-an-event-venue-in-tokyo"
 lead: "イベント会場は、会場から探し始めないほうがうまくいきます。先に日程、次に人数、そして予算と目的。この順番で決めると、候補は自然に絞れます。"
-heroImage: "/images/column/kaijo-sagashikata-hero.webp"
-heroCredit: "Photo: Conectando（Gate to India & Africa 2025）"
+heroImage: "/images/column/kaijo-sagashikata-calendar-hero.webp"
+heroCredit: "Photo by Towfiqu barbhuiya on Unsplash（文字入れ：Conectando）"
 keywords: ["イベント会場 探し方", "イベント会場 選び方", "会場 選び方", "イベント会場 東京", "会場選定"]
 ---
 
