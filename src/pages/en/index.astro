@@ -94,12 +94,10 @@ const news = newsItemsEN.slice(0, 3).map(n => ({ date: formatNewsDateDotEN(n.dat
 
 <BaseLayout title="Conectando | Run your Tokyo event in English, from planning to on-site" rawTitle description="Conectando is an event operations partner for overseas teams bringing an event to Tokyo, and Japanese companies hosting international guests.">
 
-<!-- ① Hero: photo → label → heading → sentence → button -->
-<section class="hero-photo-band">
-  <img src="/images/top/hero-gatetoindiaafrica.webp" alt="Group photo from Gate to India & Africa 2025" loading="eager" />
-</section>
+<!-- ① Hero: text and button on the left, photo on the right (photo below on phones) -->
 <section class="hero1">
   <div class="hero-body">
+   <div class="hero-text">
     <p class="hero-eyebrow">TOKYO · ENGLISH BUSINESS EVENTS</p>
     <h1 class="hero-h1">
       Your Tokyo event,<br>
@@ -109,6 +107,11 @@ const news = newsItemsEN.slice(0, 3).map(n => ({ date: formatNewsDateDotEN(n.dat
     <div class="hero-btns">
       <a href="/en/consult/?from=top-hero" class="btn">Talk to us about your event →</a>
     </div>
+   </div>
+   <figure class="hero-fig">
+    <img src="/images/top/hero-gatetoindiaafrica-crop.webp" alt="Group photo from Gate to India & Africa 2025" width="860" height="585" loading="eager" />
+    <figcaption>Gate to India &amp; Africa 2025</figcaption>
+   </figure>
   </div>
 </section>
 
@@ -228,17 +231,20 @@ const news = newsItemsEN.slice(0, 3).map(n => ({ date: formatNewsDateDotEN(n.dat
 
 <style>
 /* ─── Hero ─── */
-.hero-photo-band { width: 100%; height: 400px; overflow: hidden; }
-.hero-photo-band img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 78%;
-  display: block;
+.hero1 { padding: 5rem 0 3rem; }
+.hero-body {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 3.5rem;
+  align-items: center;
 }
-
-.hero1 { padding: 2.5rem 0 1.5rem; }
-.hero-body { max-width: 80rem; margin: 0 auto; padding: 0 2rem; }
+.nb { white-space: nowrap; }
+.hero-fig { margin: 0; }
+.hero-fig img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.hero-fig figcaption { margin-top: .625rem; font-size: .8125rem; color: var(--color-text-muted); }
 .hero-eyebrow {
   font-size: .8125rem;
   letter-spacing: .16em;
@@ -247,7 +253,7 @@ const news = newsItemsEN.slice(0, 3).map(n => ({ date: formatNewsDateDotEN(n.dat
   margin-bottom: .875rem;
 }
 .hero-h1 {
-  font-size: clamp(1.875rem, 1.1rem + 3vw, 3rem);
+  font-size: clamp(1.875rem, 4.2vw, 3.5rem);
   font-weight: 700;
   line-height: 1.3;
   color: var(--color-heading);
@@ -255,7 +261,7 @@ const news = newsItemsEN.slice(0, 3).map(n => ({ date: formatNewsDateDotEN(n.dat
   margin-bottom: 1.25rem;
 }
 .hero-lead {
-  font-size: clamp(1.0625rem, .95rem + .5vw, 1.375rem);
+  font-size: 1.125rem;
   color: var(--color-text);
   line-height: 1.7;
   margin-bottom: 1.75rem;
@@ -422,9 +428,9 @@ const news = newsItemsEN.slice(0, 3).map(n => ({ date: formatNewsDateDotEN(n.dat
 .cn-text { font-size: .9375rem; color: var(--color-heading); line-height: 1.6; }
 
 @media (max-width: 768px) {
-  .hero-photo-band { height: 340px; }
-  .hero-photo-band img { object-position: 45% 75%; }
-  .hero-body { padding: 0 1.25rem; }
+  .hero1 { padding: 2.5rem 0 1rem; }
+  .hero-body { padding: 0 1.25rem; grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  .hero-lead { font-size: 1.0625rem; }
   .sec-body { padding: 0 1.25rem; }
   .hero-btns .btn { width: 100%; }
 
