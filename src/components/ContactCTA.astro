@@ -8,13 +8,20 @@ interface Props {
   // Set only on column article pages to enable GA4 contact_click tracking.
   // Other pages (top, about, etc.) leave this unset and are left untouched.
   trackSource?: string;
+  // コラム・事例・会場ページ用。イベント相談ページへ送り、下に「その他のお問い合わせ」を小さく出す。値は ?from= に入る
+  consultFrom?: string;
 }
 
 const lang = getLangFromUrl(Astro.url);
+const { consultFrom } = Astro.props;
+const isEn = lang === 'en';
+const base = isEn ? '/en' : '';
 const {
-  text       = lang === 'en' ? 'Please feel free to contact us.'   : 'お問い合わせはこちら',
-  buttonText = lang === 'en' ? 'Contact Us'                         : 'お問い合わせ',
-  href       = lang === 'en' ? '/en/contact'                        : '/contact',
+  text       = consultFrom ? (isEn ? 'Tell us about your event — no dates, venue or headcount needed yet.' : 'まずは1回、相談してみませんか。')
+             : isEn ? 'Please feel free to contact us.'   : 'お問い合わせはこちら',
+  buttonText = consultFrom ? (isEn ? 'Talk to us about your event →' : 'イベントの相談をする →')
+             : isEn ? 'Contact Us' : 'お問い合わせ',
+  href       = consultFrom ? `${base}/consult/?from=${consultFrom}` : `${base}/contact`,
   trackSource,
 } = Astro.props;
 ---
@@ -37,11 +44,14 @@ const {
     <a
       href={href}
       class="contact-cta-button inline-block px-10 py-4 text-sm font-bold rounded-full transition-all hover:opacity-80"
-      style="background: var(--color-brand); color: white; text-decoration: none;"
+      style="background: white; color: var(--color-brand); text-decoration: none;"
       data-gtag-contact-source={trackSource}
     >
       {buttonText}
     </a>
+    {consultFrom && (
+      <p class="mt-5 text-sm"><a href={`${base}/contact`} style="color: rgba(255,255,255,.9);">{isEn ? 'Other inquiries' : 'その他のお問い合わせはこちら'}</a></p>
+    )}
   </div>
 </section>
 

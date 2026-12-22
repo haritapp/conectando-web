@@ -16,13 +16,16 @@ const isEn = lang === 'en';
 const text = isEn
   ? 'Planning an event in Tokyo? A rough idea is enough to start.'
   : '東京でのイベント、まだざっくりの段階でも大丈夫です。';
-const buttonText = isEn ? 'Contact' : 'お問い合わせ';
-const href = isEn ? '/en/contact' : '/contact';
+const buttonText = isEn ? 'Talk to us about your event →' : 'イベントの相談をする →';
+const href = `${isEn ? '/en' : ''}/consult/?from=${source.replace(/_/g, '-')}`;
+const otherText = isEn ? 'Other inquiries' : 'その他のお問い合わせはこちら';
+const otherHref = isEn ? '/en/contact' : '/contact';
 ---
 
 <div class="column-contact-prompt">
   <p class="column-contact-prompt-text">{text}</p>
   <a href={href} class="column-contact-prompt-button" data-gtag-contact-source={source}>{buttonText}</a>
+  <p class="column-contact-prompt-other"><a href={otherHref}>{otherText}</a></p>
 </div>
 
 <style>
@@ -51,6 +54,8 @@ const href = isEn ? '/en/contact' : '/contact';
   transition: opacity .15s;
 }
 .column-contact-prompt-button:hover { opacity: .8; }
+.column-contact-prompt-other { margin: .875rem 0 0; font-size: .8125rem; }
+.column-contact-prompt-other a { color: var(--color-text-muted); }
 
 @media (max-width: 640px) {
   .column-contact-prompt-button {

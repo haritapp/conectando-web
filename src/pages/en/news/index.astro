@@ -5,9 +5,9 @@ import ContactCTA from '../../../components/ContactCTA.astro';
 import { newsItemsEN, formatNewsDateEN } from '../../../data/news-en';
 
 const badgeColors: Record<string, string> = {
-  'CORPORATE': '#1A1AB4',
+  'CORPORATE': '#040F4B',
   'note UPDATE': '#41c9b4',
-  'CASE STUDY': '#6366f1',
+  'CASE STUDY': '#040F4B',
 };
 ---
 
@@ -31,7 +31,7 @@ const badgeColors: Record<string, string> = {
               <time class="news-date">{formatNewsDateEN(n.date)}</time>
               <span
                 class="news-badge"
-                style={`background:${badgeColors[n.badge] ?? '#1A1AB4'}`}
+                style={`background:${badgeColors[n.badge] ?? '#040F4B'}`}
               >{n.badge}</span>
               <span class="news-text">{n.title}</span>
             </a>
@@ -40,7 +40,7 @@ const badgeColors: Record<string, string> = {
               <time class="news-date">{formatNewsDateEN(n.date)}</time>
               <span
                 class="news-badge"
-                style={`background:${badgeColors[n.badge] ?? '#1A1AB4'}`}
+                style={`background:${badgeColors[n.badge] ?? '#040F4B'}`}
               >{n.badge}</span>
               <span class="news-text">{n.title}</span>
             </span>
