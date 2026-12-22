@@ -56,7 +56,7 @@ Conectando の[イベント運営者向け会場リスト](/venues/)では、東
 - [501〜1,000人](/column/kaijo-1000/)
 - [1,001人以上](/column/kaijo-1001/)
 
-エリアは、業界でだいたい決まります。たとえばスタートアップ系なら、[渋谷](/column/shibuya-ebisu-venues/)や[虎ノ門・六本木](/column/toranomon-roppongi-venues/)がよく使われます。
+エリアは、業界でだいたい決まります。たとえばスタートアップ系なら、[渋谷](/column/shibuya-ebisu-venues/)や[六本木](/column/toranomon-roppongi-venues/)がよく使われます。
 
 無料や安く使える公共の施設もあります。たとえば [Tokyo Innovation Base（TIB）](/venues/tokyo-innovation-base/)です。ただし、空きは少なく、使うための条件もあるので、早めに確かめてください。
 
