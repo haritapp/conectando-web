@@ -4,6 +4,7 @@ description: "Overseas organizers often start with the venue. In Tokyo, start wi
 date: 2026-09-16
 slug: "what-to-decide-before-choosing-an-event-venue-in-tokyo"
 lang: "en"
+altSlug: "kaijo-sagashikata"
 category: "venue"
 author: "shintaro"
 lead: "Overseas organizers usually ask me about venues first. I ask them about the date. Here is why, and what else to settle before you look at a single room."
