@@ -3,9 +3,9 @@
 
 /* ── Conectando Design Tokens ── */
 :root {
-  --color-brand: #1515B3;        /* Conectando Blue */
-  --color-brand-dark: #0f0f8a;
-  --color-brand-light: #3030cc;
+  --color-brand: #040F4B;        /* ロゴと同じ紺（2026-12-22 サイト全体をロゴの色に統一） */
+  --color-brand-dark: #020831;
+  --color-brand-light: #3a4787;
   --color-accent: #F7F7FB;       /* Soft blue tint (light background) */
   --color-heading: #1A1A1A;      /* 大見出し */
   --color-text: #333333;         /* 本文 */
@@ -36,4 +36,15 @@ a {
 
 a:hover {
   text-decoration: underline;
+}
+
+/* 文章の中のリンクは下線を付ける（紺は本文の黒と見分けにくいため）。
+   ボタンやカードは各部品側の text-decoration: none が優先される。 */
+main :is(p, li, td, dd) a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .2em;
+}
+main :is(p, li, td, dd) a:hover {
+  text-decoration-thickness: 2px;
 }

@@ -24,10 +24,10 @@ const T = isEn
       h1a: 'Planning an event in Tokyo?', h1b: 'Tell us about it.',
       lead: 'For overseas teams bringing an event to Tokyo. We work with you directly in English, from the first call to the event day. Need only a venue, or only on-site operations? That is fine too.',
       chips: ['Free to ask', 'Reply within 2–3 business days', 'English or Japanese'],
-      toForm: 'Tell us about your event ↓',
+      toForm: 'Tell us about your event ↑',
       casesLabel: 'CASES', casesH: 'Events we have worked on', viewCase: 'View case →',
       faqLabel: 'FAQ', faqH: 'Questions we hear most',
-      formLabel: 'FORM', formH: 'Tell us about your event',
+      formH: 'Tell us about your event',
       formLead: 'Only four fields are required. Leave blank anything you have not decided yet.',
       req: 'Required', opt: 'Optional',
       name: 'Name', company: 'Company', email: 'Email', body: 'Your message',
@@ -64,10 +64,10 @@ const T = isEn
       h1a: '東京でのイベント、', h1b: 'まずは1回ご相談ください。',
       lead: '海外から東京でイベントを開く企業と、海外ゲストを迎える日本企業のための相談窓口です。会場だけ、当日運営だけといった一部のご相談も受けています。',
       chips: ['相談は無料', '2〜3営業日以内に返信', '日本語・英語どちらでも'],
-      toForm: '相談内容を書く ↓',
+      toForm: '相談内容を書く ↑',
       casesLabel: 'CASES', casesH: 'これまでに受けたご相談の例', viewCase: '事例を見る →',
       faqLabel: 'FAQ', faqH: 'よく聞かれること',
-      formLabel: 'FORM', formH: '相談内容を書く',
+      formH: '相談内容を書く',
       formLead: '必須は4つだけです。まだ決まっていないことは空けたままで構いません。',
       req: '必須', opt: '任意',
       name: 'お名前', company: '会社名', email: 'メールアドレス', body: 'ご相談内容',
@@ -149,55 +149,18 @@ const js = {
       <ul class="cs-chips" role="list">
         {T.chips.map((c) => <li>{c}</li>)}
       </ul>
-      <a href="#form" class="cs-btn">{T.toForm}</a>
-    </div>
-  </section>
-
-  <!-- 相談例 -->
-  <section class="cs-sec">
-    <div class="cs-wide">
-      <p class="cs-eyebrow">{T.casesLabel}</p>
-      <h2 class="cs-h2">{T.casesH}</h2>
-      <div class="cs-cases">
-        {cases.map((c) => (
-          <article class="cs-case">
-            <img src={c.img} alt={c.title} width="640" height="360" loading="lazy" />
-            <div class="cs-case-body">
-              <h3>{c.title}</h3>
-              <p>{c.meta}<br />{c.org}</p>
-              <a href={`${base}/case/detail/${c.slug}`}>{T.viewCase}</a>
-            </div>
-          </article>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- よく聞かれること -->
-  <section class="cs-sec cs-sec-tint">
-    <div class="cs-mid">
-      <p class="cs-eyebrow">{T.faqLabel}</p>
-      <h2 class="cs-h2">{T.faqH}</h2>
-      <div class="cs-faqs">
-        {faqs.map((f) => (
-          <div class="cs-faq">
-            <h3>{f.q}</h3>
-            <p>{f.a}{f.link && <a href={f.link.href}>{f.link.label}</a>}</p>
-          </div>
-        ))}
-      </div>
     </div>
   </section>
 
   <!-- フォーム -->
-  <section class="cs-sec" id="form">
+  <section class="cs-sec cs-sec-form" id="form">
     <div class="cs-form-wrap">
-      <p class="cs-eyebrow">{T.formLabel}</p>
       <h2 class="cs-h2">{T.formH}</h2>
       <p class="cs-formlead">{T.formLead}</p>
 
       <div id="formContainer">
         <form class="contact-form" id="consultForm" novalidate>
+          <div class="cs-two">
           <div class="field-group">
             <label class="field-label" for="name">{T.name} <span class="required">{T.req}</span></label>
             <input class="field-input" type="text" id="name" name="name" required autocomplete="name" />
@@ -205,6 +168,7 @@ const js = {
           <div class="field-group">
             <label class="field-label" for="company">{T.company} <span class="required">{T.req}</span></label>
             <input class="field-input" type="text" id="company" name="company" required autocomplete="organization" />
+          </div>
           </div>
           <div class="field-group">
             <label class="field-label" for="email">{T.email} <span class="required">{T.req}</span></label>
@@ -329,6 +293,44 @@ const js = {
     </div>
   </section>
 
+  <!-- 相談例 -->
+  <section class="cs-sec cs-sec-tint">
+    <div class="cs-wide">
+      <p class="cs-eyebrow">{T.casesLabel}</p>
+      <h2 class="cs-h2">{T.casesH}</h2>
+      <div class="cs-cases">
+        {cases.map((c) => (
+          <article class="cs-case">
+            <img src={c.img} alt={c.title} width="640" height="360" loading="lazy" />
+            <div class="cs-case-body">
+              <h3>{c.title}</h3>
+              <p>{c.meta}<br />{c.org}</p>
+              <a href={`${base}/case/detail/${c.slug}`}>{T.viewCase}</a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- よく聞かれること -->
+  <section class="cs-sec">
+    <div class="cs-mid">
+      <p class="cs-eyebrow">{T.faqLabel}</p>
+      <h2 class="cs-h2">{T.faqH}</h2>
+      <div class="cs-faqs">
+        {faqs.map((f) => (
+          <div class="cs-faq">
+            <h3>{f.q}</h3>
+            <p>{f.a}{f.link && <a href={f.link.href}>{f.link.label}</a>}</p>
+          </div>
+        ))}
+      </div>
+      <a href="#form" class="cs-btn cs-btn-foot">{T.toForm}</a>
+    </div>
+  </section>
+
+
 </BaseLayout>
 
 {TURNSTILE_SITE_KEY && (
@@ -450,11 +452,11 @@ const js = {
 
 <style>
 .cs-eyebrow { font-size: .75rem; letter-spacing: .16em; color: var(--color-brand); font-weight: 700; margin: 0 0 .5rem; }
-.cs-h1 { text-wrap: balance; word-break: auto-phrase; font-size: clamp(1.75rem, 5vw, 2.5rem); line-height: 1.4; font-weight: 700; color: var(--color-heading); margin: 0; }
+.cs-h1 { text-wrap: balance; word-break: auto-phrase; font-size: clamp(1.5rem, 4vw, 1.875rem); line-height: 1.4; font-weight: 700; color: var(--color-heading); margin: 0; }
 .cs-h2 { font-size: clamp(1.375rem, 3.5vw, 1.625rem); line-height: 1.5; font-weight: 700; color: var(--color-heading); margin: 0 0 1.5rem; }
 
-.cs-hero { background: var(--color-accent); padding: 4.5rem 1.5rem 4rem; }
-.cs-hero-inner { max-width: 51rem; margin: 0 auto; display: flex; flex-direction: column; align-items: flex-start; gap: 1.25rem; }
+.cs-hero { background: var(--color-accent); padding: 2.25rem 1.5rem 2rem; }
+.cs-hero-inner { max-width: 42.5rem; margin: 0 auto; display: flex; flex-direction: column; align-items: flex-start; gap: .75rem; }
 .cs-hero-inner .cs-eyebrow { margin: 0; }
 .cs-lead { margin: 0; font-size: 1.0625rem; line-height: 1.9; color: var(--color-text); }
 .cs-chips { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .75rem; }
@@ -464,6 +466,9 @@ const js = {
 
 .cs-sec { padding: 4rem 1.5rem; }
 .cs-sec-tint { background: var(--color-accent); }
+.cs-sec-form { padding-top: 2.25rem; scroll-margin-top: 4rem; }
+.cs-two { display: grid; grid-template-columns: 1fr 1fr; gap: 1.75rem 1.25rem; }
+.cs-btn-foot { margin-top: 2rem; }
 .cs-wide { max-width: 62.5rem; margin: 0 auto; }
 .cs-mid { max-width: 51rem; margin: 0 auto; }
 
@@ -532,8 +537,10 @@ const js = {
 .action-btn.secondary:hover { color: var(--color-brand); border-color: var(--color-brand); opacity: 1; }
 
 @media (max-width: 640px) {
-  .cs-hero { padding: 3rem 1.25rem 2.75rem; }
+  .cs-hero { padding: 1.75rem 1.25rem 1.5rem; }
   .cs-sec { padding: 3rem 1.25rem; }
+  .cs-sec-form { padding-top: 1.75rem; }
+  .cs-two { grid-template-columns: 1fr; }
   .cs-optional { padding: 1.125rem; }
   .cs-btn { width: 100%; text-align: center; box-sizing: border-box; }
 }
