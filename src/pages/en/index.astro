@@ -457,4 +457,19 @@ const news = newsItemsEN.slice(0, 3).map(n => ({ date: formatNewsDateDotEN(n.dat
   .col-grid { grid-template-columns: 1fr; gap: 2rem; }
   .news-block { margin-top: 3rem; }
 }
+
+/* とても幅の狭いスマホ（初代iPhone SEなど）：説明文と英字の行が中途半端に折れないように */
+@media (max-width: 359px) {
+  .hero-eyebrow { font-size: .75rem; letter-spacing: .08em; }
+  .hero-lead { font-size: .9375rem; }
+  .hero-btns .btn { padding-left: 1rem; padding-right: 1rem; }
+}
+/* スマホを横向きにしたとき：相談ボタンまで最初の画面に収める */
+@media (orientation: landscape) and (max-height: 480px) {
+  .hero1 { padding: 1rem 0; }
+  .hero-eyebrow { margin-bottom: .375rem; }
+  .hero-h1 { font-size: 1.625rem; line-height: 1.3; margin-bottom: .75rem; }
+  .hero-lead { font-size: 1rem; line-height: 1.6; margin-bottom: .875rem; }
+  .hero-btns .btn { padding: .625rem 1.75rem; }
+}
 </style>

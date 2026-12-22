@@ -49,7 +49,7 @@ if (enArticleMatch || jaArticleMatch) {
       <!-- Logo -->
       <a
         href={lang === 'en' ? '/en/' : '/'}
-        class="flex items-center gap-2 text-xl font-bold"
+        class="site-brand flex items-center gap-2 text-xl font-bold"
         style="color: var(--color-brand); text-decoration: none;"
       >
         <img src="/logo-navy.svg" alt="" width="44" height="45" style="display: block; width: 44px; height: 45px;" />
@@ -148,3 +148,10 @@ if (enArticleMatch || jaArticleMatch) {
   });
 </script>
 
+<style>
+/* とても幅の狭いスマホで、社名と日英の切り替えがくっつかないように */
+@media (max-width: 359px) {
+  .site-brand { font-size: 1rem; gap: .375rem; }
+  .site-brand img { width: 36px !important; height: 37px !important; }
+}
+</style>
