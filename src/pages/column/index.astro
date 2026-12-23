@@ -11,7 +11,7 @@ entries.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 const columns = entries.map((entry) => ({
   date: formatDateJP(entry.data.date),
   title: entry.data.title,
-  href: `/column/${entry.data.slug}`,
+  href: `/column/${entry.data.slug}/`,
   img: entry.data.heroImage,
 }));
 ---

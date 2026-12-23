@@ -21,7 +21,7 @@ const {
              : isEn ? 'Please feel free to contact us.'   : 'お問い合わせはこちら',
   buttonText = consultFrom ? (isEn ? 'Talk to us about your event →' : 'イベントの相談をする →')
              : isEn ? 'Contact Us' : 'お問い合わせ',
-  href       = consultFrom ? `${base}/consult/?from=${consultFrom}` : `${base}/contact`,
+  href       = consultFrom ? `${base}/consult/?from=${consultFrom}` : `${base}/contact/`,
   trackSource,
 } = Astro.props;
 ---
@@ -50,7 +50,7 @@ const {
       {buttonText}
     </a>
     {consultFrom && (
-      <p class="mt-5 text-sm"><a href={`${base}/contact`} style="color: rgba(255,255,255,.9);">{isEn ? 'Other inquiries' : 'その他のお問い合わせはこちら'}</a></p>
+      <p class="mt-5 text-sm"><a href={`${base}/contact/`} style="color: rgba(255,255,255,.9);">{isEn ? 'Other inquiries' : 'その他のお問い合わせはこちら'}</a></p>
     )}
   </div>
 </section>

@@ -15,28 +15,28 @@ const services = [
     tag: '主軸',
     title: '英語イベント運営',
     desc: '企画・会場・登壇者調整から当日まで一括で。',
-    href: '/service#service-1',
+    href: '/service/#service-1',
   },
   {
     num: '02',
     tag: '',
     title: 'メディア運用',
     desc: '自社メディア BizinTokyo で集客。',
-    href: '/service#service-4',
+    href: '/service/#service-4',
   },
   {
     num: '03',
     tag: '',
     title: '視察・アテンド・｜ツアー手配',
     desc: '来日ゲストの視察と企業訪問を手配。',
-    href: '/service#service-2',
+    href: '/service/#service-2',
   },
   {
     num: '04',
     tag: '',
     title: '日本進出支援／人材紹介',
     desc: '日本展開と、日本での採用を支援。',
-    href: '/service#service-3',
+    href: '/service/#service-3',
   },
 ];
 
@@ -44,19 +44,19 @@ const cases = [
   {
     title: 'Gate to India & Africa 2025',
     summary: 'IVS公式サイドイベント · 約200名',
-    href: '/case/detail/gatetoindiaafrica2025',
+    href: '/case/detail/gatetoindiaafrica2025/',
     img: '/images/top/case-gatetoindiaafrica2025.webp',
   },
   {
     title: 'New York Silicon Alley Meetup #12',
     summary: 'SusHi Tech Tokyo 2025 サイドイベント · 131名',
-    href: '/case/detail/newyorksiliconalley12',
+    href: '/case/detail/newyorksiliconalley12/',
     img: '/images/top/case-newyorksiliconalley.webp',
   },
   {
     title: 'India & Africa Founders and Investors Meetup in Kyoto',
     summary: 'IVS期間中の京都サイドイベント · 100名',
-    href: '/case/detail/indoafrica2025',
+    href: '/case/detail/indoafrica2025/',
     img: '/images/top/case-indiaafrica-kyoto.webp',
   },
 ];
@@ -85,7 +85,7 @@ columnEntries.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 const columns = columnEntries.slice(0, 3).map((entry) => ({
   date: formatDateDot(entry.data.date),
   title: entry.data.title,
-  href: `/column/${entry.data.slug}`,
+  href: `/column/${entry.data.slug}/`,
   img: entry.data.heroImage,
 }));
 
@@ -131,7 +131,7 @@ const news = newsItems.slice(0, 3).map(n => ({
             <div class="svc-eyebrow">{s.num}{s.tag && <> · {s.tag}</>}</div>
             <h3 class="svc-title">{s.title.split('｜').map((part, i, arr) => (
               <>{part}{i < arr.length - 1 && <br />}</>
-            ))}<span class="svc-tag-mobile">{s.tag}</span></h3>
+            ))}{s.tag && <span class="svc-tag-mobile">{s.tag}</span>}</h3>
             <p class="svc-desc">{s.desc}</p>
           </a>
         </li>
@@ -145,7 +145,7 @@ const news = newsItems.slice(0, 3).map(n => ({
   <div class="sec-body">
     <div class="sec-head-row">
       <div class="sec-label">CASE</div>
-      <a href="/case" class="text-cta">すべての事例 <span class="btn-dot">●</span></a>
+      <a href="/case/" class="text-cta">すべての事例 <span class="btn-dot">●</span></a>
     </div>
     <div class="case-grid">
       {cases.map(c => (
@@ -183,7 +183,7 @@ const news = newsItems.slice(0, 3).map(n => ({
     <div class="col-block">
       <div class="sec-head-row">
         <div class="sec-label">COLUMN</div>
-        <a href="/column" class="text-cta">すべてのコラム <span class="btn-dot">●</span></a>
+        <a href="/column/" class="text-cta">すべてのコラム <span class="btn-dot">●</span></a>
       </div>
       <div class="col-grid">
         {columns.map(c => (
@@ -199,7 +199,7 @@ const news = newsItems.slice(0, 3).map(n => ({
     <div class="vn-block">
     <div class="sec-head-row">
       <div class="sec-label">VENUES</div>
-      <a href="/venues" class="text-cta">すべての会場 <span class="btn-dot">●</span></a>
+      <a href="/venues/" class="text-cta">すべての会場 <span class="btn-dot">●</span></a>
     </div>
     <p class="vn-lead">運営する人のための会場リスト。人数・広さ・エリアで探せて、図面・料金表、搬入や控室の公式ルール、近くの印刷店やドン・キホーテまで1ページにまとめています。</p>
     <div class="col-grid">
@@ -216,7 +216,7 @@ const news = newsItems.slice(0, 3).map(n => ({
     <div class="news-block">
       <div class="sec-head-row">
         <div class="sec-label">NEWS</div>
-        <a href="/news" class="text-cta">すべてのお知らせ <span class="btn-dot">●</span></a>
+        <a href="/news/" class="text-cta">すべてのお知らせ <span class="btn-dot">●</span></a>
       </div>
       <ul class="cn-list" role="list">
         {news.map(n => (
