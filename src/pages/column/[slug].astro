@@ -156,6 +156,12 @@ const jsonLd = [{
   margin: 2.25rem 0 .75rem;
   line-height: 1.5;
 }
+/* 見出しの会場名リンク：本文のリンクと同じ下線（紺の見出しのままだと押せることが分からない） */
+.detail-body-wrap :global(h3 a) {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .2em;
+}
 .detail-body-wrap :global(p.lead) {
   font-size: 1.125rem;
   font-weight: 600;
