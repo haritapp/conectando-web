@@ -27,9 +27,21 @@ const updatedDisplay = hasUpdate ? formatDateJP(entry.data.updated!) : undefined
 // Articles with an English counterpart carry its slug in `altSlug`.
 const enAltPath = entry.data.altSlug ? `/en/column/${entry.data.altSlug}/` : undefined;
 const ogImage = entry.data.heroImage ? new URL(entry.data.heroImage, Astro.site).toString() : undefined;
+
+const publisher = { '@type': 'Organization', name: 'Conectando', url: new URL('/', Astro.site).toString() };
+const jsonLd = [{
+  '@type': 'Article',
+  headline: entry.data.title,
+  datePublished: entry.data.date.toISOString().slice(0, 10),
+  ...(hasUpdate && { dateModified: entry.data.updated!.toISOString().slice(0, 10) }),
+  ...(ogImage && { image: ogImage }),
+  author: publisher,
+  publisher,
+  mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).toString(),
+}];
 ---
 
-<BaseLayout title={`${entry.data.title} | Conectando`} rawTitle description={entry.data.description} altEnPath={enAltPath} ogImage={ogImage}>
+<BaseLayout title={`${entry.data.title} | Conectando`} rawTitle description={entry.data.description} altEnPath={enAltPath} ogImage={ogImage} ogType="article" jsonLd={jsonLd}>
 
   {entry.data.heroImage && (
     <div class="detail-hero">

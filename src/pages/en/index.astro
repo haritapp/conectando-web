@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { imageSize } from '../../lib/image-size';
 import { formatDateDot } from '../../lib/date';
 import ContactCTA from '../../components/ContactCTA.astro';
 import { getVenues, maxCapacity } from '../../lib/venues';
@@ -109,7 +110,7 @@ const news = newsItemsEN.slice(0, 3).map(n => ({ date: formatNewsDateDotEN(n.dat
     </div>
    </div>
    <figure class="hero-fig">
-    <img src="/images/top/hero-gatetoindiaafrica-crop.webp" alt="Group photo from Gate to India & Africa 2025" width="860" height="585" loading="eager" />
+    <img src="/images/top/hero-gatetoindiaafrica-crop.webp" alt="Group photo from Gate to India & Africa 2025" width="860" height="585" loading="eager" fetchpriority="high" />
     <figcaption>Gate to India &amp; Africa 2025</figcaption>
    </figure>
   </div>
@@ -143,7 +144,7 @@ const news = newsItemsEN.slice(0, 3).map(n => ({ date: formatNewsDateDotEN(n.dat
     <div class="case-grid">
       {cases.map(c => (
         <a href={c.href} class="case-card">
-          <img src={c.img} alt={c.title} class="case-img" loading="lazy" />
+          <img src={c.img} alt={c.title} class="case-img" loading="lazy" {...imageSize(c.img)} />
           <h3 class="case-title">{c.title}</h3>
           <p class="case-summary">{c.summary}</p>
         </a>
@@ -181,7 +182,7 @@ const news = newsItemsEN.slice(0, 3).map(n => ({ date: formatNewsDateDotEN(n.dat
       <div class="col-grid">
         {columns.map(c => (
           <a href={c.href} class="col-card">
-            {c.img && <img src={c.img} alt={c.title} class="col-img" loading="lazy" />}
+            {c.img && <img src={c.img} alt={c.title} class="col-img" loading="lazy" {...imageSize(c.img)} />}
             <span class="col-date">{c.date}</span>
             <span class="col-title">{c.title}</span>
           </a>
@@ -198,7 +199,7 @@ const news = newsItemsEN.slice(0, 3).map(n => ({ date: formatNewsDateDotEN(n.dat
       <div class="col-grid">
         {topVenues.map(({ v, cap }) => (
           <a href={venuePathI(v.slug, 'en')} class="col-card">
-            {v.photo && <img src={v.photo.src} alt={v.nameEn} class="col-img" loading="lazy" />}
+            {v.photo && <img src={v.photo.src} alt={v.nameEn} class="col-img" loading="lazy" {...imageSize(v.photo.src)} />}
             <span class="col-date">{TYPE_LABEL_I.en[v.type]} · {AREA_LABEL_I.en[v.area] ?? ''}</span>
             <span class="col-title">{v.nameEn}</span>
             {cap && <span class="col-date">Up to {formatNumberI(cap.people, 'en')} people ({LAYOUT_LABEL_I.en[cap.layout]})</span>}

@@ -124,6 +124,12 @@ const faqs = isEn
       { q: '会場はどこがいいですか？', a: '人数と日程を伺って候補を出します。先にご自分で探したい方は、収容人数で絞り込める会場リストをどうぞ。', link: { href: '/venues/', label: '会場リストを見る →' } },
     ];
 
+// 画面に出ている「よく聞かれること」と同じ文面を構造化データにする
+const jsonLd = [{
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+}];
+
 const js = {
   APPS_SCRIPT_URL,
   TURNSTILE_SITE_KEY,
@@ -138,7 +144,7 @@ const js = {
 };
 ---
 
-<BaseLayout title={T.title} description={T.description} rawTitle={isEn}>
+<BaseLayout title={T.title} description={T.description} rawTitle={isEn} jsonLd={jsonLd}>
 
   <!-- 上の帯 -->
   <section class="cs-hero">

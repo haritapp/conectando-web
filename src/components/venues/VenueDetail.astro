@@ -94,9 +94,19 @@ const C = lang === 'en'
       h: `${name}でのイベントを相談する`,
       p: '空き状況の確認、下見、当日の運営まで。会場だけのご相談も受けています。相談は無料です。',
     };
+const ogImage = v.photo ? new URL(v.photo.src, Astro.site).toString() : undefined;
+const abs = (path: string) => new URL(path, Astro.site).toString();
+const jsonLd = [{
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t.home, item: abs(t.homeHref) },
+    { '@type': 'ListItem', position: 2, name: t.listName, item: abs(t.listHref) },
+    { '@type': 'ListItem', position: 3, name, item: abs(Astro.url.pathname) },
+  ],
+}];
 ---
 
-<BaseLayout title={`${title} | Conectando`} rawTitle description={description}>
+<BaseLayout title={`${title} | Conectando`} rawTitle description={description} ogImage={ogImage} jsonLd={jsonLd}>
   <div class="vd-wrap">
     <nav class="vd-crumb" aria-label={t.crumbAria}><a href={t.homeHref}>{t.home}</a> <span>›</span> <a href={t.listHref}>{t.listName}</a> <span>›</span> {name}</nav>
 

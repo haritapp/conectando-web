@@ -12,9 +12,14 @@ interface Props {
   /** Overrides the auto-computed ja/en counterpart path for pages whose slug differs between languages (e.g. a JA column article and its EN counterpart). */
   altJaPath?: string;
   altEnPath?: string;
+  /** 404 など検索に載せないページ。canonical と hreflang も出さない。 */
+  noindex?: boolean;
+  ogType?: 'website' | 'article';
+  /** ページ固有の構造化データ（全ページ共通の Organization とは別に出力する） */
+  jsonLd?: Record<string, unknown>[];
 }
 
-const { title, description = 'Bilingual event planning & management in Tokyo.', ogImage = 'https://www.conec-tando.com/images/top/hero-gatetoindiaafrica.webp', rawTitle = false, altJaPath, altEnPath } = Astro.props;
+const { title, description = 'Bilingual event planning & management in Tokyo.', ogImage = 'https://www.conec-tando.com/images/top/hero-gatetoindiaafrica.webp', rawTitle = false, altJaPath, altEnPath, noindex = false, ogType = 'website', jsonLd = [] } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 const pageTitle = rawTitle ? title : `${title}｜Conectando`;
@@ -25,7 +30,19 @@ const isColumnPath =
   pathname === '/en/column' || pathname.startsWith('/en/column/');
 const jaAltPath = altJaPath ?? (pathname.startsWith('/en') ? pathname.replace(/^\/en/, '') || '/' : pathname);
 const enAltPath = altEnPath ?? (pathname.startsWith('/en') ? pathname : `/en${pathname}`);
-const hasAltLang = altJaPath !== undefined || altEnPath !== undefined || !isColumnPath;
+const isColumnIndex = pathname === '/column/' || pathname === '/en/column/';
+const hasAltLang = !noindex && (altJaPath !== undefined || altEnPath !== undefined || !isColumnPath || isColumnIndex);
+
+const organization = {
+  '@type': 'Organization',
+  '@id': new URL('/#organization', Astro.site).toString(),
+  name: 'Conectando',
+  url: new URL('/', Astro.site).toString(),
+  logo: new URL('/logo-navy.svg', Astro.site).toString(),
+};
+const structuredData = [organization, ...jsonLd].map((d) =>
+  JSON.stringify({ '@context': 'https://schema.org', ...d }).replace(/</g, '\\u003c'),
+);
 ---
 
 <!doctype html>
@@ -35,7 +52,7 @@ const hasAltLang = altJaPath !== undefined || altEnPath !== undefined || !isColu
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonicalURL} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonicalURL} />}
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" type="image/png" href="/favicon-96.png" sizes="96x96" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -48,11 +65,15 @@ const hasAltLang = altJaPath !== undefined || altEnPath !== undefined || !isColu
     )}
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
-    <meta property="og:url" content={canonicalURL} />
-    <meta property="og:type" content="website" />
+    {!noindex && <meta property="og:url" content={canonicalURL} />}
+    <meta property="og:type" content={ogType} />
+    <meta property="og:locale" content={lang === 'en' ? 'en_US' : 'ja_JP'} />
     <meta property="og:image" content={ogImage} />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
+    {structuredData.map((json) => <script is:inline type="application/ld+json" set:html={json} />)}
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />

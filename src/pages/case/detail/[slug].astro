@@ -149,7 +149,7 @@ const { caseData: c } = Astro.props;
 const ogImage = c.img ? new URL(c.img, Astro.site).toString() : undefined;
 ---
 
-<BaseLayout title={c.title} description={`${c.title}（${c.date}）の導入事例をご紹介します。`} ogImage={ogImage}>
+<BaseLayout title={c.title} description={`${c.title}（${c.date}）の導入事例をご紹介します。`} ogImage={ogImage} ogType="article">
 
   <div class="detail-hero">
     <img src={c.img} alt={c.title} class="hero-img" />
