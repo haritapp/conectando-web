@@ -61,7 +61,7 @@ OWLSPOT THEATRE will close for renovation from April 1 to the end of December 20
 
 Jiyu Gakuen Myonichikan is an Important Cultural Property, so uses that do not suit the building may be turned down.
 
-### [Venue guides](/en/venues/brillia-hall-ikebukuro/)
+### Venue guides
 
 https://bizintokyo.com/en/venues/brillia-hall-ikebukuro/
 

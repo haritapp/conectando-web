@@ -54,7 +54,7 @@ For directions to the other venues, and for journey times and fares, which chang
 
 Capacities are the figures published on each venue's official website. The official sources are listed in each venue guide. Theater style (chairs only) holds the most people; layouts with desks or food hold fewer. In halls with fixed seating, the number of seats is set.
 
-### [Venue guides](/en/venues/tokyo-international-forum/)
+### Venue guides
 
 https://bizintokyo.com/en/venues/international_forum/
 

@@ -56,7 +56,7 @@ Capacities are the figures published on each venue's official website. The offic
 
 Bellesalle Shibuya Garden and Bellesalle Shibuya First are two different venues in different locations. Their official websites also warn visitors not to mix them up.
 
-### [Venue guides](/en/venues/bellesalle-shibuya-garden/)
+### Venue guides
 
 https://bizintokyo.com/en/venues/bs_shibuyagarden/
 

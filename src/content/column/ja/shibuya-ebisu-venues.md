@@ -56,7 +56,7 @@ keywords: ["渋谷 イベント会場", "恵比寿 イベント会場", "渋谷 
 
 ※「ベルサール渋谷ガーデン」と「ベルサール渋谷ファースト」は別の会場で、場所も違います。公式サイトでも、間違えないよう注意が書かれています。
 
-### [各会場のガイド](/venues/bellesalle-shibuya-garden/)
+### 各会場のガイド
 
 https://bizintokyo.com/venues/bs_shibuyagarden/
 

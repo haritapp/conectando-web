@@ -64,7 +64,7 @@ Capacities are the figures published on each venue's official website. The offic
 
 Four venues have "Bellesalle" in their name, but each has a different nearest station and location.
 
-### [Venue guides](/en/venues/bellesalle-takadanobaba/)
+### Venue guides
 
 https://bizintokyo.com/en/venues/bellesalle-takadanobaba/
 

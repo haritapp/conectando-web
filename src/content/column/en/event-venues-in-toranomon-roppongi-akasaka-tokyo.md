@@ -70,7 +70,7 @@ For TOKYO MIDTOWN HALL & CONFERENCE, the official price list says 816 (theater),
 
 Bellesalle Roppongi (Roppongi 7-chome) and Bellesalle Roppongi Grand Conference Center (Roppongi 3-chome) are two different venues in different locations.
 
-### [Venue guides](/en/venues/okura-tokyo/)
+### Venue guides
 
 https://bizintokyo.com/en/venues/okura-tokyo/
 

@@ -57,7 +57,7 @@ Makuhari Messe's official website does not give chairs-only capacities for the e
 
 For chairs-only capacity in the Convention Hall of the International Conference Hall, the official facility page gives 1,664 and the official sample layout page gives 1,660 (no stage), so the figure differs from page to page.
 
-### [Venue guides](/en/venues/makuhari-messe/)
+### Venue guides
 
 https://bizintokyo.com/en/venues/makuhari/
 

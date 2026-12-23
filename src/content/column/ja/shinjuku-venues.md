@@ -64,7 +64,7 @@ keywords: ["新宿 イベント会場", "西新宿 イベント会場", "新宿 
 
 ※「ベルサール」の名前がつく会場が4つありますが、最寄り駅も場所もそれぞれ違います。
 
-### [各会場のガイド](/venues/bellesalle-takadanobaba/)
+### 各会場のガイド
 
 https://bizintokyo.com/venues/bellesalle-takadanobaba/
 

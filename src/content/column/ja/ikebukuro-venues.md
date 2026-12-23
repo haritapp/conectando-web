@@ -61,7 +61,7 @@ keywords: ["池袋 イベント会場", "目白 イベント会場", "池袋 会
 
 ※自由学園明日館は重要文化財のため、建物に合わない使い方は断られることがあります。
 
-### [各会場のガイド](/venues/brillia-hall-ikebukuro/)
+### 各会場のガイド
 
 https://bizintokyo.com/venues/brillia-hall-ikebukuro/
 

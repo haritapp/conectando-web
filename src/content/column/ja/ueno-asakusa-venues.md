@@ -57,7 +57,7 @@ keywords: ["上野 イベント会場", "浅草 イベント会場", "浅草 会
 
 ※「東京都立産業貿易センター 台東館」の600人は、並べ方の記載がありません。
 
-### [各会場のガイド](/venues/taito-asakusa-kokaido/)
+### 各会場のガイド
 
 https://bizintokyo.com/venues/asakusa-public-hall/
 

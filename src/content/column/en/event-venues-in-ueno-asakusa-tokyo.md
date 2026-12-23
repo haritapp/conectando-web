@@ -57,7 +57,7 @@ Taito Millennium Hall (Taito Lifelong Learning Center) was closed for renovation
 
 For the Tokyo Metropolitan Industrial Trade Center Taito Building, the figure of 600 does not say which layout it is for.
 
-### [Venue guides](/en/venues/taito-asakusa-kokaido/)
+### Venue guides
 
 https://bizintokyo.com/en/venues/asakusa-public-hall/
 

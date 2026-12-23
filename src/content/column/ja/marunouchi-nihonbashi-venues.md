@@ -77,7 +77,7 @@ keywords: ["東京駅 イベント会場", "丸の内 イベント会場", "大�
 
 ※JPタワーは、照明設備の入れ替え工事のため、2027年1月1日〜31日はホールの予約を受け付けていません（ほかの部屋は利用できます）。
 
-### [各会場のガイド](/venues/palace-hotel-tokyo/)
+### 各会場のガイド
 
 https://bizintokyo.com/venues/palace_hotel_tokyo/
 

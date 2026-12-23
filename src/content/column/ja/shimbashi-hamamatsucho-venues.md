@@ -72,7 +72,7 @@ keywords: ["新橋 イベント会場", "汐留 イベント会場", "浜松町 
 
 ※「ベルサール汐留」と「ベルサール東京汐留コンファレンスセンター」は別の会場で、場所も違います。「東京プリンスホテル」と「ザ・プリンス パークタワー東京」も別のホテルです。
 
-### [各会場のガイド](/venues/prince-park-tower-tokyo/)
+### 各会場のガイド
 
 https://bizintokyo.com/venues/prince-park-tower-tokyo/
 

@@ -69,7 +69,7 @@ keywords: ["品川 イベント会場", "高輪 イベント会場", "田町 イ
 
 ※天王洲 銀河劇場は、貸し出しが劇場の公演がない日だけです。申し込みは、使用日の12か月以上前はメールフォーム、12か月前以降は申込書の提出です。演目の事前審査があります。
 
-### [各会場のガイド](/venues/grand-prince-takanawa/)
+### 各会場のガイド
 
 https://bizintokyo.com/venues/grand_prince_takanawa/
 

@@ -69,7 +69,7 @@ The capacity for Campus Innovation Center Tokyo is the figure in its BizinTokyo 
 
 Tennoz Galaxy Theatre is only rented out on days with no theater performances. Apply through the email form if the date is 12 months or more away, and by submitting an application form after that. The program is screened in advance.
 
-### [Venue guides](/en/venues/grand-prince-takanawa/)
+### Venue guides
 
 https://bizintokyo.com/en/venues/grand_prince_takanawa/
 

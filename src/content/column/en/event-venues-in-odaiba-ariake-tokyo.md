@@ -66,7 +66,7 @@ The International Conference Hall in Tokyo Big Sight's Conference Tower has 1,00
 
 TFT Hall is operated by Tokyo Big Sight, but it is a separate building from the exhibition halls. Tokyo Big Sight Station (Yurikamome) and Kokusai-tenjijo Station (Rinkai Line) are also two different stations.
 
-### [Venue guides](/en/venues/ariake-arena/)
+### Venue guides
 
 https://bizintokyo.com/en/venues/ariake_arena/
 

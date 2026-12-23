@@ -72,7 +72,7 @@ For directions to Bellesalle Shibakoen, the venue page on the official website s
 
 Bellesalle Shiodome and Bellesalle Tokyo Shiodome Conference Center are two different venues in different locations. Tokyo Prince Hotel and Prince Park Tower Tokyo are also two different hotels.
 
-### [Venue guides](/en/venues/prince-park-tower-tokyo/)
+### Venue guides
 
 https://bizintokyo.com/en/venues/prince-park-tower-tokyo/
 

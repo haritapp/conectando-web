@@ -69,7 +69,7 @@ Capacities are the figures published on each venue's official website. The offic
 
 Bellesalle Iidabashi Ekimae (Iidabashi, Chiyoda City) and Bellesalle Iidabashi First (Koraku, Bunkyo City) are two different venues in different locations. Bellesalle Jimbocho and Bellesalle Jimbocho Annex are also two different venues.
 
-### [Venue guides](/en/venues/tokyo-dome-city/)
+### Venue guides
 
 https://bizintokyo.com/en/venues/tokyo_dome_city/
 

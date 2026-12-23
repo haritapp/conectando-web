@@ -65,7 +65,7 @@ For the Ballroom at InterContinental Yokohama Grand, the sample layouts (PDF) on
 
 For seated capacity in the Ballroom at InterContinental Yokohama Grand, the banquet page gives 430 for a formal dinner, while the sample layouts (PDF) give 340 for a formal dinner. Please check this too when you contact the hotel.
 
-### [Venue guides](/en/venues/pacifico-yokohama/)
+### Venue guides
 
 https://bizintokyo.com/en/venues/pacifico_yokohama/
 

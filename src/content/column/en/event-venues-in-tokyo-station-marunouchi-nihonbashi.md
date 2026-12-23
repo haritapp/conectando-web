@@ -77,7 +77,7 @@ For Otemachi Mitsui Hall, the official website also gives other figures, such as
 
 JP Tower is not taking bookings for its hall from January 1 to 31, 2027, because of work to replace the lighting equipment. The other rooms can still be used.
 
-### [Venue guides](/en/venues/palace-hotel-tokyo/)
+### Venue guides
 
 https://bizintokyo.com/en/venues/palace_hotel_tokyo/
 
