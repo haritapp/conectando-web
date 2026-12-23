@@ -69,6 +69,8 @@ export interface Venue {
   };
   drinkDelivery?: { available: boolean; note?: string } | null;
   photo?: { src: string; credit: string; sourceUrl?: string | null } | null;
+  /** この会場だけ形式名を言い換える（日本語表示のみ） */
+  layoutLabels?: Partial<Record<Layout, string>>;
   checkedAt: string;
 }
 
@@ -157,6 +159,10 @@ export function getVenue(slug: string): Venue | undefined {
 const LAYOUTS: Layout[] = ['theater', 'school', 'ushape', 'standing', 'banquet'];
 /** 貸出を止めている部屋は最大値の計算に入れない */
 export const rentable = (r: Room) => r.rentable ?? !/貸出を中止|貸出中止/.test(r.note ?? '');
+
+/** 日本語の形式名。会場の資料の言い方が共通ラベルと違うとき（例：アリーナの「スタンディング」は立食ではない）は layoutLabels で上書きする */
+export const layoutLabels = (v: Venue, base: Record<Layout, string>, lang: 'ja' | 'en' = 'ja'): Record<Layout, string> =>
+  lang === 'ja' ? { ...base, ...v.layoutLabels } : base;
 
 /** 全部屋・全レイアウトの中で最大の人数 */
 export function maxCapacity(v: Venue): { people: number; layout: Layout; room: string } | null {

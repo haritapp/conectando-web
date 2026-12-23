@@ -74,7 +74,7 @@ Before choosing a venue, it is also worth asking whether that many people will r
 
 ## 1,001–1,500 people
 
-### Shinjuku Sumitomo Hall
+### [Shinjuku Sumitomo Hall](/en/venues/shinjuku-sumitomo-hall/)
 
 https://bizintokyo.com/en/venues/shinjuku-sumitomo-hall/
 
@@ -82,7 +82,7 @@ https://bizintokyo.com/en/venues/shinjuku-sumitomo-hall/
 - Chairs only: 1,050
 - Nearest station: directly connected to Tochomae Station, Exit A6 (Oedo Line); 4 minutes' walk from Nishi-shinjuku Station, Exit 2 (Marunouchi Line)
 
-### Asakusa Public Hall
+### [Asakusa Public Hall](/en/venues/taito-asakusa-kokaido/)
 
 https://bizintokyo.com/en/venues/asakusa-public-hall/
 
@@ -90,7 +90,7 @@ https://bizintokyo.com/en/venues/asakusa-public-hall/
 - Capacity: 1,070 fixed seats (plus space for 4 wheelchairs)
 - Nearest station: 3 minutes' walk from Asakusa Station, Exit A1 (Tsukuba Express); 5 minutes' walk from Asakusa Station, Exits 1 and 3 (Ginza Line)
 
-### Tokyo Big Sight
+### [Tokyo Big Sight](/en/venues/tokyo-big-sight/)
 
 https://bizintokyo.com/en/venues/tokyo_big_sight/
 
@@ -99,7 +99,7 @@ https://bizintokyo.com/en/venues/tokyo_big_sight/
 - Nearest station: about 3 minutes' walk from Tokyo Big Sight Station (Yurikamome); about 7 minutes' walk from Kokusai-tenjijo Station (Rinkai Line)
 - Note: The International Conference Hall in the same building has 1,000 seats (992 fixed and 8 movable). The official website gives no chairs-only figure for the exhibition halls
 
-### Waseda University Okuma Auditorium
+### [Waseda University Okuma Auditorium](/en/venues/waseda-okuma-auditorium/)
 
 https://bizintokyo.com/en/venues/waseda-okuma-auditorium/
 
@@ -107,7 +107,7 @@ https://bizintokyo.com/en/venues/waseda-okuma-auditorium/
 - Capacity: 1,121 seats (layout not specified; 637 on the 1st floor, 232 on the 2nd, 252 on the 3rd)
 - Nearest station: 5 minutes' walk from Waseda Station (Tozai Line); 5 minutes' walk from Waseda Station (Toden Arakawa Line)
 
-### Shibuya Hikarie (Hikarie Hall)
+### [Shibuya Hikarie (Hikarie Hall)](/en/venues/hikarie-hall/)
 
 https://bizintokyo.com/en/venues/hikarie/
 
@@ -116,7 +116,7 @@ https://bizintokyo.com/en/venues/hikarie/
 - Nearest station: directly connected to Shibuya Station (Exit B5 for the Tokyu, Hanzomon and Fukutoshin lines; 1st floor for the Ginza Line; 2nd-floor walkway for JR and the Inokashira Line)
 - Note: For Hall A + B used together, the official website lists the two halls separately (864 and 264 seats) and does not give a combined figure
 
-### Gakushuin Centennial Hall
+### [Gakushuin Centennial Hall](/en/venues/gakushuin-centennial-hall/)
 
 https://bizintokyo.com/en/venues/gakushuin-centennial-hall/
 
@@ -124,7 +124,7 @@ https://bizintokyo.com/en/venues/gakushuin-centennial-hall/
 - Capacity: 1,140 (layout not specified)
 - Nearest station: 30 seconds' walk from JR Mejiro Station (Yamanote Line); 7 minutes' walk from Zoshigaya Station, Exit 3 (Fukutoshin Line). These are directions to Gakushuin University's Mejiro Campus; the hall's own page does not list a nearest station
 
-### Grand Hyatt Tokyo
+### [Grand Hyatt Tokyo](/en/venues/grand-hyatt-tokyo/)
 
 https://bizintokyo.com/en/venues/grand_hyatt_tokyo/
 
@@ -132,7 +132,7 @@ https://bizintokyo.com/en/venues/grand_hyatt_tokyo/
 - Chairs only: 1,200 / Standing reception: 1,000
 - Nearest station: 3 minutes' walk from Roppongi Station, Exit 1C (Hibiya Line); 6 minutes' walk from Roppongi Station, Exit 3 (Oedo Line)
 
-### Tokyo Tatemono Brillia HALL
+### [Tokyo Tatemono Brillia HALL](/en/venues/brillia-hall-ikebukuro/)
 
 https://bizintokyo.com/en/venues/brillia-hall-ikebukuro/
 
@@ -140,7 +140,7 @@ https://bizintokyo.com/en/venues/brillia-hall-ikebukuro/
 - Capacity: 1,248 fixed seats (including 15 wheelchair spaces)
 - Nearest station: 4 minutes' walk from Ikebukuro Station, East Exit (North), Exit 32
 
-### Bellesalle Shiodome
+### [Bellesalle Shiodome](/en/venues/bellesalle-shiodome/)
 
 https://bizintokyo.com/en/venues/bellesalle_shiodome/
 
@@ -148,7 +148,7 @@ https://bizintokyo.com/en/venues/bellesalle_shiodome/
 - Chairs only: 1,260
 - Nearest station: 4 minutes' walk from Shiodome Station, Exit 5 (Oedo Line); 7 minutes' walk from the Shiodome Exit of JR Shimbashi Station
 
-### Tokyo Dome Hotel
+### [Tokyo Dome Hotel](/en/venues/tokyo-dome-hotel/)
 
 https://bizintokyo.com/en/venues/tokyo-dome-hotel/
 
@@ -156,7 +156,7 @@ https://bizintokyo.com/en/venues/tokyo-dome-hotel/
 - Chairs only: 1,266 / Buffet: 1,000
 - Nearest station: about 1 minute's walk from Suidobashi Station, Exit A2 (Mita Line); about 2 minutes' walk from Suidobashi Station, East Exit (JR Sobu Line); about 5 minutes' walk from Korakuen Station, Exit 2 (Marunouchi and Namboku lines); about 6 minutes' walk from Kasuga Station, Exit 6 (Oedo Line)
 
-### Shin Yokohama Prince Hotel
+### [Shin Yokohama Prince Hotel](/en/venues/shin-yokohama-prince-hotel/)
 
 https://bizintokyo.com/en/venues/shin-yokohama-prince-hotel/
 
@@ -165,7 +165,7 @@ https://bizintokyo.com/en/venues/shin-yokohama-prince-hotel/
 - Nearest station: about 2 minutes' walk from Shin-Yokohama Station (JR, Shinkansen and Yokohama Municipal Subway)
 - Note: The official layout plan (PDF) shows 1,024 seats theater style, which differs from 1,300 (to be confirmed)
 
-### Bellesalle Tokyo Nihonbashi
+### [Bellesalle Tokyo Nihonbashi](/en/venues/bellesalle-tokyo-nihonbashi/)
 
 https://bizintokyo.com/en/venues/bellesalle-tokyo-nihonbashi/
 
@@ -173,7 +173,7 @@ https://bizintokyo.com/en/venues/bellesalle-tokyo-nihonbashi/
 - Chairs only: 1,329
 - Nearest station: directly connected to Nihombashi Station, Exit B6; 6 minutes' walk from the Yaesu North Exit of JR Tokyo Station
 
-### Bellesalle Shibuya First
+### [Bellesalle Shibuya First](/en/venues/bellesalle-shibuya-first/)
 
 https://bizintokyo.com/en/venues/bs_shibuyafirst/
 
@@ -181,7 +181,7 @@ https://bizintokyo.com/en/venues/bs_shibuyafirst/
 - Chairs only: 1,350
 - Nearest station: 6 minutes' walk from Shibuya Station, Exit C1; 8 minutes' walk from the East Exit of JR Shibuya Station
 
-### Cerulean Tower Tokyu Hotel
+### [Cerulean Tower Tokyu Hotel](/en/venues/cerulean-tower-tokyu/)
 
 https://bizintokyo.com/en/venues/cerulean-tower-tokyu/
 
@@ -189,7 +189,7 @@ https://bizintokyo.com/en/venues/cerulean-tower-tokyu/
 - Chairs only: 1,400 / Buffet: 1,300
 - Nearest station: about 5 minutes' walk from Shibuya Station (all lines)
 
-### Hilton Tokyo Bay
+### [Hilton Tokyo Bay](/en/venues/hilton-tokyo-bay/)
 
 https://bizintokyo.com/en/venues/hilton-tokyo-bay/
 
@@ -197,7 +197,7 @@ https://bizintokyo.com/en/venues/hilton-tokyo-bay/
 - Chairs only: 1,400 / Standing reception: 1,200
 - Nearest station: about 7 minutes by free shuttle bus from JR Maihama Station (Keiyo Line); about 1 minute from Bayside Station (Disney Resort Line)
 
-### Bellesalle Shinjuku Grand
+### [Bellesalle Shinjuku Grand](/en/venues/bellesalle-shinjuku-grand/)
 
 https://bizintokyo.com/en/venues/bellesalle_shinjuku/
 
@@ -205,7 +205,7 @@ https://bizintokyo.com/en/venues/bellesalle_shinjuku/
 - Chairs only: 1,404
 - Nearest station: 4 minutes' walk from Nishi-shinjuku Station, Exit 1 (Marunouchi Line); 8 minutes' walk from Tochomae Station, Exit A5 (Oedo Line)
 
-### Palace Hotel Tokyo
+### [Palace Hotel Tokyo](/en/venues/palace-hotel-tokyo/)
 
 https://bizintokyo.com/en/venues/palace_hotel_tokyo/
 
@@ -213,7 +213,7 @@ https://bizintokyo.com/en/venues/palace_hotel_tokyo/
 - Chairs only: 1,440 / Standing reception: 1,200
 - Nearest station: directly connected by underground passage to Otemachi Station, Exit C13b; 8 minutes' walk from the Marunouchi North Exit of JR Tokyo Station
 
-### The Westin Tokyo
+### [The Westin Tokyo](/en/venues/westin-tokyo/)
 
 https://bizintokyo.com/en/venues/westin-tokyo/
 
@@ -222,7 +222,7 @@ https://bizintokyo.com/en/venues/westin-tokyo/
 - Nearest station: about 5 minutes' walk from JR Ebisu Station, East Exit, to Yebisu Garden Place via the Ebisu Skywalk
 - Note: The hotel is at the far end of Yebisu Garden Place, so allow a little more time to reach the hotel itself
 
-### Tokyo Prince Hotel
+### [Tokyo Prince Hotel](/en/venues/tokyo-prince-hotel/)
 
 https://bizintokyo.com/en/venues/tokyo_prince_hotel/
 
@@ -234,7 +234,7 @@ https://bizintokyo.com/en/venues/tokyo_prince_hotel/
 
 ## 1,501–2,000 people
 
-### Hilton Tokyo Odaiba
+### [Hilton Tokyo Odaiba](/en/venues/hilton-tokyo-odaiba/)
 
 https://bizintokyo.com/en/venues/hilton-tokyo-odaiba/
 
@@ -243,7 +243,7 @@ https://bizintokyo.com/en/venues/hilton-tokyo-odaiba/
 - Nearest station: directly connected to Daiba Station (Yurikamome); about 10 minutes' walk from Tokyo Teleport Station (Rinkai Line)
 - Note: A floor plan (PDF) on the official website says 1,600 theater style, which differs from 1,564 (to be confirmed)
 
-### Tokyo Opera City Concert Hall
+### [Tokyo Opera City Concert Hall](/en/venues/tokyo-opera-city-concert-hall/)
 
 https://bizintokyo.com/en/venues/tokyo-opera-city-concert-hall/
 
@@ -251,7 +251,7 @@ https://bizintokyo.com/en/venues/tokyo-opera-city-concert-hall/
 - Capacity: 1,632 fixed seats
 - Nearest station: within 5 minutes' walk from Hatsudai Station, East Exit (Keio New Line)
 
-### Imperial Hotel Tokyo
+### [Imperial Hotel Tokyo](/en/venues/imperial-hotel-tokyo/)
 
 https://bizintokyo.com/en/venues/imperial-hotel-tokyo/
 
@@ -259,7 +259,7 @@ https://bizintokyo.com/en/venues/imperial-hotel-tokyo/
 - Chairs only: 1,800 / Standing reception: 2,000
 - Nearest station: 3 minutes' walk from Hibiya Station, Exit A13; 3 minutes' walk from Uchisaiwaicho Station, Exit A5; 5 minutes' walk from JR Yurakucho Station
 
-### Keio Plaza Hotel Tokyo
+### [Keio Plaza Hotel Tokyo](/en/venues/keio-plaza/)
 
 https://bizintokyo.com/en/venues/keio_plaza/
 
@@ -267,7 +267,7 @@ https://bizintokyo.com/en/venues/keio_plaza/
 - Chairs only: 1,824 / Standing reception: 1,120
 - Nearest station: 1 minute's walk from Tochomae Station, Exit A1 (B1) (Oedo Line); 5 minutes' walk from the West Exit of Shinjuku Station
 
-### Tokyo Tama Mirai Messe
+### [Tokyo Tama Mirai Messe](/en/venues/tokyo-tama-mirai-messe/)
 
 https://bizintokyo.com/en/venues/tokyo-tama-mirai-messe/
 
@@ -275,7 +275,7 @@ https://bizintokyo.com/en/venues/tokyo-tama-mirai-messe/
 - Chairs only: 1,995 (long rows)
 - Nearest station: 2 minutes' walk from Keio-Hachioji Station, Exit 3; 5 minutes' walk from the North Exit of JR Hachioji Station
 
-### ANA InterContinental Tokyo
+### [ANA InterContinental Tokyo](/en/venues/ana-intercontinental-tokyo/)
 
 https://bizintokyo.com/en/venues/ana_intercontinental/
 
@@ -283,7 +283,7 @@ https://bizintokyo.com/en/venues/ana_intercontinental/
 - Chairs only: 2,000 / Standing reception: 2,200
 - Nearest station: 1 minute's walk from Tameike-sanno Station, Exit 13 (Ginza and Namboku lines); 2 minutes' walk from Roppongi-itchome Station, Exit 3 (Namboku Line)
 
-### Hotel Chinzanso Tokyo
+### [Hotel Chinzanso Tokyo](/en/venues/hotel-chinzanso-tokyo/)
 
 https://bizintokyo.com/en/venues/hotel-chinzanso-tokyo/
 
@@ -291,7 +291,7 @@ https://bizintokyo.com/en/venues/hotel-chinzanso-tokyo/
 - Chairs only: 2,000 / Standing reception: 2,000
 - Nearest station: about 10 minutes' walk from Edogawabashi Station, Exit 1a (Yurakucho Line)
 
-### Sheraton Grande Tokyo Bay Hotel
+### [Sheraton Grande Tokyo Bay Hotel](/en/venues/sheraton-grande-tokyo-bay/)
 
 https://bizintokyo.com/en/venues/sheraton-grande-tokyo-bay/
 
@@ -299,7 +299,7 @@ https://bizintokyo.com/en/venues/sheraton-grande-tokyo-bay/
 - Chairs only: 2,000 / Standing reception: 2,000
 - Nearest station: 1 minute's walk from Bayside Station (Disney Resort Line; change at JR Maihama Station)
 
-### Shinjuku Sumitomo Building Sankaku Hiroba
+### [Shinjuku Sumitomo Building Sankaku Hiroba](/en/venues/shinjuku-sumitomo-sankaku-hiroba/)
 
 https://bizintokyo.com/en/venues/shinjuku-sumitomo-sankaku-hiroba/
 
@@ -311,7 +311,7 @@ https://bizintokyo.com/en/venues/shinjuku-sumitomo-sankaku-hiroba/
 
 ## 2,001–3,000 people
 
-### Bellesalle Takadanobaba
+### [Bellesalle Takadanobaba](/en/venues/bellesalle-takadanobaba/)
 
 https://bizintokyo.com/en/venues/bellesalle-takadanobaba/
 
@@ -319,7 +319,7 @@ https://bizintokyo.com/en/venues/bellesalle-takadanobaba/
 - Chairs only: 2,080
 - Nearest station: 4 minutes' walk from the Toyama Exit of JR Takadanobaba Station; 6 minutes' walk from Takadanobaba Station, Exit 3 (Tozai Line)
 
-### Hotel New Otani Tokyo
+### [Hotel New Otani Tokyo](/en/venues/hotel-newotani/)
 
 https://bizintokyo.com/en/venues/hotel_newotani/
 
@@ -327,7 +327,7 @@ https://bizintokyo.com/en/venues/hotel_newotani/
 - Chairs only: 2,184 / Standing reception: 2,500
 - Nearest station: 3 minutes' walk from Akasaka-mitsuke Station, Exit D (Kioicho) (Ginza and Marunouchi lines); 3 minutes' walk from Nagatacho Station, Exit 7
 
-### The Okura Tokyo
+### [The Okura Tokyo](/en/venues/okura-tokyo/)
 
 https://bizintokyo.com/en/venues/okura-tokyo/
 
@@ -335,7 +335,7 @@ https://bizintokyo.com/en/venues/okura-tokyo/
 - Chairs only: 2,300 / Standing reception: 2,000
 - Nearest station: 5 minutes' walk from Toranomon Hills Station, Exit A2a (Hibiya Line); 7 minutes' walk from Roppongi-itchome Station (Namboku Line)
 
-### Omiya Sonic City
+### [Omiya Sonic City](/en/venues/omiya-sonic-city/)
 
 https://bizintokyo.com/en/venues/omiya-sonic-city/
 
@@ -343,7 +343,7 @@ https://bizintokyo.com/en/venues/omiya-sonic-city/
 - Capacity: 2,505 fixed seats (including 10 wheelchair spaces)
 - Nearest station: 3 minutes' walk from the West Exit of Omiya Station
 
-### Bellesalle Shibuya Garden
+### [Bellesalle Shibuya Garden](/en/venues/bellesalle-shibuya-garden/)
 
 https://bizintokyo.com/en/venues/bs_shibuyagarden/
 
@@ -351,7 +351,7 @@ https://bizintokyo.com/en/venues/bs_shibuyagarden/
 - Chairs only: 2,700
 - Nearest station: 6 minutes' walk from the South Exit of Shinsen Station (Inokashira Line); 9 minutes' walk from Shibuya Station, Exit A0; 10 minutes' walk from the West Exit of JR Shibuya Station
 
-### Grand Prince Shin Takanawa
+### [Grand Prince Shin Takanawa](/en/venues/grand-prince-takanawa/)
 
 https://bizintokyo.com/en/venues/grand_prince_takanawa/
 
@@ -372,7 +372,7 @@ https://bizintokyo.com/en/venues/pacifico-yokohama-north/
 - Nearest station: from Minatomirai Station, Exit 2 (Icho-dori Exit) (Minatomirai Line). The official website gives no walking time to the North building; for Pacifico Yokohama as a whole it says 5 minutes' walk from Minatomirai Station
 - Note: The official materials give no chairs-only figure for the whole Multipurpose Hall (G1–G8)
 
-### Prince Park Tower Tokyo
+### [Prince Park Tower Tokyo](/en/venues/prince-park-tower-tokyo/)
 
 https://bizintokyo.com/en/venues/prince-park-tower-tokyo/
 
@@ -380,7 +380,7 @@ https://bizintokyo.com/en/venues/prince-park-tower-tokyo/
 - Chairs only: 3,600 / Buffet: 3,000
 - Nearest station: about 2 minutes' walk from Akabanebashi Station, Akabanebashi Exit (Oedo Line); about 3 minutes' walk from Shibakoen Station, Exit A4 (Mita Line)
 
-### Makuhari Messe
+### [Makuhari Messe](/en/venues/makuhari-messe/)
 
 https://bizintokyo.com/en/venues/makuhari/
 
@@ -389,7 +389,7 @@ https://bizintokyo.com/en/venues/makuhari/
 - Nearest station: about 5 minutes' walk from JR Kaihin-Makuhari Station (Keiyo Line)
 - Note: The official website gives no chairs-only figure for the exhibition halls. The Convention Hall in the International Conference Hall holds 1,664 with chairs only (1,500 with a stage, according to the official layout page)
 
-### Tokyo Ryutsu Center (TRC)
+### [Tokyo Ryutsu Center (TRC)](/en/venues/tokyo-ryutsu-center/)
 
 https://bizintokyo.com/en/venues/tokyo-ryutsu-center/
 
@@ -397,7 +397,7 @@ https://bizintokyo.com/en/venues/tokyo-ryutsu-center/
 - Chairs only: approx. 4,200
 - Nearest station: 1 minute's walk from Ryutsu Center Station (Tokyo Monorail)
 
-### PACIFICO Yokohama
+### [PACIFICO Yokohama](/en/venues/pacifico-yokohama/)
 
 https://bizintokyo.com/en/venues/pacifico_yokohama/
 
@@ -405,7 +405,7 @@ https://bizintokyo.com/en/venues/pacifico_yokohama/
 - Capacity: over 5,000 fixed seats (3,260 on the 1st floor, 994 on the 2nd, 748 on the 3rd)
 - Nearest station: 5 minutes' walk from Minatomirai Station
 
-### Tokyo International Forum
+### [Tokyo International Forum](/en/venues/tokyo-international-forum/)
 
 https://bizintokyo.com/en/venues/international_forum/
 

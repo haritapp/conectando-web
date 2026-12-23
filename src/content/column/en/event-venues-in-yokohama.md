@@ -49,11 +49,11 @@ Journey times and fares change by time of day, so check each operator's official
 
 | Venue | Type | Largest room capacity | From the nearest station |
 |---|---|---|---|
-| [PACIFICO Yokohama](https://bizintokyo.com/en/venues/pacifico_yokohama/) | Large convention facility | National Convention Hall: more than 5,000 seats (theater, fixed seating) | About 5 min walk from Minatomirai Station |
+| [PACIFICO Yokohama](/en/venues/pacifico-yokohama/) | Large convention facility | National Convention Hall: more than 5,000 seats (theater, fixed seating) | About 5 min walk from Minatomirai Station |
 | [Pacifico Yokohama North](https://bizintokyo.com/en/venues/pacifico-yokohama-north/) | Large convention facility | Multipurpose Hall G1–G4: 3,024 seats (theater) | From Minatomirai Station Exit 2 (Icho-dori Exit) (Minatomirai Line) |
-| [Yokohama Bay Hotel Tokyu](https://bizintokyo.com/en/venues/yokohama-bay-hotel-tokyu/) | Hotel | Queen's Grand Ballroom: 1,400 (theater) / 1,200 (standing) | Directly connected to Minatomirai Station (inside Queen's Square Yokohama) |
-| [Shin Yokohama Prince Hotel](https://bizintokyo.com/en/venues/shin-yokohama-prince-hotel/) | Hotel | Symphonia: 1,300 (theater) / 800 (buffet) | About 2 min walk from Shin-Yokohama Station |
-| [InterContinental Yokohama Grand](https://bizintokyo.com/en/venues/intercontinental-yokohama-grand/) | Hotel | Ballroom: 700 (theater) / 430 (seated) / 700 (standing) | About 5 min walk from Minatomirai Station / about 12 min from JR Sakuragicho Station |
+| [Yokohama Bay Hotel Tokyu](/en/venues/yokohama-bay-hotel-tokyu/) | Hotel | Queen's Grand Ballroom: 1,400 (theater) / 1,200 (standing) | Directly connected to Minatomirai Station (inside Queen's Square Yokohama) |
+| [Shin Yokohama Prince Hotel](/en/venues/shin-yokohama-prince-hotel/) | Hotel | Symphonia: 1,300 (theater) / 800 (buffet) | About 2 min walk from Shin-Yokohama Station |
+| [InterContinental Yokohama Grand](/en/venues/intercontinental-yokohama-grand/) | Hotel | Ballroom: 700 (theater) / 430 (seated) / 700 (standing) | About 5 min walk from Minatomirai Station / about 12 min from JR Sakuragicho Station |
 
 Capacities are the figures published on each venue's official website. The official sources are listed in each venue guide. Theater style (chairs only) holds the most people; layouts with desks or food hold fewer.
 

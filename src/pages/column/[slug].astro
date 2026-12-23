@@ -27,9 +27,21 @@ const updatedDisplay = hasUpdate ? formatDateJP(entry.data.updated!) : undefined
 // Articles with an English counterpart carry its slug in `altSlug`.
 const enAltPath = entry.data.altSlug ? `/en/column/${entry.data.altSlug}/` : undefined;
 const ogImage = entry.data.heroImage ? new URL(entry.data.heroImage, Astro.site).toString() : undefined;
+
+const publisher = { '@type': 'Organization', name: 'Conectando', url: new URL('/', Astro.site).toString() };
+const jsonLd = [{
+  '@type': 'Article',
+  headline: entry.data.title,
+  datePublished: entry.data.date.toISOString().slice(0, 10),
+  ...(hasUpdate && { dateModified: entry.data.updated!.toISOString().slice(0, 10) }),
+  ...(ogImage && { image: ogImage }),
+  author: publisher,
+  publisher,
+  mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).toString(),
+}];
 ---
 
-<BaseLayout title={`${entry.data.title} | Conectando`} rawTitle description={entry.data.description} altEnPath={enAltPath} ogImage={ogImage}>
+<BaseLayout title={`${entry.data.title} | Conectando`} rawTitle description={entry.data.description} altEnPath={enAltPath} ogImage={ogImage} ogType="article" jsonLd={jsonLd}>
 
   {entry.data.heroImage && (
     <div class="detail-hero">
@@ -58,7 +70,7 @@ const ogImage = entry.data.heroImage ? new URL(entry.data.heroImage, Astro.site)
     <ColumnContactPrompt />
 
     <div class="back-row">
-      <a href="/column" class="back-link">← 一覧に戻る</a>
+      <a href="/column/" class="back-link">← 一覧に戻る</a>
     </div>
   </div>
 
@@ -143,6 +155,12 @@ const ogImage = entry.data.heroImage ? new URL(entry.data.heroImage, Astro.site)
   color: var(--color-brand);
   margin: 2.25rem 0 .75rem;
   line-height: 1.5;
+}
+/* 見出しの会場名リンク：本文のリンクと同じ下線（紺の見出しのままだと押せることが分からない） */
+.detail-body-wrap :global(h3 a) {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .2em;
 }
 .detail-body-wrap :global(p.lead) {
   font-size: 1.125rem;

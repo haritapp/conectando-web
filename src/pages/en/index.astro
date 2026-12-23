@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { imageSize } from '../../lib/image-size';
 import { formatDateDot } from '../../lib/date';
 import ContactCTA from '../../components/ContactCTA.astro';
 import { getVenues, maxCapacity } from '../../lib/venues';
@@ -13,28 +14,28 @@ const services = [
     tag: 'core',
     title: 'Event operations in English',
     desc: 'Planning, venue, speakers and on-site operations, end to end.',
-    href: '/en/service#service-1',
+    href: '/en/service/#service-1',
   },
   {
     num: '02',
     tag: '',
     title: 'Attendee logistics and promotion',
     desc: 'Reach attendees through our media, BizinTokyo.',
-    href: '/en/service#service-4',
+    href: '/en/service/#service-4',
   },
   {
     num: '03',
     tag: '',
     title: 'Delegations and tours',
     desc: 'Company visits and site tours for visiting guests.',
-    href: '/en/service#service-2',
+    href: '/en/service/#service-2',
   },
   {
     num: '04',
     tag: '',
     title: 'Japan Market Entry / Recruitment',
     desc: 'Market entry and hiring support in Japan.',
-    href: '/en/service#service-3',
+    href: '/en/service/#service-3',
   },
 ];
 
@@ -42,19 +43,19 @@ const cases = [
   {
     title: 'Gate to India & Africa 2025',
     summary: 'Official IVS side event · approx. 200 attendees',
-    href: '/en/case/detail/gatetoindiaafrica2025',
+    href: '/en/case/detail/gatetoindiaafrica2025/',
     img: '/images/top/case-gatetoindiaafrica2025.webp',
   },
   {
     title: 'New York Silicon Alley Meetup #12',
     summary: 'SusHi Tech Tokyo 2025 side event · 131 attendees',
-    href: '/en/case/detail/newyorksiliconalley12',
+    href: '/en/case/detail/newyorksiliconalley12/',
     img: '/images/top/case-newyorksiliconalley.webp',
   },
   {
     title: 'India & Africa Founders and Investors Meetup in Kyoto',
     summary: 'IVS side event in Kyoto · 100 attendees',
-    href: '/en/case/detail/indoafrica2025',
+    href: '/en/case/detail/indoafrica2025/',
     img: '/images/top/case-indiaafrica-kyoto.webp',
   },
 ];
@@ -109,7 +110,7 @@ const news = newsItemsEN.slice(0, 3).map(n => ({ date: formatNewsDateDotEN(n.dat
     </div>
    </div>
    <figure class="hero-fig">
-    <img src="/images/top/hero-gatetoindiaafrica-crop.webp" alt="Group photo from Gate to India & Africa 2025" width="860" height="585" loading="eager" />
+    <img src="/images/top/hero-gatetoindiaafrica-crop.webp" alt="Group photo from Gate to India & Africa 2025" width="860" height="585" loading="eager" fetchpriority="high" />
     <figcaption>Gate to India &amp; Africa 2025</figcaption>
    </figure>
   </div>
@@ -124,7 +125,7 @@ const news = newsItemsEN.slice(0, 3).map(n => ({ date: formatNewsDateDotEN(n.dat
         <li class:list={['svc-item', { 'svc-item-core': s.tag }]}>
           <a href={s.href} class="svc-link">
             <div class="svc-eyebrow">{s.num}{s.tag && <> · {s.tag}</>}</div>
-            <h3 class="svc-title">{s.title}<span class="svc-tag-mobile">{s.tag}</span></h3>
+            <h3 class="svc-title">{s.title}{s.tag && <span class="svc-tag-mobile">{s.tag}</span>}</h3>
             <p class="svc-desc">{s.desc}</p>
           </a>
         </li>
@@ -138,12 +139,12 @@ const news = newsItemsEN.slice(0, 3).map(n => ({ date: formatNewsDateDotEN(n.dat
   <div class="sec-body">
     <div class="sec-head-row">
       <div class="sec-label">CASE</div>
-      <a href="/en/case" class="text-cta">See all case studies <span class="btn-dot">●</span></a>
+      <a href="/en/case/" class="text-cta">See all case studies <span class="btn-dot">●</span></a>
     </div>
     <div class="case-grid">
       {cases.map(c => (
         <a href={c.href} class="case-card">
-          <img src={c.img} alt={c.title} class="case-img" loading="lazy" />
+          <img src={c.img} alt={c.title} class="case-img" loading="lazy" {...imageSize(c.img)} />
           <h3 class="case-title">{c.title}</h3>
           <p class="case-summary">{c.summary}</p>
         </a>
@@ -176,12 +177,12 @@ const news = newsItemsEN.slice(0, 3).map(n => ({ date: formatNewsDateDotEN(n.dat
     <div class="col-block">
       <div class="sec-head-row">
         <div class="sec-label">COLUMN</div>
-        <a href="/en/column" class="text-cta">See all columns <span class="btn-dot">●</span></a>
+        <a href="/en/column/" class="text-cta">See all columns <span class="btn-dot">●</span></a>
       </div>
       <div class="col-grid">
         {columns.map(c => (
           <a href={c.href} class="col-card">
-            {c.img && <img src={c.img} alt={c.title} class="col-img" loading="lazy" />}
+            {c.img && <img src={c.img} alt={c.title} class="col-img" loading="lazy" {...imageSize(c.img)} />}
             <span class="col-date">{c.date}</span>
             <span class="col-title">{c.title}</span>
           </a>
@@ -192,13 +193,13 @@ const news = newsItemsEN.slice(0, 3).map(n => ({ date: formatNewsDateDotEN(n.dat
     <div class="vn-block">
       <div class="sec-head-row">
         <div class="sec-label">VENUES</div>
-        <a href="/en/venues" class="text-cta">See all venues <span class="btn-dot">●</span></a>
+        <a href="/en/venues/" class="text-cta">See all venues <span class="btn-dot">●</span></a>
       </div>
       <p class="vn-lead">A venue list for people who run events. Search by capacity, size and area, and find floor plans and price lists, the venues’ official rules on load-in and waiting rooms, and nearby print shops and Don Quijote on a single page.</p>
       <div class="col-grid">
         {topVenues.map(({ v, cap }) => (
           <a href={venuePathI(v.slug, 'en')} class="col-card">
-            {v.photo && <img src={v.photo.src} alt={v.nameEn} class="col-img" loading="lazy" />}
+            {v.photo && <img src={v.photo.src} alt={v.nameEn} class="col-img" loading="lazy" {...imageSize(v.photo.src)} />}
             <span class="col-date">{TYPE_LABEL_I.en[v.type]} · {AREA_LABEL_I.en[v.area] ?? ''}</span>
             <span class="col-title">{v.nameEn}</span>
             {cap && <span class="col-date">Up to {formatNumberI(cap.people, 'en')} people ({LAYOUT_LABEL_I.en[cap.layout]})</span>}
@@ -209,7 +210,7 @@ const news = newsItemsEN.slice(0, 3).map(n => ({ date: formatNewsDateDotEN(n.dat
     <div class="news-block">
       <div class="sec-head-row">
         <div class="sec-label">NEWS</div>
-        <a href="/en/news" class="text-cta">See all news <span class="btn-dot">●</span></a>
+        <a href="/en/news/" class="text-cta">See all news <span class="btn-dot">●</span></a>
       </div>
       <ul class="cn-list" role="list">
         {news.map(n => (

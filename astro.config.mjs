@@ -30,7 +30,7 @@ export default defineConfig({
     locales: ['ja', 'en'],
     routing: { prefixDefaultLocale: false },
   },
-  integrations: [sitemap()],
+  integrations: [sitemap({ filter: (page) => !/\/404\/?$/.test(page) })],
   // Column articles migrated from hand-written .astro to Markdown must render
   // with byte-identical text (straight quotes/apostrophes as written), so the
   // default smartypants typographic transform is disabled site-wide.

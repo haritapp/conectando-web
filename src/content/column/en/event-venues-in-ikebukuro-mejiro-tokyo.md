@@ -46,14 +46,14 @@ Journey times and fares change by time of day, so check each operator's official
 
 | Venue | Type | Largest room capacity | From the nearest station |
 |---|---|---|---|
-| [Tokyo Tatemono Brillia HALL](https://bizintokyo.com/en/venues/brillia-hall-ikebukuro/) | Rental hall | Theater: 1,248 seats (fixed seating, including 15 wheelchair spaces) | 4 min walk from Ikebukuro Station East Exit (North) Exit 32 |
-| [Gakushuin Centennial Hall](https://bizintokyo.com/en/venues/gakushuin-centennial-hall/) | Rental hall | Main Hall (Seido): 1,140 (layout not stated) | 30 sec walk from Mejiro Station (JR Yamanote Line) / 7 min from Zoshigaya Station Exit 3 (Fukutoshin Line) (directions to Gakushuin University Mejiro Campus) |
-| [Hotel Metropolitan Ikebukuro](https://bizintokyo.com/en/venues/hotel-metropolitan-ikebukuro/) | Hotel | Fuji (full room): 800 (theater) / 700 (standing) | 1 min walk from JR Ikebukuro Station Metropolitan Gate (7:00–23:00) / 3 min from Ikebukuro Station West Exit (South) |
-| [Sunshine City](https://bizintokyo.com/en/venues/sunshine_city/) | Rental hall | Conference Room 4+5 and Room 6–9 (same capacity): 336 (theater) / 200 (standing) | About 3 min walk from Higashi-Ikebukuro Station (Yurakucho Line) / about 8 min from Ikebukuro Station Exit 35 |
-| [Toshima Civic Center](https://bizintokyo.com/en/venues/toshima-civic-center/) | Rental hall | Multipurpose Hall: 324 (theater) (when the stage is used, up to 408 seats including the upper-level seats; layout not stated) | 7 min walk from Ikebukuro Station East Exit |
-| [OWLSPOT THEATRE](https://bizintokyo.com/en/venues/owlspot/) | Rental hall | Theater: 301 seats (fixed seating) | Directly connected to Higashi-Ikebukuro Station Exits 6 and 7 (Yurakucho Line) / 10 min walk from JR Ikebukuro Station East Exit |
-| [Jiyu Gakuen Myonichikan](https://bizintokyo.com/en/venues/jiyu-gakuen-myonichikan/) | Unique venue | Auditorium: 272 (layout not stated) | 5 min walk from Ikebukuro Station Metropolitan Exit / 7 min from JR Mejiro Station |
-| [IKE Biz Toshima Plaza](https://bizintokyo.com/en/venues/ike-biz/) | Small to mid-size space | Multipurpose Hall: 250 (theater) | About 10 min walk from Ikebukuro Station West Exit (about 7 min from the Metropolitan Gate) |
+| [Tokyo Tatemono Brillia HALL](/en/venues/brillia-hall-ikebukuro/) | Rental hall | Theater: 1,248 seats (fixed seating, including 15 wheelchair spaces) | 4 min walk from Ikebukuro Station East Exit (North) Exit 32 |
+| [Gakushuin Centennial Hall](/en/venues/gakushuin-centennial-hall/) | Rental hall | Main Hall (Seido): 1,140 (layout not stated) | 30 sec walk from Mejiro Station (JR Yamanote Line) / 7 min from Zoshigaya Station Exit 3 (Fukutoshin Line) (directions to Gakushuin University Mejiro Campus) |
+| [Hotel Metropolitan Ikebukuro](/en/venues/hotel-metropolitan-ikebukuro/) | Hotel | Fuji (full room): 800 (theater) / 700 (standing) | 1 min walk from JR Ikebukuro Station Metropolitan Gate (7:00–23:00) / 3 min from Ikebukuro Station West Exit (South) |
+| [Sunshine City](/en/venues/sunshine-city/) | Rental hall | Conference Room 4+5 and Room 6–9 (same capacity): 336 (theater) / 200 (standing) | About 3 min walk from Higashi-Ikebukuro Station (Yurakucho Line) / about 8 min from Ikebukuro Station Exit 35 |
+| [Toshima Civic Center](/en/venues/toshima-civic-center/) | Rental hall | Multipurpose Hall: 324 (theater) (when the stage is used, up to 408 seats including the upper-level seats; layout not stated) | 7 min walk from Ikebukuro Station East Exit |
+| [OWLSPOT THEATRE](/en/venues/owlspot/) | Rental hall | Theater: 301 seats (fixed seating) | Directly connected to Higashi-Ikebukuro Station Exits 6 and 7 (Yurakucho Line) / 10 min walk from JR Ikebukuro Station East Exit |
+| [Jiyu Gakuen Myonichikan](/en/venues/jiyu-gakuen-myonichikan/) | Unique venue | Auditorium: 272 (layout not stated) | 5 min walk from Ikebukuro Station Metropolitan Exit / 7 min from JR Mejiro Station |
+| [IKE Biz Toshima Plaza](/en/venues/ike-biz/) | Small to mid-size space | Multipurpose Hall: 250 (theater) | About 10 min walk from Ikebukuro Station West Exit (about 7 min from the Metropolitan Gate) |
 
 Capacities are the figures published on each venue's official website. The official sources are listed in each venue guide. Theater style (chairs only) holds the most people; layouts with desks or food hold fewer.
 

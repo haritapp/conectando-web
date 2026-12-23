@@ -46,13 +46,13 @@ Journey times and fares change by time of day, so check each operator's official
 
 | Venue | Type | Largest room capacity | From the nearest station |
 |---|---|---|---|
-| [TOKYO ARIAKE ARENA](https://bizintokyo.com/en/venues/ariake_arena/) | Arena | Main arena: up to about 15,000 seats (including 2,928 movable seats) | About 8 min walk from Ariake-tennis-no-mori Station and Shin-toyosu Station (Yurikamome) |
-| [Grand Nikko Tokyo Daiba](https://bizintokyo.com/en/venues/grand-nikko-tokyo-daiba/) | Hotel | Palais Royal (full room): 3,300 (theater) / 1,668 (seated) / 3,200 (standing) | Directly connected to Daiba Station (Yurikamome) / about 10 min walk from Tokyo Teleport Station (Rinkai Line) |
-| [Hilton Tokyo Odaiba](https://bizintokyo.com/en/venues/hilton-tokyo-odaiba/) | Hotel | Pegasus (full room): 1,564 (theater) / 1,600 (standing) (see note below) | Directly connected to Daiba Station (Yurikamome) / about 10 min walk from Tokyo Teleport Station (Rinkai Line) |
-| [Tokyo Big Sight](https://bizintokyo.com/en/venues/tokyo_big_sight/) | Large convention facility | Conference Tower, Reception Hall: 1,100 (theater) | About 3 min walk from Tokyo Big Sight Station (Yurikamome) / about 7 min from Kokusai-tenjijo Station (Rinkai Line) |
-| [TFT Hall (Tokyo Big Sight)](https://bizintokyo.com/en/venues/tft-hall/) | Rental hall | Hall 1000: 900 (theater) | About 1 min walk from Tokyo Big Sight Station (Yurikamome) / about 5 min from Kokusai-tenjijo Station (Rinkai Line) |
-| [Ariake Central Tower Hall & Conference](https://bizintokyo.com/en/venues/ariake-central-tower-hall-conference/) | Rental hall | Hall B (4F): 595 (theater) | 4 min walk from Tokyo Big Sight Station (Yurikamome) / 5 min from Kokusai-tenjijo Station (Rinkai Line) |
-| [Bellesalle Ariake Conference Center](https://bizintokyo.com/en/venues/bellesalle-ariake-conference/) | Meeting and training facility | Room 5+6+7 (combined): 228 (classroom, with desks) | About 4 min walk from Ariake-tennis-no-mori Station (Yurikamome) |
+| [TOKYO ARIAKE ARENA](/en/venues/ariake-arena/) | Arena | Main arena: up to about 15,000 seats (including 2,928 movable seats) | About 8 min walk from Ariake-tennis-no-mori Station and Shin-toyosu Station (Yurikamome) |
+| [Grand Nikko Tokyo Daiba](/en/venues/grand-nikko-tokyo-daiba/) | Hotel | Palais Royal (full room): 3,300 (theater) / 1,668 (seated) / 3,200 (standing) | Directly connected to Daiba Station (Yurikamome) / about 10 min walk from Tokyo Teleport Station (Rinkai Line) |
+| [Hilton Tokyo Odaiba](/en/venues/hilton-tokyo-odaiba/) | Hotel | Pegasus (full room): 1,564 (theater) / 1,600 (standing) (see note below) | Directly connected to Daiba Station (Yurikamome) / about 10 min walk from Tokyo Teleport Station (Rinkai Line) |
+| [Tokyo Big Sight](/en/venues/tokyo-big-sight/) | Large convention facility | Conference Tower, Reception Hall: 1,100 (theater) | About 3 min walk from Tokyo Big Sight Station (Yurikamome) / about 7 min from Kokusai-tenjijo Station (Rinkai Line) |
+| [TFT Hall (Tokyo Big Sight)](/en/venues/tft-hall/) | Rental hall | Hall 1000: 900 (theater) | About 1 min walk from Tokyo Big Sight Station (Yurikamome) / about 5 min from Kokusai-tenjijo Station (Rinkai Line) |
+| [Ariake Central Tower Hall & Conference](/en/venues/ariake-central-tower-hall/) | Rental hall | Hall B (4F): 595 (theater) | 4 min walk from Tokyo Big Sight Station (Yurikamome) / 5 min from Kokusai-tenjijo Station (Rinkai Line) |
+| [Bellesalle Ariake Conference Center](/en/venues/bellesalle-ariake-conference/) | Meeting and training facility | Room 5+6+7 (combined): 228 (classroom, with desks) | About 4 min walk from Ariake-tennis-no-mori Station (Yurikamome) |
 
 Capacities are the figures published on each venue's official website. The official sources are listed in each venue guide. Theater style (chairs only) holds the most people; layouts with desks or food hold fewer.
 

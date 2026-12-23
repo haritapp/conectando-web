@@ -124,6 +124,12 @@ const faqs = isEn
       { q: '会場はどこがいいですか？', a: '人数と日程を伺って候補を出します。先にご自分で探したい方は、収容人数で絞り込める会場リストをどうぞ。', link: { href: '/venues/', label: '会場リストを見る →' } },
     ];
 
+// 画面に出ている「よく聞かれること」と同じ文面を構造化データにする
+const jsonLd = [{
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+}];
+
 const js = {
   APPS_SCRIPT_URL,
   TURNSTILE_SITE_KEY,
@@ -138,7 +144,7 @@ const js = {
 };
 ---
 
-<BaseLayout title={T.title} description={T.description} rawTitle={isEn}>
+<BaseLayout title={T.title} description={T.description} rawTitle={isEn} jsonLd={jsonLd}>
 
   <!-- 上の帯 -->
   <section class="cs-hero">
@@ -248,7 +254,7 @@ const js = {
           <div class="field-group checkbox-group">
             <label class="checkbox-label">
               <input type="checkbox" class="checkbox-input" name="_consent" id="consent" required />
-              <span>{T.agreePre}<a href={`${base}/policy`} class="privacy-link" target="_blank" rel="noopener">{T.agreeLink}</a>{T.agreePost}</span>
+              <span>{T.agreePre}<a href={`${base}/policy/`} class="privacy-link" target="_blank" rel="noopener">{T.agreeLink}</a>{T.agreePost}</span>
             </label>
           </div>
 
@@ -262,7 +268,7 @@ const js = {
 
           <p class="cs-notes">
             {T.note1}<br />
-            {T.note2pre}<a href={`${base}/contact`}>{T.note2link}</a>{T.note2post}
+            {T.note2pre}<a href={`${base}/contact/`}>{T.note2link}</a>{T.note2post}
           </p>
         </form>
       </div>
@@ -305,7 +311,7 @@ const js = {
             <div class="cs-case-body">
               <h3>{c.title}</h3>
               <p>{c.meta}<br />{c.org}</p>
-              <a href={`${base}/case/detail/${c.slug}`}>{T.viewCase}</a>
+              <a href={`${base}/case/detail/${c.slug}/`}>{T.viewCase}</a>
             </div>
           </article>
         ))}

@@ -67,7 +67,7 @@ export async function getStaticPaths() {
       date:     'May 14, 2024',
       service:  'Event operations in English',
       services: ['Venue Arrangement', 'Layout Design', 'Session Building', 'Marketing & Promotion', 'Catering', 'Event Website'],
-      overview: 'On May 14, 2024, "Tokyo Startup Diversity Day" was held at Google for Startups Campus Tokyo.\n\nOrganised as a side event of SusHi Tech Tokyo 2025 — a Tokyo Metropolitan Government initiative — this event was designed to explore diversity and the importance of innovation in startups. Hosted by Yazawa Ventures and co-sponsored by Dell Technologies, the event featured in-depth discussions on topics including gender balance, multinational teams, and the intersection of startups and parenting.',
+      overview: 'On May 14, 2024, "Tokyo Startup Diversity Day" was held at Google for Startups Campus Tokyo.\n\nOrganised as a side event of SusHi Tech Tokyo 2024 — a Tokyo Metropolitan Government initiative — this event was designed to explore diversity and the importance of innovation in startups. Hosted by Yazawa Ventures and co-sponsored by Dell Technologies, the event featured in-depth discussions on topics including gender balance, multinational teams, and the intersection of startups and parenting.',
       organizers: [
         { label: 'Yazawa Ventures', href: 'https://yazawa.vc/' },
       ],
@@ -149,7 +149,7 @@ const { caseData: c } = Astro.props;
 const ogImage = c.img ? new URL(c.img, Astro.site).toString() : undefined;
 ---
 
-<BaseLayout title={`${c.title} | Conectando`} rawTitle description={`Case study: ${c.title} (${c.date}).`} ogImage={ogImage}>
+<BaseLayout title={`${c.title} | Conectando`} rawTitle description={`Case study: ${c.title} (${c.date}).`} ogImage={ogImage} ogType="article">
 
   <div class="detail-hero">
     <img src={c.img} alt={c.title} class="hero-img" />
@@ -245,7 +245,7 @@ const ogImage = c.img ? new URL(c.img, Astro.site).toString() : undefined;
     <ColumnContactPrompt source="case_prompt" />
 
     <div class="back-row">
-      <a href="/en/case" class="back-link">← Back to case studies</a>
+      <a href="/en/case/" class="back-link">← Back to case studies</a>
     </div>
   </div>
 

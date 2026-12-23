@@ -13,7 +13,7 @@ export async function getStaticPaths() {
       date: '2026-03-13',
       badge: 'コーポレート',
       blocks: [
-        { type: 'p', text: 'Conectando.Incは、東京で開催されるビジネスカンファレンス、展示会、ネットワーキングイベントなどの情報を発信するメディアサイト「BizinTokyo）を開設いたしました。' },
+        { type: 'p', text: 'Conectando株式会社は、東京で開催されるビジネスカンファレンス、展示会、ネットワーキングイベントなどの情報を発信するメディアサイト「BizinTokyo」を開設いたしました。' },
         { type: 'p', text: 'BizinTokyoでは、SusHi Tech Tokyo 2025をはじめとする大型イベントの最新情報、会場ガイド、参加レポートなど、東京のビジネスシーンに役立つコンテンツを日英バイリンガルでお届けしています。' },
         { type: 'p', text: 'ぜひご覧ください。' },
         { type: 'link', text: 'https://bizintokyo.com' },
@@ -46,7 +46,7 @@ export async function getStaticPaths() {
 
         { type: 'h2', text: '■アンバサダー就任概要' },
         { type: 'ul', items: [
-          '活動期間：1月24（就任日）～イベント当日 ※イベント会期：2025年5月8日（木）～10日（土）',
+          '活動期間：1月24日（就任日）～イベント当日 ※イベント会期：2025年5月8日（木）～10日（土）',
           '役割：同イベントが公式に認定するアンバサダーとして、イベントの広報活動に寄与する',
           '会場：東京ビッグサイト東展示棟4～6ホール(東京都江東区有明3-11-1)',
           '主催：SusHi Tech Tokyo 2025実行委員会',
@@ -62,7 +62,7 @@ export async function getStaticPaths() {
         ]},
 
         { type: 'h2', text: '■主催者概要' },
-        { type: 'p', text: 'SusHi Tech Tokyo 2025ム実行委員会は、以下の組織から構成されています。' },
+        { type: 'p', text: 'SusHi Tech Tokyo 2025実行委員会は、以下の組織から構成されています。' },
         { type: 'ul', items: [
           '東京都',
           '一般社団法人日本経済団体連合会',
@@ -131,7 +131,7 @@ const displayDate = formatNewsDateJP(n.date);
     <ShareButtons lang="ja" size="normal" contentType="news" />
 
     <div class="back-row">
-      <a href="/news" class="back-link">← 一覧に戻る</a>
+      <a href="/news/" class="back-link">← 一覧に戻る</a>
     </div>
   </div>
 

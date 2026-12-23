@@ -50,7 +50,7 @@ Before choosing a venue, it is also worth asking whether that many people will r
 
 ## Up to 100 people
 
-### CIC Tokyo
+### [CIC Tokyo](/en/venues/cic-tokyo/)
 
 https://bizintokyo.com/en/venues/cic-tokyo/
 
@@ -64,7 +64,7 @@ https://bizintokyo.com/en/venues/cic-tokyo/
 
 ## 101–200 people
 
-### The Royal Park Hotel Iconic Tokyo Shiodome
+### [The Royal Park Hotel Iconic Tokyo Shiodome](/en/venues/royal-park-hotel-iconic-shiodome/)
 
 https://bizintokyo.com/en/venues/royal-park-hotel-iconic-shiodome/
 
@@ -72,7 +72,7 @@ https://bizintokyo.com/en/venues/royal-park-hotel-iconic-shiodome/
 - Chairs only: 180 / Standing reception: 160
 - Nearest station: about 3 minutes' walk from JR Shimbashi Station (Shiodome Exit)
 
-### SHIBUYA QWS Scramble Hall
+### [SHIBUYA QWS Scramble Hall](/en/venues/shibuya-qws/)
 
 https://bizintokyo.com/en/venues/shibuyaqws/
 
@@ -80,7 +80,7 @@ https://bizintokyo.com/en/venues/shibuyaqws/
 - Chairs only: approx. 200 / Party: approx. 100
 - Nearest station: directly connected to Shibuya Station
 
-### Global Business Hub Tokyo
+### [Global Business Hub Tokyo](/en/venues/global-business-hub-tokyo/)
 
 https://bizintokyo.com/en/venues/global-business-hub-tokyo/
 
@@ -92,7 +92,7 @@ https://bizintokyo.com/en/venues/global-business-hub-tokyo/
 
 ## 201–300 people
 
-### K-Stage O!
+### [K-Stage O!](/en/venues/k-stage-o/)
 
 https://bizintokyo.com/en/venues/k-stage-o/
 
@@ -100,7 +100,7 @@ https://bizintokyo.com/en/venues/k-stage-o/
 - Capacity: 207 seats when seated (layout not specified)
 - Nearest station: 3 minutes' walk from Higashi-Shinjuku Station, Exit A1
 
-### Libra Hall (Minato City Gender Equality Center)
+### [Libra Hall (Minato City Gender Equality Center)](/en/venues/minato-libra-hall/)
 
 https://bizintokyo.com/en/venues/minato-libra-hall/
 
@@ -109,7 +109,7 @@ https://bizintokyo.com/en/venues/minato-libra-hall/
 - Nearest station: 5 minutes' walk from the East Exit of JR Tamachi Station; 6 minutes' walk from Mita Station (Toei), Exit A6
 - Note: the hall is normally rented with a flat floor. To use the stage or the seating, contact the venue at least one month before your event (per the official website)
 
-### Andaz Tokyo
+### [Andaz Tokyo](/en/venues/andaz-tokyo/)
 
 https://bizintokyo.com/en/venues/andaz-tokyo/
 
@@ -117,7 +117,7 @@ https://bizintokyo.com/en/venues/andaz-tokyo/
 - Chairs only: 224 / Reception: 150
 - Nearest station: directly connected to Toranomon Hills Station (Hibiya Line) via Exit B1, about 3 minutes' walk
 
-### Shinagawa Season Terrace Conference
+### [Shinagawa Season Terrace Conference](/en/venues/shinagawa-season-terrace-conference/)
 
 https://bizintokyo.com/en/venues/shinagawa-season-terrace-conference/
 
@@ -125,7 +125,7 @@ https://bizintokyo.com/en/venues/shinagawa-season-terrace-conference/
 - Chairs only: 247 / Standing reception: 200
 - Nearest station: 6 minutes' walk from JR Shinagawa Station (Konan Exit)
 
-### IKE Biz Toshima Plaza
+### [IKE Biz Toshima Plaza](/en/venues/ike-biz/)
 
 https://bizintokyo.com/en/venues/ike-biz/
 
@@ -133,7 +133,7 @@ https://bizintokyo.com/en/venues/ike-biz/
 - Chairs only: 250
 - Nearest station: about 10 minutes' walk from the West Exit of Ikebukuro Station (about 7 minutes from the Metropolitan Exit)
 
-### Hotel Sunroute Plaza Shinjuku
+### [Hotel Sunroute Plaza Shinjuku](/en/venues/hotel-sunroute-plaza-shinjuku/)
 
 https://bizintokyo.com/en/venues/hotel-sunroute-plaza-shinjuku/
 
@@ -141,7 +141,7 @@ https://bizintokyo.com/en/venues/hotel-sunroute-plaza-shinjuku/
 - Chairs only: 250 / Standing reception: 150
 - Nearest station: 1 minute's walk from Shinjuku Station Exit A1 (Toei Oedo Line); 3 minutes' walk from the JR Shinjuku Station South Exit
 
-### Bellesalle Jimbocho
+### [Bellesalle Jimbocho](/en/venues/bellesalle-jimbocho/)
 
 https://bizintokyo.com/en/venues/bellesalle-jimbocho/
 
@@ -149,7 +149,7 @@ https://bizintokyo.com/en/venues/bellesalle-jimbocho/
 - Chairs only: 266
 - Nearest station: 3 minutes' walk from Kudanshita Station, Exit 5
 
-### Jiyu Gakuen Myonichikan
+### [Jiyu Gakuen Myonichikan](/en/venues/jiyu-gakuen-myonichikan/)
 
 https://bizintokyo.com/en/venues/jiyu-gakuen-myonichikan/
 
@@ -158,7 +158,7 @@ https://bizintokyo.com/en/venues/jiyu-gakuen-myonichikan/
 - Nearest station: 5 minutes' walk from the Metropolitan Exit of Ikebukuro Station; 7 minutes' walk from JR Mejiro Station
 - Note: the building is a nationally designated Important Cultural Property, so uses that do not suit it may be declined
 
-### Bellesalle Toranomon
+### [Bellesalle Toranomon](/en/venues/bellesalle-toranomon/)
 
 https://bizintokyo.com/en/venues/bellesalle-toranomon/
 
@@ -166,7 +166,7 @@ https://bizintokyo.com/en/venues/bellesalle-toranomon/
 - Chairs only: 285
 - Nearest station: 4 minutes' walk from Toranomon Station, Exit 3 (Ginza Line)
 
-### Shangri-La Tokyo
+### [Shangri-La Tokyo](/en/venues/shangri-la-tokyo/)
 
 https://bizintokyo.com/en/venues/shangri-la-tokyo/
 
@@ -174,7 +174,7 @@ https://bizintokyo.com/en/venues/shangri-la-tokyo/
 - Chairs only: 300 / Reception: 250
 - Nearest station: 1 minute's walk from the Nihombashi Exit of JR Tokyo Station; 2 minutes from the Yaesu North Exit
 
-### Tekko Executive Lounge & Conference Rooms
+### [Tekko Executive Lounge & Conference Rooms](/en/venues/tekko-conference/)
 
 https://bizintokyo.com/en/venues/tekko-conference/
 
@@ -182,7 +182,7 @@ https://bizintokyo.com/en/venues/tekko-conference/
 - Chairs only: 300 / Standing reception: 300
 - Nearest station: directly connected to Otemachi Station Exit B10; about 2 minutes' walk from the Yaesu North and Nihombashi Exits of JR Tokyo Station
 
-### Taito Millennium Hall
+### [Taito Millennium Hall](/en/venues/taito-millennium-hall/)
 
 https://bizintokyo.com/en/venues/taito-millennium-hall/
 
