@@ -136,6 +136,11 @@ const L = {
   opacity: 1;
   transform: translateX(-50%) translateY(0);
 }
+/* スマホでは右端のボタンの吹き出しが画面の外にはみ出るので、ボタンの右端にそろえる */
+@media (max-width: 480px) {
+  .share-small .share-copied-toast { left: auto; right: 0; transform: translateY(4px); }
+  .share-small .share-copied-toast.is-visible { transform: translateY(0); }
+}
 </style>
 
 <script>
