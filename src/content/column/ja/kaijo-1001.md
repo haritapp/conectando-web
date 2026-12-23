@@ -74,7 +74,7 @@ keywords: ["東京 イベント会場 1000人以上", "東京 カンファレン
 
 ## 1,001〜1,500人
 
-### 新宿住友ホール
+### [新宿住友ホール](/venues/shinjuku-sumitomo-hall/)
 
 https://bizintokyo.com/venues/shinjuku-sumitomo-hall/
 
@@ -82,7 +82,7 @@ https://bizintokyo.com/venues/shinjuku-sumitomo-hall/
 - 椅子だけ：1,050人
 - 最寄り駅：大江戸線「都庁前駅」A6出口 直結、丸ノ内線「西新宿駅」2番出口 徒歩4分
 
-### 台東区立浅草公会堂
+### [台東区立浅草公会堂](/venues/taito-asakusa-kokaido/)
 
 https://bizintokyo.com/venues/asakusa-public-hall/
 
@@ -90,7 +90,7 @@ https://bizintokyo.com/venues/asakusa-public-hall/
 - 人数：1,070席（固定席。ほかに車椅子スペース4席分）
 - 最寄り駅：つくばエクスプレス「浅草駅」A1出口 徒歩3分、銀座線「浅草駅」1番・3番出口 徒歩5分
 
-### 東京ビッグサイト
+### [東京ビッグサイト](/venues/tokyo-big-sight/)
 
 https://bizintokyo.com/venues/tokyo_big_sight/
 
@@ -99,7 +99,7 @@ https://bizintokyo.com/venues/tokyo_big_sight/
 - 最寄り駅：ゆりかもめ「東京ビッグサイト駅」徒歩約3分、りんかい線「国際展示場駅」徒歩約7分
 - ※会議棟の国際会議場は1,000席（固定席992席＋可動席8席）。展示棟の椅子だけの人数は公式サイトに記載なし
 
-### 早稲田大学大隈記念講堂
+### [早稲田大学大隈記念講堂](/venues/waseda-okuma-auditorium/)
 
 https://bizintokyo.com/venues/waseda-okuma-auditorium/
 
@@ -107,7 +107,7 @@ https://bizintokyo.com/venues/waseda-okuma-auditorium/
 - 人数：1,121席（並べ方の記載なし。1階637席・2階232席・3階252席）
 - 最寄り駅：東西線「早稲田駅」徒歩5分、都電荒川線「早稲田駅」徒歩5分
 
-### 渋谷ヒカリエ ヒカリエホール
+### [渋谷ヒカリエ ヒカリエホール](/venues/hikarie-hall/)
 
 https://bizintokyo.com/venues/hikarie/
 
@@ -116,7 +116,7 @@ https://bizintokyo.com/venues/hikarie/
 - 最寄り駅：「渋谷駅」直結（東急線・半蔵門線・副都心線はB5出口、銀座線は1階、JR・井の頭線は2階の連絡通路）
 - ※公式サイトの一体利用の欄は「ホールA 864席／ホールB 264席」と別々の書き方で、合計の数字は書いていない
 
-### 学習院創立百周年記念会館
+### [学習院創立百周年記念会館](/venues/gakushuin-centennial-hall/)
 
 https://bizintokyo.com/venues/gakushuin-centennial-hall/
 
@@ -124,7 +124,7 @@ https://bizintokyo.com/venues/gakushuin-centennial-hall/
 - 人数：1,140人（並べ方の記載なし）
 - 最寄り駅：JR山手線「目白駅」徒歩30秒、副都心線「雑司が谷駅」3番出口 徒歩7分（学習院大学 目白キャンパスへの行き方。会館の公式ページには最寄り駅の記載なし）
 
-### グランド ハイアット 東京
+### [グランド ハイアット 東京](/venues/grand-hyatt-tokyo/)
 
 https://bizintokyo.com/venues/grand_hyatt_tokyo/
 
@@ -132,7 +132,7 @@ https://bizintokyo.com/venues/grand_hyatt_tokyo/
 - 椅子だけ：1,200人／立食：1,000人
 - 最寄り駅：日比谷線「六本木駅」1C出口 徒歩3分、大江戸線「六本木駅」3番出口 徒歩6分
 
-### 東京建物 Brillia HALL
+### [東京建物 Brillia HALL](/venues/brillia-hall-ikebukuro/)
 
 https://bizintokyo.com/venues/brillia-hall-ikebukuro/
 
@@ -140,7 +140,7 @@ https://bizintokyo.com/venues/brillia-hall-ikebukuro/
 - 人数：1,248席（固定席。車椅子スペース15席を含む）
 - 最寄り駅：「池袋駅」東口（北）32番出口 徒歩4分
 
-### ベルサール汐留
+### [ベルサール汐留](/venues/bellesalle-shiodome/)
 
 https://bizintokyo.com/venues/bellesalle_shiodome/
 
@@ -148,7 +148,7 @@ https://bizintokyo.com/venues/bellesalle_shiodome/
 - 椅子だけ：1,260人
 - 最寄り駅：大江戸線「汐留駅」5番出口 徒歩4分、JR「新橋駅」汐留口 徒歩7分
 
-### 東京ドームホテル
+### [東京ドームホテル](/venues/tokyo-dome-hotel/)
 
 https://bizintokyo.com/venues/tokyo-dome-hotel/
 
@@ -156,7 +156,7 @@ https://bizintokyo.com/venues/tokyo-dome-hotel/
 - 椅子だけ：1,266人／ブッフェ：1,000人
 - 最寄り駅：都営三田線「水道橋駅」A2出口 徒歩約1分、JR総武線「水道橋駅」東口 徒歩約2分、丸ノ内線・南北線「後楽園駅」2番出口 徒歩約5分、大江戸線「春日駅」6番出口 徒歩約6分
 
-### 新横浜プリンスホテル
+### [新横浜プリンスホテル](/venues/shin-yokohama-prince-hotel/)
 
 https://bizintokyo.com/venues/shin-yokohama-prince-hotel/
 
@@ -165,7 +165,7 @@ https://bizintokyo.com/venues/shin-yokohama-prince-hotel/
 - 最寄り駅：JR・新幹線・市営地下鉄「新横浜駅」徒歩約2分
 - ※公式サイトのレイアウト図（PDF）にはシアター1,024席とあり、1,300人と違う（要確認）
 
-### ベルサール東京日本橋
+### [ベルサール東京日本橋](/venues/bellesalle-tokyo-nihonbashi/)
 
 https://bizintokyo.com/venues/bellesalle-tokyo-nihonbashi/
 
@@ -173,7 +173,7 @@ https://bizintokyo.com/venues/bellesalle-tokyo-nihonbashi/
 - 椅子だけ：1,329人
 - 最寄り駅：「日本橋駅」B6出口 直結、JR「東京駅」八重洲北口 徒歩6分
 
-### ベルサール渋谷ファースト
+### [ベルサール渋谷ファースト](/venues/bellesalle-shibuya-first/)
 
 https://bizintokyo.com/venues/bs_shibuyafirst/
 
@@ -181,7 +181,7 @@ https://bizintokyo.com/venues/bs_shibuyafirst/
 - 椅子だけ：1,350人
 - 最寄り駅：「渋谷駅」C1出口 徒歩6分、JR「渋谷駅」東口 徒歩8分
 
-### セルリアンタワー東急ホテル
+### [セルリアンタワー東急ホテル](/venues/cerulean-tower-tokyu/)
 
 https://bizintokyo.com/venues/cerulean-tower-tokyu/
 
@@ -189,7 +189,7 @@ https://bizintokyo.com/venues/cerulean-tower-tokyu/
 - 椅子だけ：1,400人／ブッフェ：1,300人
 - 最寄り駅：「渋谷駅」各線から徒歩約5分
 
-### ヒルトン東京ベイ
+### [ヒルトン東京ベイ](/venues/hilton-tokyo-bay/)
 
 https://bizintokyo.com/venues/hilton-tokyo-bay/
 
@@ -197,7 +197,7 @@ https://bizintokyo.com/venues/hilton-tokyo-bay/
 - 椅子だけ：1,400人／立食：1,200人
 - 最寄り駅：JR京葉線「舞浜駅」から無料シャトルバス約7分、ディズニーリゾートライン「ベイサイド・ステーション」から約1分
 
-### ベルサール新宿グランド
+### [ベルサール新宿グランド](/venues/bellesalle-shinjuku-grand/)
 
 https://bizintokyo.com/venues/bellesalle_shinjuku/
 
@@ -205,7 +205,7 @@ https://bizintokyo.com/venues/bellesalle_shinjuku/
 - 椅子だけ：1,404人
 - 最寄り駅：丸ノ内線「西新宿駅」1番出口 徒歩4分、大江戸線「都庁前駅」A5出口 徒歩8分
 
-### パレスホテル東京
+### [パレスホテル東京](/venues/palace-hotel-tokyo/)
 
 https://bizintokyo.com/venues/palace_hotel_tokyo/
 
@@ -213,7 +213,7 @@ https://bizintokyo.com/venues/palace_hotel_tokyo/
 - 椅子だけ：1,440人／立食：1,200人
 - 最寄り駅：「大手町駅」C13b出口 地下通路で直結、JR「東京駅」丸の内北口 徒歩8分
 
-### ウェスティンホテル東京
+### [ウェスティンホテル東京](/venues/westin-tokyo/)
 
 https://bizintokyo.com/venues/westin-tokyo/
 
@@ -222,7 +222,7 @@ https://bizintokyo.com/venues/westin-tokyo/
 - 最寄り駅：JR「恵比寿駅」東口から恵比寿スカイウォーク経由で、恵比寿ガーデンプレイスまで徒歩約5分
 - ※ホテルは恵比寿ガーデンプレイスの奥にあるため、ホテルまではもう少しかかる
 
-### 東京プリンスホテル
+### [東京プリンスホテル](/venues/tokyo-prince-hotel/)
 
 https://bizintokyo.com/venues/tokyo_prince_hotel/
 
@@ -234,7 +234,7 @@ https://bizintokyo.com/venues/tokyo_prince_hotel/
 
 ## 1,501〜2,000人
 
-### ヒルトン東京お台場
+### [ヒルトン東京お台場](/venues/hilton-tokyo-odaiba/)
 
 https://bizintokyo.com/venues/hilton-tokyo-odaiba/
 
@@ -243,7 +243,7 @@ https://bizintokyo.com/venues/hilton-tokyo-odaiba/
 - 最寄り駅：ゆりかもめ「台場駅」直結、りんかい線「東京テレポート駅」徒歩約10分
 - ※公式サイトのPDF資料にはシアター1,600人とあり、1,564人と違う（要確認）
 
-### 東京オペラシティ コンサートホール
+### [東京オペラシティ コンサートホール](/venues/tokyo-opera-city-concert-hall/)
 
 https://bizintokyo.com/venues/tokyo-opera-city-concert-hall/
 
@@ -251,7 +251,7 @@ https://bizintokyo.com/venues/tokyo-opera-city-concert-hall/
 - 人数：1,632席（固定席）
 - 最寄り駅：京王新線「初台駅」東口 徒歩5分以内
 
-### 帝国ホテル東京
+### [帝国ホテル東京](/venues/imperial-hotel-tokyo/)
 
 https://bizintokyo.com/venues/imperial-hotel-tokyo/
 
@@ -259,7 +259,7 @@ https://bizintokyo.com/venues/imperial-hotel-tokyo/
 - 椅子だけ：1,800人／立食：2,000人
 - 最寄り駅：「日比谷駅」A13出口 徒歩3分、「内幸町駅」A5出口 徒歩3分、JR「有楽町駅」徒歩5分
 
-### 京王プラザホテル
+### [京王プラザホテル](/venues/keio-plaza/)
 
 https://bizintokyo.com/venues/keio_plaza/
 
@@ -267,7 +267,7 @@ https://bizintokyo.com/venues/keio_plaza/
 - 椅子だけ：1,824人／立食：1,120人
 - 最寄り駅：大江戸線「都庁前駅」A1（B1）出口 徒歩1分、「新宿駅」西口 徒歩5分
 
-### 東京たま未来メッセ
+### [東京たま未来メッセ](/venues/tokyo-tama-mirai-messe/)
 
 https://bizintokyo.com/venues/tokyo-tama-mirai-messe/
 
@@ -275,7 +275,7 @@ https://bizintokyo.com/venues/tokyo-tama-mirai-messe/
 - 椅子だけ：1,995人（縦長の並べ方）
 - 最寄り駅：「京王八王子駅」3番出口 徒歩2分、JR「八王子駅」北口 徒歩5分
 
-### ANAインターコンチネンタルホテル東京
+### [ANAインターコンチネンタルホテル東京](/venues/ana-intercontinental-tokyo/)
 
 https://bizintokyo.com/venues/ana_intercontinental/
 
@@ -283,7 +283,7 @@ https://bizintokyo.com/venues/ana_intercontinental/
 - 椅子だけ：2,000人／立食：2,200人
 - 最寄り駅：銀座線・南北線「溜池山王駅」13番出口 徒歩1分、南北線「六本木一丁目駅」3番出口 徒歩2分
 
-### ホテル椿山荘東京
+### [ホテル椿山荘東京](/venues/hotel-chinzanso-tokyo/)
 
 https://bizintokyo.com/venues/hotel-chinzanso-tokyo/
 
@@ -291,7 +291,7 @@ https://bizintokyo.com/venues/hotel-chinzanso-tokyo/
 - 椅子だけ：2,000人／立食：2,000人
 - 最寄り駅：有楽町線「江戸川橋駅」1a出口 徒歩約10分
 
-### シェラトン・グランデ・トーキョーベイ・ホテル
+### [シェラトン・グランデ・トーキョーベイ・ホテル](/venues/sheraton-grande-tokyo-bay/)
 
 https://bizintokyo.com/venues/sheraton-grande-tokyo-bay/
 
@@ -299,7 +299,7 @@ https://bizintokyo.com/venues/sheraton-grande-tokyo-bay/
 - 椅子だけ：2,000人／立食：2,000人
 - 最寄り駅：ディズニーリゾートライン「ベイサイド・ステーション」徒歩1分（JR京葉線「舞浜駅」で乗り換え）
 
-### 新宿住友ビル三角広場
+### [新宿住友ビル三角広場](/venues/shinjuku-sumitomo-sankaku-hiroba/)
 
 https://bizintokyo.com/venues/shinjuku-sumitomo-sankaku-hiroba/
 
@@ -311,7 +311,7 @@ https://bizintokyo.com/venues/shinjuku-sumitomo-sankaku-hiroba/
 
 ## 2,001〜3,000人
 
-### ベルサール高田馬場
+### [ベルサール高田馬場](/venues/bellesalle-takadanobaba/)
 
 https://bizintokyo.com/venues/bellesalle-takadanobaba/
 
@@ -319,7 +319,7 @@ https://bizintokyo.com/venues/bellesalle-takadanobaba/
 - 椅子だけ：2,080人
 - 最寄り駅：JR「高田馬場駅」戸山口 徒歩4分、東西線「高田馬場駅」3番出口 徒歩6分
 
-### ホテルニューオータニ東京
+### [ホテルニューオータニ東京](/venues/hotel-newotani/)
 
 https://bizintokyo.com/venues/hotel_newotani/
 
@@ -327,7 +327,7 @@ https://bizintokyo.com/venues/hotel_newotani/
 - 椅子だけ：2,184人／立食：2,500人
 - 最寄り駅：銀座線・丸ノ内線「赤坂見附駅」D紀尾井町口 徒歩3分、「永田町駅」7番口 徒歩3分
 
-### オークラ東京
+### [オークラ東京](/venues/okura-tokyo/)
 
 https://bizintokyo.com/venues/okura-tokyo/
 
@@ -335,7 +335,7 @@ https://bizintokyo.com/venues/okura-tokyo/
 - 椅子だけ：2,300人／立食：2,000人
 - 最寄り駅：日比谷線「虎ノ門ヒルズ駅」A2a出口 徒歩5分、南北線「六本木一丁目駅」徒歩7分
 
-### 大宮ソニックシティ
+### [大宮ソニックシティ](/venues/omiya-sonic-city/)
 
 https://bizintokyo.com/venues/omiya-sonic-city/
 
@@ -343,7 +343,7 @@ https://bizintokyo.com/venues/omiya-sonic-city/
 - 人数：2,505席（固定席。車椅子席10席を含む）
 - 最寄り駅：「大宮駅」西口 徒歩3分
 
-### ベルサール渋谷ガーデン
+### [ベルサール渋谷ガーデン](/venues/bellesalle-shibuya-garden/)
 
 https://bizintokyo.com/venues/bs_shibuyagarden/
 
@@ -351,7 +351,7 @@ https://bizintokyo.com/venues/bs_shibuyagarden/
 - 椅子だけ：2,700人
 - 最寄り駅：井の頭線「神泉駅」南口 徒歩6分、「渋谷駅」A0出口 徒歩9分、JR「渋谷駅」西口 徒歩10分
 
-### グランドプリンスホテル新高輪
+### [グランドプリンスホテル新高輪](/venues/grand-prince-takanawa/)
 
 https://bizintokyo.com/venues/grand_prince_takanawa/
 
@@ -372,7 +372,7 @@ https://bizintokyo.com/venues/pacifico-yokohama-north/
 - 最寄り駅：みなとみらい線「みなとみらい駅」2番出口（いちょう通り口）から（ノースまでの徒歩分数は公式サイトに記載なし。パシフィコ横浜全体では「みなとみらい駅から徒歩5分」）
 - ※多目的ホール全面（G1〜G8）を使ったときの椅子だけの人数は、公式資料に記載なし
 
-### ザ・プリンス パークタワー東京
+### [ザ・プリンス パークタワー東京](/venues/prince-park-tower-tokyo/)
 
 https://bizintokyo.com/venues/prince-park-tower-tokyo/
 
@@ -380,7 +380,7 @@ https://bizintokyo.com/venues/prince-park-tower-tokyo/
 - 椅子だけ：3,600人／ブッフェ：3,000人
 - 最寄り駅：大江戸線「赤羽橋駅」赤羽橋口 徒歩約2分、三田線「芝公園駅」A4出口 徒歩約3分
 
-### 幕張メッセ
+### [幕張メッセ](/venues/makuhari-messe/)
 
 https://bizintokyo.com/venues/makuhari/
 
@@ -389,7 +389,7 @@ https://bizintokyo.com/venues/makuhari/
 - 最寄り駅：JR京葉線「海浜幕張駅」徒歩約5分
 - ※展示ホールの椅子だけの人数は公式サイトに記載なし。国際会議場のコンベンションホールは椅子だけ1,664人（公式のレイアウト例ページではステージありで1,500人）
 
-### 東京流通センター（TRC）
+### [東京流通センター（TRC）](/venues/tokyo-ryutsu-center/)
 
 https://bizintokyo.com/venues/tokyo-ryutsu-center/
 
@@ -397,7 +397,7 @@ https://bizintokyo.com/venues/tokyo-ryutsu-center/
 - 椅子だけ：約4,200人
 - 最寄り駅：東京モノレール「流通センター駅」徒歩1分
 
-### パシフィコ横浜
+### [パシフィコ横浜](/venues/pacifico-yokohama/)
 
 https://bizintokyo.com/venues/pacifico_yokohama/
 
@@ -405,7 +405,7 @@ https://bizintokyo.com/venues/pacifico_yokohama/
 - 人数：5,000席超（固定席。1階3,260席・2階994席・3階748席）
 - 最寄り駅：「みなとみらい駅」徒歩5分
 
-### 東京国際フォーラム
+### [東京国際フォーラム](/venues/tokyo-international-forum/)
 
 https://bizintokyo.com/venues/international_forum/
 

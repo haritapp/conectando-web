@@ -46,14 +46,14 @@ keywords: ["東京駅 イベント会場", "丸の内 イベント会場", "大�
 
 | 会場 | 種類 | 一番大きい部屋の人数 | 最寄り駅から |
 |---|---|---|---|
-| [パレスホテル東京](https://bizintokyo.com/venues/palace_hotel_tokyo/) | ホテル | 葵：シアター形式 1,440人／立食 1,200人 | 大手町駅 C13b出口から地下通路で直結／JR東京駅 丸の内北口から徒歩約8分 |
-| [ベルサール東京日本橋](https://bizintokyo.com/venues/bellesalle-tokyo-nihonbashi/) | 貸しホール | HALL全体：シアター形式 1,329人 | 日本橋駅 B6出口 直結／JR東京駅 八重洲北口から徒歩約6分 |
-| [ロイヤルパークホテル](https://bizintokyo.com/venues/royal-park-hotel-nihombashi/) | ホテル | ロイヤルホール：シアター形式 1,200人 | 水天宮前駅 4番出口 直結 |
-| [大手町プレイス ホール＆カンファレンス](https://bizintokyo.com/venues/otemachi_place/) | 貸しホール | ホールA+B：シアター形式 744人（縦に並べた場合。横に並べると726人） | 大手町駅 A5出口から徒歩約1分／JR東京駅 丸の内北口から徒歩約7分 |
-| [JPタワー ホール＆カンファレンス](https://bizintokyo.com/venues/jp_tower/) | 貸しホール | ホール：シアター形式 693人 | JR東京駅から徒歩約1分／二重橋前駅から徒歩約2分 |
-| [日本橋三井ホール](https://bizintokyo.com/venues/nihonbashi-hall/) | 貸しホール | シアター形式 690人 | 三越前駅・新日本橋駅 ビル直結 |
-| [大手町三井ホール](https://bizintokyo.com/venues/otemachi-mitsui-hall/) | 貸しホール | ホール：シアター形式 最大638人（ポータブルステージを使う場合）／立食 600人 | 大手町駅 C4・C5出口 直結 |
-| [日経ホール](https://bizintokyo.com/venues/nikkei-hall/) | 貸しホール | 610席（並べ方の記載なし） | 大手町駅 C2b出口 直結／竹橋駅 4番出口から徒歩約2分 |
+| [パレスホテル東京](/venues/palace-hotel-tokyo/) | ホテル | 葵：シアター形式 1,440人／立食 1,200人 | 大手町駅 C13b出口から地下通路で直結／JR東京駅 丸の内北口から徒歩約8分 |
+| [ベルサール東京日本橋](/venues/bellesalle-tokyo-nihonbashi/) | 貸しホール | HALL全体：シアター形式 1,329人 | 日本橋駅 B6出口 直結／JR東京駅 八重洲北口から徒歩約6分 |
+| [ロイヤルパークホテル](/venues/royal-park-hotel-nihombashi/) | ホテル | ロイヤルホール：シアター形式 1,200人 | 水天宮前駅 4番出口 直結 |
+| [大手町プレイス ホール＆カンファレンス](/venues/otemachi-place/) | 貸しホール | ホールA+B：シアター形式 744人（縦に並べた場合。横に並べると726人） | 大手町駅 A5出口から徒歩約1分／JR東京駅 丸の内北口から徒歩約7分 |
+| [JPタワー ホール＆カンファレンス](/venues/jp-tower/) | 貸しホール | ホール：シアター形式 693人 | JR東京駅から徒歩約1分／二重橋前駅から徒歩約2分 |
+| [日本橋三井ホール](/venues/nihonbashi-hall/) | 貸しホール | シアター形式 690人 | 三越前駅・新日本橋駅 ビル直結 |
+| [大手町三井ホール](/venues/otemachi-mitsui-hall/) | 貸しホール | ホール：シアター形式 最大638人（ポータブルステージを使う場合）／立食 600人 | 大手町駅 C4・C5出口 直結 |
+| [日経ホール](/venues/nikkei-hall/) | 貸しホール | 610席（並べ方の記載なし） | 大手町駅 C2b出口 直結／竹橋駅 4番出口から徒歩約2分 |
 | [大手町サンケイプラザ](https://bizintokyo.com/venues/otemachi-sankei-plaza/) | 貸しホール | ホール（4階）：シアター形式 600人／立食 450人 | 大手町駅 A4・E1出口 直結／JR東京駅 丸の内北口から徒歩約7分 |
 | [TODA HALL & CONFERENCE TOKYO](https://bizintokyo.com/venues/toda-hall/) | 貸しホール | ホールA：シアター形式 504人 | 京橋駅から徒歩約3分／JR東京駅 八重洲中央口から徒歩約7分 |
 | [マンダリン オリエンタル 東京](https://bizintokyo.com/venues/mandarin-oriental-tokyo/) | ホテル | グランド ボールルーム：80〜500人（並べ方の記載なし） | 公式サイトに駅の記載なし（日本橋三井タワー内） |
@@ -77,7 +77,7 @@ keywords: ["東京駅 イベント会場", "丸の内 イベント会場", "大�
 
 ※JPタワーは、照明設備の入れ替え工事のため、2027年1月1日〜31日はホールの予約を受け付けていません（ほかの部屋は利用できます）。
 
-### 各会場のガイド
+### [各会場のガイド](/venues/palace-hotel-tokyo/)
 
 https://bizintokyo.com/venues/palace_hotel_tokyo/
 

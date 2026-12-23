@@ -45,11 +45,11 @@ Journey times and fares change by time of day, so check each operator's official
 
 | Venue | Type | Largest room capacity | From the nearest station |
 |---|---|---|---|
-| [Asakusa Public Hall](https://bizintokyo.com/en/venues/asakusa-public-hall/) | Rental hall | Hall: 1,070 seats (fixed seating, plus space for 4 wheelchairs) | 3 min walk from Asakusa Station Exit A1 (Tsukuba Express) / 5 min from Asakusa Station Exits 1 and 3 (Ginza Line) |
-| [Asakusa View Hotel](https://bizintokyo.com/en/venues/asakusa-view-hotel/) | Hotel | Hisho (full room): 800 (buffet) / 500 (dinner) / 675 (classroom, with desks) | Directly connected to Asakusa Station (Tsukuba Express) |
-| [Tokyo Metropolitan Industrial Trade Center Taito Building](https://bizintokyo.com/en/venues/sanbo-taito/) | Exhibition facility (large convention facility) | Exhibition rooms (4F–7F; every floor holds the same number when all rooms are used): 600 (layout not stated) | 5 min walk from Asakusa Station Exit 7 (Ginza Line) / 5 min from Asakusa Station (Tobu Line) / 8 min from Asakusa Station Exit A5 (Asakusa Line) |
-| [Ueno Seiyoken](https://bizintokyo.com/en/venues/ueno-seiyoken/) | Banquet hall (restaurant) | Sakura: 320 (seated) / 600 (standing) | About 5 min walk each from JR Ueno Station Park Exit, Keisei Ueno Station Main Exit and Tokyo Metro Ueno Station Exit 7 |
-| [Taito Millennium Hall](https://bizintokyo.com/en/venues/taito-millennium-hall/) | Rental hall | Millennium Hall: 300 seats (fixed seating) | About 8 min walk from Iriya Station Exit 1 (Hibiya Line) / about 8 min from Asakusa Station Exit A2 (Tsukuba Express) |
+| [Asakusa Public Hall](/en/venues/taito-asakusa-kokaido/) | Rental hall | Hall: 1,070 seats (fixed seating, plus space for 4 wheelchairs) | 3 min walk from Asakusa Station Exit A1 (Tsukuba Express) / 5 min from Asakusa Station Exits 1 and 3 (Ginza Line) |
+| [Asakusa View Hotel](/en/venues/asakusa-view-hotel/) | Hotel | Hisho (full room): 800 (buffet) / 500 (dinner) / 675 (classroom, with desks) | Directly connected to Asakusa Station (Tsukuba Express) |
+| [Tokyo Metropolitan Industrial Trade Center Taito Building](/en/venues/sanbo-taito/) | Exhibition facility (large convention facility) | Exhibition rooms (4F–7F; every floor holds the same number when all rooms are used): 600 (layout not stated) | 5 min walk from Asakusa Station Exit 7 (Ginza Line) / 5 min from Asakusa Station (Tobu Line) / 8 min from Asakusa Station Exit A5 (Asakusa Line) |
+| [Ueno Seiyoken](/en/venues/ueno-seiyoken/) | Banquet hall (restaurant) | Sakura: 320 (seated) / 600 (standing) | About 5 min walk each from JR Ueno Station Park Exit, Keisei Ueno Station Main Exit and Tokyo Metro Ueno Station Exit 7 |
+| [Taito Millennium Hall](/en/venues/taito-millennium-hall/) | Rental hall | Millennium Hall: 300 seats (fixed seating) | About 8 min walk from Iriya Station Exit 1 (Hibiya Line) / about 8 min from Asakusa Station Exit A2 (Tsukuba Express) |
 
 Capacities are the figures published on each venue's official website. The official sources are listed in each venue guide. Theater style (chairs only) holds the most people; layouts with desks or food hold fewer.
 
@@ -57,7 +57,7 @@ Taito Millennium Hall (Taito Lifelong Learning Center) was closed for renovation
 
 For the Tokyo Metropolitan Industrial Trade Center Taito Building, the figure of 600 does not say which layout it is for.
 
-### Venue guides
+### [Venue guides](/en/venues/taito-asakusa-kokaido/)
 
 https://bizintokyo.com/en/venues/asakusa-public-hall/
 

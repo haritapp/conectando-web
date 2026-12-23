@@ -45,14 +45,14 @@ Journey times and fares change by time of day, so check each operator's official
 
 | Venue | Type | Largest room capacity | From the nearest station |
 |---|---|---|---|
-| [Bellesalle Takadanobaba](https://bizintokyo.com/en/venues/bellesalle-takadanobaba/) | Rental hall | Full hall: 2,080 seats (theater) | About 4 min walk from JR Takadanobaba Station Toyama Exit / about 6 min from Takadanobaba Station Exit 3 (Tozai Line) |
-| [Shinjuku Sumitomo Building Sankaku Hiroba](https://bizintokyo.com/en/venues/shinjuku-sumitomo-sankaku-hiroba/) | Unique venue | Sankaku Hiroba: about 2,000 (layout not stated) | Directly connected to Tochomae Station (Oedo Line) / about 4 min walk from Nishi-Shinjuku Station (Marunouchi Line) / about 8 min from JR Shinjuku Station West Exit |
-| [Keio Plaza Hotel Tokyo](https://bizintokyo.com/en/venues/keio_plaza/) | Hotel | Concord Ballroom: 1,824 (theater) / 1,120 (standing) | About 1 min walk from Tochomae Station Exit A1 (B1) (Oedo Line) / about 5 min from Shinjuku Station West Exit |
-| [Tokyo Opera City Concert Hall](https://bizintokyo.com/en/venues/tokyo-opera-city-concert-hall/) | Rental hall | Concert Hall: 1,632 seats (fixed seating) | Within 5 min walk from Hatsudai Station East Exit (Keio New Line) |
-| [Shinjuku Bunka Center](https://bizintokyo.com/en/venues/shinjuku-bunka-center/) | Rental hall | Main Hall: 1,601 seats | About 5 min walk from Higashi-Shinjuku Station Exit A3 |
-| [Bellesalle Shinjuku Grand](https://bizintokyo.com/en/venues/bellesalle_shinjuku/) | Rental hall | Full hall: 1,404 (theater) / about 890 (standing) | About 4 min walk from Nishi-Shinjuku Station Exit 1 (Marunouchi Line) / about 8 min from Tochomae Station Exit A5 (Oedo Line) |
-| [Waseda University Okuma Auditorium](https://bizintokyo.com/en/venues/waseda-okuma-auditorium/) | Rental hall | Main Auditorium: 1,121 seats (layout not stated) | About 5 min walk from Waseda Station (Tozai Line) / about 5 min from Waseda Station (Toden Arakawa Line) |
-| [Shinjuku Sumitomo Hall](https://bizintokyo.com/en/venues/shinjuku-sumitomo-hall/) | Rental hall | Full hall: 1,050 (theater) / 660 (standing) | Directly connected to Tochomae Station Exit A6 (Oedo Line) / about 4 min walk from Nishi-Shinjuku Station Exit 2 (Marunouchi Line) |
+| [Bellesalle Takadanobaba](/en/venues/bellesalle-takadanobaba/) | Rental hall | Full hall: 2,080 seats (theater) | About 4 min walk from JR Takadanobaba Station Toyama Exit / about 6 min from Takadanobaba Station Exit 3 (Tozai Line) |
+| [Shinjuku Sumitomo Building Sankaku Hiroba](/en/venues/shinjuku-sumitomo-sankaku-hiroba/) | Unique venue | Sankaku Hiroba: about 2,000 (layout not stated) | Directly connected to Tochomae Station (Oedo Line) / about 4 min walk from Nishi-Shinjuku Station (Marunouchi Line) / about 8 min from JR Shinjuku Station West Exit |
+| [Keio Plaza Hotel Tokyo](/en/venues/keio-plaza/) | Hotel | Concord Ballroom: 1,824 (theater) / 1,120 (standing) | About 1 min walk from Tochomae Station Exit A1 (B1) (Oedo Line) / about 5 min from Shinjuku Station West Exit |
+| [Tokyo Opera City Concert Hall](/en/venues/tokyo-opera-city-concert-hall/) | Rental hall | Concert Hall: 1,632 seats (fixed seating) | Within 5 min walk from Hatsudai Station East Exit (Keio New Line) |
+| [Shinjuku Bunka Center](/en/venues/shinjuku-bunka-center/) | Rental hall | Main Hall: 1,601 seats | About 5 min walk from Higashi-Shinjuku Station Exit A3 |
+| [Bellesalle Shinjuku Grand](/en/venues/bellesalle-shinjuku-grand/) | Rental hall | Full hall: 1,404 (theater) / about 890 (standing) | About 4 min walk from Nishi-Shinjuku Station Exit 1 (Marunouchi Line) / about 8 min from Tochomae Station Exit A5 (Oedo Line) |
+| [Waseda University Okuma Auditorium](/en/venues/waseda-okuma-auditorium/) | Rental hall | Main Auditorium: 1,121 seats (layout not stated) | About 5 min walk from Waseda Station (Tozai Line) / about 5 min from Waseda Station (Toden Arakawa Line) |
+| [Shinjuku Sumitomo Hall](/en/venues/shinjuku-sumitomo-hall/) | Rental hall | Full hall: 1,050 (theater) / 660 (standing) | Directly connected to Tochomae Station Exit A6 (Oedo Line) / about 4 min walk from Nishi-Shinjuku Station Exit 2 (Marunouchi Line) |
 | [Hilton Tokyo](https://bizintokyo.com/en/venues/hilton_tokyo/) | Hotel | Kiku (full room): 1,000 (theater) / 650 (standing) | About 2 min walk from Nishi-Shinjuku Station Exit C8 (Marunouchi Line) / about 3 min from Tochomae Station Exit A7 (Oedo Line) |
 | [Bellesalle Shinjuku Minamiguchi](https://bizintokyo.com/en/venues/bellesalle-shinjuku-minamiguchi/) | Rental hall | 3F HALL: 684 (theater) | About 2 min walk from Shinjuku-sanchome Station Exit E8 / about 4 min from JR Shinjuku Station New South Exit |
 | [Kinokuniya Hall](https://bizintokyo.com/en/venues/kinokuniya-hall/) | Rental hall | Hall (4F, Kinokuniya Books Shinjuku Main Store): 427 seats (fixed seating) | Right by Shinjuku Station East Exit |
@@ -64,7 +64,7 @@ Capacities are the figures published on each venue's official website. The offic
 
 Four venues have "Bellesalle" in their name, but each has a different nearest station and location.
 
-### Venue guides
+### [Venue guides](/en/venues/bellesalle-takadanobaba/)
 
 https://bizintokyo.com/en/venues/bellesalle-takadanobaba/
 

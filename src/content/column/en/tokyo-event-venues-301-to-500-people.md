@@ -66,7 +66,7 @@ Before choosing a venue, it is also worth asking whether that many people will r
 
 ## 301–400 people
 
-### Bellesalle Mita Garden
+### [Bellesalle Mita Garden](/en/venues/bellesalle-mita-garden/)
 
 https://bizintokyo.com/en/venues/bellesalle-mita-garden/
 
@@ -74,7 +74,7 @@ https://bizintokyo.com/en/venues/bellesalle-mita-garden/
 - Chairs only: 301
 - Nearest station: 4 minutes' walk from Mita Station, Exit A3 (Toei lines); 5 minutes' walk from the Mita (West) Exit of JR Tamachi Station
 
-### OWLSPOT THEATRE
+### [OWLSPOT THEATRE](/en/venues/owlspot/)
 
 https://bizintokyo.com/en/venues/owlspot/
 
@@ -83,7 +83,7 @@ https://bizintokyo.com/en/venues/owlspot/
 - Nearest station: directly connected to Higashi-ikebukuro Station, Exits 6 and 7 (Yurakucho Line); 10 minutes' walk from the East Exit of JR Ikebukuro Station
 - Note: closed for renovation from April 1 to the end of December 2027 (planned). New applications for the theater are not being accepted
 
-### The Peninsula Tokyo
+### [The Peninsula Tokyo](/en/venues/peninsula-tokyo/)
 
 https://bizintokyo.com/en/venues/peninsula-tokyo/
 
@@ -91,7 +91,7 @@ https://bizintokyo.com/en/venues/peninsula-tokyo/
 - Chairs only: 304 / Reception: 250
 - Nearest station: directly connected to Hibiya Station, Exits A6 and A7, via an underground passage; 2 minutes' walk from the Central West Exit of JR Yurakucho Station
 
-### Marunouchi Building Hall
+### [Marunouchi Building Hall](/en/venues/marunouchi-building/)
 
 https://bizintokyo.com/en/venues/marunouchi_building/
 
@@ -99,7 +99,7 @@ https://bizintokyo.com/en/venues/marunouchi_building/
 - Capacity: 314 seats (234 standard seats plus 80 extra seats for a fee; layout not specified)
 - Nearest station: directly connected to Tokyo Station (Marunouchi Line); 1 minute's walk from the Marunouchi South Exit of JR Tokyo Station
 
-### Station Conference Manseibashi
+### [Station Conference Manseibashi](/en/venues/station-conference-manseibashi/)
 
 https://bizintokyo.com/en/venues/station-conference-manseibashi/
 
@@ -107,7 +107,7 @@ https://bizintokyo.com/en/venues/station-conference-manseibashi/
 - Chairs only: 323 / Classroom: 130
 - Nearest station: 2 minutes' walk from Kanda Station, Exit 6 (Ginza Line); 3 minutes' walk from Exit A3 of Awajicho Station (Marunouchi Line), Ogawamachi Station (Toei Shinjuku Line) and Shin-Ochanomizu Station (Chiyoda Line); 4 minutes' walk from the Electric Town Exit of JR Akihabara Station
 
-### Toshima Civic Center
+### [Toshima Civic Center](/en/venues/toshima-civic-center/)
 
 https://bizintokyo.com/en/venues/toshima-civic-center/
 
@@ -116,7 +116,7 @@ https://bizintokyo.com/en/venues/toshima-civic-center/
 - Nearest station: 7 minutes' walk from the East Exit of Ikebukuro Station
 - Note: when the stage is used, up to 408 seats including the floor above (layout not specified)
 
-### TOKYO NODE HALL
+### [TOKYO NODE HALL](/en/venues/tokyo-node-hall/)
 
 https://bizintokyo.com/en/venues/tokyo-node-hall/
 
@@ -124,7 +124,7 @@ https://bizintokyo.com/en/venues/tokyo-node-hall/
 - Capacity: approx. 330 seated (layout not specified)
 - Nearest station: directly connected to Toranomon Hills Station (Hibiya Line)
 
-### Sunshine City Conference Rooms
+### [Sunshine City Conference Rooms](/en/venues/sunshine-city/)
 
 https://bizintokyo.com/en/venues/sunshine_city/
 
@@ -132,7 +132,7 @@ https://bizintokyo.com/en/venues/sunshine_city/
 - Chairs only: 336 / Standing reception: 200
 - Nearest station: about 3 minutes' walk from Higashi-ikebukuro Station (Yurakucho Line); about 8 minutes' walk from Ikebukuro Station, Exit 35
 
-### Bellesalle Yaesu
+### [Bellesalle Yaesu](/en/venues/bellesalle-yaesu/)
 
 https://bizintokyo.com/en/venues/bellesalle-yaesu/
 
@@ -140,7 +140,7 @@ https://bizintokyo.com/en/venues/bellesalle-yaesu/
 - Chairs only: 359
 - Nearest station: directly connected to Nihombashi Station, Exit A7; 4 minutes' walk from the Yaesu North Exit of JR Tokyo Station
 
-### Bellesalle Shibakoen
+### [Bellesalle Shibakoen](/en/venues/bellesalle-shibakoen/)
 
 https://bizintokyo.com/en/venues/bellesalle-shibakoen/
 
@@ -148,7 +148,7 @@ https://bizintokyo.com/en/venues/bellesalle-shibakoen/
 - Chairs only: 360
 - Nearest station: directly connected to Shibakoen Station, Exit A1b (Toei Mita Line)
 
-### The Prince Sakura Tower Tokyo
+### [The Prince Sakura Tower Tokyo](/en/venues/prince-sakura-tower-tokyo/)
 
 https://bizintokyo.com/en/venues/prince-sakura-tower-tokyo/
 
@@ -156,7 +156,7 @@ https://bizintokyo.com/en/venues/prince-sakura-tower-tokyo/
 - Chairs only: 360 / Buffet: 190
 - Nearest station: about 3 minutes' walk from the Takanawa Exit of JR Shinagawa Station
 
-### Tokyo Midtown Yaesu Conference
+### [Tokyo Midtown Yaesu Conference](/en/venues/midtown-yaesu-conference/)
 
 https://bizintokyo.com/en/venues/midtown-yaesu-conference/
 
@@ -164,7 +164,7 @@ https://bizintokyo.com/en/venues/midtown-yaesu-conference/
 - Chairs only: 378
 - Nearest station: directly connected to JR Tokyo Station underground (via Yaesu Underground Mall); 3 minutes' walk from Kyobashi Station (Ginza Line)
 
-### Bellesalle Nishi-Shinjuku
+### [Bellesalle Nishi-Shinjuku](/en/venues/bellesalle-nishi-shinjuku/)
 
 https://bizintokyo.com/en/venues/bellesalle-nishi-shinjuku/
 
@@ -172,7 +172,7 @@ https://bizintokyo.com/en/venues/bellesalle-nishi-shinjuku/
 - Chairs only: 378
 - Nearest station: 4 minutes' walk from Tochomae Station, Exit A5 (Toei Oedo Line)
 
-### Kanda Myojin Hall
+### [Kanda Myojin Hall](/en/venues/kanda-myojin-hall/)
 
 https://bizintokyo.com/en/venues/kanda-myojin-hall/
 
@@ -180,7 +180,7 @@ https://bizintokyo.com/en/venues/kanda-myojin-hall/
 - Chairs only: 392 / Standing reception: 300
 - Nearest station: 5 minutes' walk from Ochanomizu Station (JR and Marunouchi Line); 5 minutes' walk from Shin-ochanomizu Station (Chiyoda Line)
 
-### Four Seasons Hotel Tokyo at Otemachi
+### [Four Seasons Hotel Tokyo at Otemachi](/en/venues/four-seasons-otemachi/)
 
 https://bizintokyo.com/en/venues/four_seasons_otemachi/
 
@@ -188,7 +188,7 @@ https://bizintokyo.com/en/venues/four_seasons_otemachi/
 - Chairs only: 400 / Reception: 300
 - Nearest station: directly connected to Otemachi Station, Exit C4
 
-### Bellesalle Jimbocho Annex
+### [Bellesalle Jimbocho Annex](/en/venues/bellesalle-jimbocho-annex/)
 
 https://bizintokyo.com/en/venues/bellesalle-jimbocho-annex/
 
@@ -200,7 +200,7 @@ https://bizintokyo.com/en/venues/bellesalle-jimbocho-annex/
 
 ## 401–500 people
 
-### Muromachi Mitsui Hall & Conference
+### [Muromachi Mitsui Hall & Conference](/en/venues/muromachi-mitsui-hall/)
 
 https://bizintokyo.com/en/venues/muromachi-mitsui-hall/
 
@@ -208,7 +208,7 @@ https://bizintokyo.com/en/venues/muromachi-mitsui-hall/
 - Chairs only: approx. 420 (chairs facing the long way; approx. 336 the other way) / Standing reception: approx. 200
 - Nearest station: directly connected to Mitsukoshimae Station (Ginza and Hanzomon Lines) and JR Shin-Nihombashi Station
 
-### Zendentsu Hall
+### [Zendentsu Hall](/en/venues/zendentsu-hall/)
 
 https://bizintokyo.com/en/venues/zendentsu-hall/
 
@@ -216,7 +216,7 @@ https://bizintokyo.com/en/venues/zendentsu-hall/
 - Capacity: 420 seats in theater layout (standard), up to 464 (movable seating) / Standing reception: up to 500
 - Nearest station: 5 minutes' walk from the Hijiribashi Exit of JR Ochanomizu Station; 5 minutes' walk from Shin-ochanomizu Station, Exit B3 (Chiyoda Line)
 
-### Kinokuniya Hall
+### [Kinokuniya Hall](/en/venues/kinokuniya-hall/)
 
 https://bizintokyo.com/en/venues/kinokuniya-hall/
 
@@ -224,7 +224,7 @@ https://bizintokyo.com/en/venues/kinokuniya-hall/
 - Capacity: 427 fixed seats
 - Nearest station: right by the East Exit of Shinjuku Station
 
-### Hotel InterContinental Tokyo Bay
+### [Hotel InterContinental Tokyo Bay](/en/venues/intercontinental-tokyo-bay/)
 
 https://bizintokyo.com/en/venues/intercontinental-tokyo-bay/
 
@@ -232,7 +232,7 @@ https://bizintokyo.com/en/venues/intercontinental-tokyo-bay/
 - Chairs only: 428 / Buffet: 300
 - Nearest station: directly connected to Takeshiba Station (Yurikamome); 8 minutes' walk from JR Hamamatsucho Station
 
-### Station Conference Tokyo
+### [Station Conference Tokyo](/en/venues/station-conference-tokyo/)
 
 https://bizintokyo.com/en/venues/station-conference-tokyo/
 
@@ -241,7 +241,7 @@ https://bizintokyo.com/en/venues/station-conference-tokyo/
 - Nearest station: directly connected to the Nihombashi Exit of JR Tokyo Station
 - *The official top page says "up to 500 (theater style)", which differs from the 436 in the room-by-room table (to be confirmed)
 
-### Akihabara Convention Hall
+### [Akihabara Convention Hall](/en/venues/akihabara-convention-hall/)
 
 https://bizintokyo.com/en/venues/akihabara-convention-hall/
 
@@ -249,7 +249,7 @@ https://bizintokyo.com/en/venues/akihabara-convention-hall/
 - Chairs only: 450 / Buffet: 300
 - Nearest station: 1 minute's walk from the Electric Town Exit of JR Akihabara Station
 
-### Bellesalle Roppongi Grand Conference Center
+### [Bellesalle Roppongi Grand Conference Center](/en/venues/bellesalle-roppongi-gcc/)
 
 https://bizintokyo.com/en/venues/bellesalle-roppongi-gcc/
 
@@ -257,7 +257,7 @@ https://bizintokyo.com/en/venues/bellesalle-roppongi-gcc/
 - Chairs only: 456 / Classroom (3 per table): 357
 - Nearest station: directly connected to Roppongi-itchome Station (Namboku Line) via the West Ticket Gate; 6 minutes' walk from Roppongi Station, Exit 5; 8 minutes' walk from Tameike-sanno Station, Exit 13
 
-### Osaki Bright Core Hall
+### [Osaki Bright Core Hall](/en/venues/osaki-bright-core-hall/)
 
 https://bizintokyo.com/en/venues/osaki-bright-core-hall/
 
@@ -265,7 +265,7 @@ https://bizintokyo.com/en/venues/osaki-bright-core-hall/
 - Chairs only: 460
 - Nearest station: 5 minutes' walk from Osaki Station (JR and Rinkai Line)
 
-### Tokyo Garden Terrace Kioi Conference
+### [Tokyo Garden Terrace Kioi Conference](/en/venues/kioi-terrace/)
 
 https://bizintokyo.com/en/venues/kioi_terrace/
 
@@ -273,7 +273,7 @@ https://bizintokyo.com/en/venues/kioi_terrace/
 - Chairs only: 469 (chairs facing the long way; 388 the other way) / Standing reception: 300
 - Nearest station: directly connected to Nagatacho Station; 1 minute's walk from Akasaka-mitsuke Station
 
-### Bellesalle Kudan
+### [Bellesalle Kudan](/en/venues/bellesalle-kudan/)
 
 https://bizintokyo.com/en/venues/bellesalle-kudan/
 
@@ -281,7 +281,7 @@ https://bizintokyo.com/en/venues/bellesalle-kudan/
 - Chairs only: 475
 - Nearest station: 2 minutes' walk from Kudanshita Station, Exit 7 (Tozai Line)
 
-### Shinagawa The Grand Hall
+### [Shinagawa The Grand Hall](/en/venues/shinagawa-the-grand-hall/)
 
 https://bizintokyo.com/en/venues/shinagawa-the-grand-hall/
 
@@ -289,7 +289,7 @@ https://bizintokyo.com/en/venues/shinagawa-the-grand-hall/
 - Chairs only: 484 (including 220 retractable tiered seats at the back) / Standing reception: approx. 350
 - Nearest station: 3 minutes' walk from the Konan Exit of JR Shinagawa Station
 
-### Akasaka Intercity Conference
+### [Akasaka Intercity Conference](/en/venues/akasaka-intercity-conference/)
 
 https://bizintokyo.com/en/venues/akasaka_intercity/
 
@@ -297,7 +297,7 @@ https://bizintokyo.com/en/venues/akasaka_intercity/
 - Chairs only: 500
 - Nearest station: directly connected to Exit 14 of Tameike-sanno and Kokkai-gijidomae Stations
 
-### TOKYO Convention Hall
+### [TOKYO Convention Hall](/en/venues/tokyo-convention-hall/)
 
 https://bizintokyo.com/en/venues/tokyo_convention_hall/
 
@@ -305,7 +305,7 @@ https://bizintokyo.com/en/venues/tokyo_convention_hall/
 - Chairs only: 500
 - Nearest station: directly connected to Kyobashi Station, Exit 3 (Ginza Line)
 
-### The Capitol Hotel Tokyu
+### [The Capitol Hotel Tokyu](/en/venues/capitol-hotel-tokyu/)
 
 https://bizintokyo.com/en/venues/capitol-hotel-tokyu/
 
@@ -313,7 +313,7 @@ https://bizintokyo.com/en/venues/capitol-hotel-tokyu/
 - Chairs only: 500 / Standing reception: 400
 - Nearest station: directly connected underground to Exit 6 of Kokkai-gijidomae and Tameike-sanno Stations
 
-### Mandarin Oriental, Tokyo
+### [Mandarin Oriental, Tokyo](/en/venues/mandarin-oriental-tokyo/)
 
 https://bizintokyo.com/en/venues/mandarin-oriental-tokyo/
 
@@ -321,7 +321,7 @@ https://bizintokyo.com/en/venues/mandarin-oriental-tokyo/
 - Capacity: 80–500 (layout not specified)
 - Nearest station: not listed on the official website (located in Nihonbashi Mitsui Tower)
 
-### The Ritz-Carlton, Tokyo
+### [The Ritz-Carlton, Tokyo](/en/venues/ritz-carlton-tokyo/)
 
 https://bizintokyo.com/en/venues/ritz-carlton-tokyo/
 

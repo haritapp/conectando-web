@@ -48,14 +48,14 @@ keywords: ["品川 イベント会場", "高輪 イベント会場", "田町 イ
 
 | 会場 | 種類 | 一番大きい部屋の人数 | 最寄り駅から |
 |---|---|---|---|
-| [グランドプリンスホテル新高輪](https://bizintokyo.com/venues/grand_prince_takanawa/) | ホテル | 崑崙（国際館パミール）：シアター形式（椅子だけ）2,880人 | 都営浅草線 高輪台駅 A1出口から徒歩約3分／JR品川駅 高輪口から徒歩約5分 |
-| [高輪ゲートウェイコンベンションセンター](https://bizintokyo.com/venues/takanawagateway/) | コンベンション施設 | LINKPILLAR Hall A・B・C：シアター形式 1,924人（横向きに並べると1,656人） | JR高輪ゲートウェイ駅に直結（南改札から） |
-| [ベルサール羽田空港](https://bizintokyo.com/venues/bellesalle_haneda/) | 貸しホール | HALL全体：椅子だけ（シアター形式）1,000人 | 羽田空港第3ターミナル駅から徒歩約4分（第3ターミナルに直結） |
+| [グランドプリンスホテル新高輪](/venues/grand-prince-takanawa/) | ホテル | 崑崙（国際館パミール）：シアター形式（椅子だけ）2,880人 | 都営浅草線 高輪台駅 A1出口から徒歩約3分／JR品川駅 高輪口から徒歩約5分 |
+| [高輪ゲートウェイコンベンションセンター](/venues/takanawagateway/) | コンベンション施設 | LINKPILLAR Hall A・B・C：シアター形式 1,924人（横向きに並べると1,656人） | JR高輪ゲートウェイ駅に直結（南改札から） |
+| [ベルサール羽田空港](/venues/bellesalle-haneda/) | 貸しホール | HALL全体：椅子だけ（シアター形式）1,000人 | 羽田空港第3ターミナル駅から徒歩約4分（第3ターミナルに直結） |
 | [天王洲 銀河劇場](https://bizintokyo.com/venues/tennoz-galaxy-theatre/) | 貸しホール | 劇場：746席（客席数） | 東京モノレール 天王洲アイル駅 中央改札口から徒歩1分／りんかい線 天王洲アイル駅 A出口から徒歩5分 |
-| [品川インターシティホール](https://bizintokyo.com/venues/shinagawa_intercity/) | 貸しホール | ホール：シアター形式 700席 | JR品川駅 港南口から徒歩5分／京急 品川駅から徒歩8分 |
-| [寺田倉庫 天王洲](https://bizintokyo.com/venues/warehouse-terrada-tennoz/) | イベントスペース | G1-5F・B&C HALL：各600人（スタッフ込み。並べ方の記載なし） | 東京モノレール 天王洲アイル駅 中央口から徒歩5分 |
-| [品川ザ・グランドホール](https://bizintokyo.com/venues/shinagawa-the-grand-hall/) | 貸しホール | メインホール：シアター形式 484席／立食 約350人 | JR品川駅 港南口から徒歩3分 |
-| [大崎ブライトコアホール](https://bizintokyo.com/venues/osaki-bright-core-hall/) | 貸しホール | ホール全体：椅子だけ（シアター形式）460人 | JR・りんかい線 大崎駅から徒歩5分 |
+| [品川インターシティホール](/venues/shinagawa-intercity/) | 貸しホール | ホール：シアター形式 700席 | JR品川駅 港南口から徒歩5分／京急 品川駅から徒歩8分 |
+| [寺田倉庫 天王洲](/venues/warehouse-terrada-tennoz/) | イベントスペース | G1-5F・B&C HALL：各600人（スタッフ込み。並べ方の記載なし） | 東京モノレール 天王洲アイル駅 中央口から徒歩5分 |
+| [品川ザ・グランドホール](/venues/shinagawa-the-grand-hall/) | 貸しホール | メインホール：シアター形式 484席／立食 約350人 | JR品川駅 港南口から徒歩3分 |
+| [大崎ブライトコアホール](/venues/osaki-bright-core-hall/) | 貸しホール | ホール全体：椅子だけ（シアター形式）460人 | JR・りんかい線 大崎駅から徒歩5分 |
 | [東京コンファレンスセンター・品川](https://bizintokyo.com/venues/tokyo-cc-shinagawa/) | コンファレンスセンター | 大ホール全体：スクール形式（机を置く形）420人 | JR品川駅 港南口（東口）から徒歩2分 |
 | [ザ・プリンス さくらタワー東京](https://bizintokyo.com/venues/prince-sakura-tower-tokyo/) | ホテル | コンファレンスフロア：シアター形式 360人 | JR品川駅 高輪口から徒歩約3分 |
 | [ベルサール三田ガーデン](https://bizintokyo.com/venues/bellesalle-mita-garden/) | 貸しホール | Room A+B+C：シアター形式 301人 | 都営三田駅 A3出口から徒歩4分／JR田町駅 三田口（西口）から徒歩5分 |
@@ -69,7 +69,7 @@ keywords: ["品川 イベント会場", "高輪 イベント会場", "田町 イ
 
 ※天王洲 銀河劇場は、貸し出しが劇場の公演がない日だけです。申し込みは、使用日の12か月以上前はメールフォーム、12か月前以降は申込書の提出です。演目の事前審査があります。
 
-### 各会場のガイド
+### [各会場のガイド](/venues/grand-prince-takanawa/)
 
 https://bizintokyo.com/venues/grand_prince_takanawa/
 

@@ -44,14 +44,14 @@ Journey times and fares change by time of day, so check each operator's official
 
 | Venue | Type | Largest room capacity | From the nearest station |
 |---|---|---|---|
-| [The Okura Tokyo](https://bizintokyo.com/en/venues/okura-tokyo/) | Hotel | Heian: 2,300 (theater) / 2,000 (standing) | 5 min walk from Toranomon Hills Station Exit A2a (Hibiya Line) / 7 min from Roppongi-itchome Station (Namboku Line) |
-| [Hotel New Otani Tokyo](https://bizintokyo.com/en/venues/hotel_newotani/) | Hotel | Tsuru (whole room): 2,184 (theater) / 2,500 (standing) | 3 min walk from Akasaka-mitsuke Station Exit D (Kioicho) (Ginza and Marunouchi lines) / 3 min from Nagatacho Station Exit 7 |
-| [ANA InterContinental Tokyo](https://bizintokyo.com/en/venues/ana_intercontinental/) | Hotel | Prominence (whole room): 2,000 (theater) / 2,200 (standing) | 1 min walk from Tameike-sanno Station Exit 13 (Ginza and Namboku lines) / 2 min from Roppongi-itchome Station Exit 3 (Namboku Line) |
-| [Grand Hyatt Tokyo](https://bizintokyo.com/en/venues/grand_hyatt_tokyo/) | Hotel | Grand Ballroom: 1,200 (theater) / 1,000 (standing) | 3 min walk from Roppongi Station Exit 1C (Hibiya Line) / 6 min from Roppongi Station Exit 3 (Oedo Line) |
-| [Nissho Hall](https://bizintokyo.com/en/venues/nissho-hall/) | Rental hall | Hall: 1,000 seats (seating layout not stated) | 2 min walk from Toranomon Hills Station Exit A2a (Hibiya Line) / 5 min from Toranomon Station Exit 3 (Ginza Line) |
-| [TOKYO MIDTOWN HALL & CONFERENCE](https://bizintokyo.com/en/venues/midtown/) | Rental hall | Hall A (whole room): 810 (theater, rows set lengthwise; 697 when set widthwise) | Connected by underground passage to Roppongi Station Exit 8 (Oedo Line) and Roppongi Station (Hibiya Line) |
-| [Bellesalle Izumi Garden Gallery](https://bizintokyo.com/en/venues/bellesalle-izumi-garden-gallery/) | Rental hall | Whole gallery: 720 (theater) | 3 min walk from Roppongi-itchome Station North Gate (Namboku Line) / 7 min from Kamiyacho Station Exit 2 |
-| [TORANOMON HILLS FORUM](https://bizintokyo.com/en/venues/toranomon_hills_forum/) | Rental hall | Main Hall (5F): 720 (theater) / 500 (buffet) | Toranomon Hills Station Exits B1 and A1b (Hibiya Line); Toranomon Station Exits B1 and B4 (Ginza Line) |
+| [The Okura Tokyo](/en/venues/okura-tokyo/) | Hotel | Heian: 2,300 (theater) / 2,000 (standing) | 5 min walk from Toranomon Hills Station Exit A2a (Hibiya Line) / 7 min from Roppongi-itchome Station (Namboku Line) |
+| [Hotel New Otani Tokyo](/en/venues/hotel-newotani/) | Hotel | Tsuru (whole room): 2,184 (theater) / 2,500 (standing) | 3 min walk from Akasaka-mitsuke Station Exit D (Kioicho) (Ginza and Marunouchi lines) / 3 min from Nagatacho Station Exit 7 |
+| [ANA InterContinental Tokyo](/en/venues/ana-intercontinental-tokyo/) | Hotel | Prominence (whole room): 2,000 (theater) / 2,200 (standing) | 1 min walk from Tameike-sanno Station Exit 13 (Ginza and Namboku lines) / 2 min from Roppongi-itchome Station Exit 3 (Namboku Line) |
+| [Grand Hyatt Tokyo](/en/venues/grand-hyatt-tokyo/) | Hotel | Grand Ballroom: 1,200 (theater) / 1,000 (standing) | 3 min walk from Roppongi Station Exit 1C (Hibiya Line) / 6 min from Roppongi Station Exit 3 (Oedo Line) |
+| [Nissho Hall](/en/venues/nissho-hall/) | Rental hall | Hall: 1,000 seats (seating layout not stated) | 2 min walk from Toranomon Hills Station Exit A2a (Hibiya Line) / 5 min from Toranomon Station Exit 3 (Ginza Line) |
+| [TOKYO MIDTOWN HALL & CONFERENCE](/en/venues/tokyo-midtown-hall/) | Rental hall | Hall A (whole room): 810 (theater, rows set lengthwise; 697 when set widthwise) | Connected by underground passage to Roppongi Station Exit 8 (Oedo Line) and Roppongi Station (Hibiya Line) |
+| [Bellesalle Izumi Garden Gallery](/en/venues/bellesalle-izumi-garden-gallery/) | Rental hall | Whole gallery: 720 (theater) | 3 min walk from Roppongi-itchome Station North Gate (Namboku Line) / 7 min from Kamiyacho Station Exit 2 |
+| [TORANOMON HILLS FORUM](/en/venues/toranomon-hills-forum/) | Rental hall | Main Hall (5F): 720 (theater) / 500 (buffet) | Toranomon Hills Station Exits B1 and A1b (Hibiya Line); Toranomon Station Exits B1 and B4 (Ginza Line) |
 | [Bellesalle Roppongi](https://bizintokyo.com/en/venues/bellesalle-roppongi/) | Rental hall | B1 full hall: 665 (theater) | 2 min walk from Roppongi Station Exit 2 (Hibiya Line) / 4 min from Roppongi Station Exit 4b (Oedo Line) |
 | [Sogetsu Hall](https://bizintokyo.com/en/venues/sogetsu-hall/) | Rental hall | Sogetsu Hall (B1, Sogetsu Kaikan): 526 seats (seating layout not stated) | 5 min walk from Aoyama-itchome Station Minami-Aoyama Exit 4 / 10 min from Akasaka-mitsuke Station Exit A |
 | [Akasaka Intercity Conference](https://bizintokyo.com/en/venues/akasaka_intercity/) | Rental hall | the AIR: 500 (theater) | Directly connected to Tameike-sanno Station / Kokkai-gijidomae Station Exit 14 |
@@ -70,7 +70,7 @@ For TOKYO MIDTOWN HALL & CONFERENCE, the official price list says 816 (theater),
 
 Bellesalle Roppongi (Roppongi 7-chome) and Bellesalle Roppongi Grand Conference Center (Roppongi 3-chome) are two different venues in different locations.
 
-### Venue guides
+### [Venue guides](/en/venues/okura-tokyo/)
 
 https://bizintokyo.com/en/venues/okura-tokyo/
 

@@ -45,18 +45,18 @@ Journey times and fares change by time of day, so check each operator's official
 
 | Venue | Type | Largest room capacity | From the nearest station |
 |---|---|---|---|
-| [Bellesalle Shibuya Garden](https://bizintokyo.com/en/venues/bs_shibuyagarden/) | Rental hall | B1 full hall: 2,700 (theater) | About 10 min walk from Shibuya Station West Exit / about 6 min from Shinsen Station South Exit (Keio Inokashira Line) |
-| [The Westin Tokyo](https://bizintokyo.com/en/venues/westin-tokyo/) | Hotel | Galaxy: 1,440 (theater) / 570 (banquet) / 900 (standing) | Connected to JR Ebisu Station East Exit by a covered moving walkway (Ebisu Sky Walk) |
-| [Cerulean Tower Tokyu Hotel](https://bizintokyo.com/en/venues/cerulean-tower-tokyu/) | Hotel | Ballroom: 1,400 (theater) / 700 (seated) / 1,300 (standing) | About 5 min walk from Shibuya Station West Exit |
-| [Bellesalle Shibuya First](https://bizintokyo.com/en/venues/bs_shibuyafirst/) | Rental hall | B1 hall: 1,350 (theater) | About 6 min walk from Shibuya Station Exit C1 (subway and Tokyu lines) / about 8 min from JR Shibuya Station East Exit |
-| [Shibuya Hikarie (Hikarie Hall)](https://bizintokyo.com/en/venues/hikarie/) | Rental hall | Hall A: 864 (theater) / about 600 (standing) | Directly connected to Shibuya Station |
-| [SHIBUYA QWS (SCRAMBLE HALL)](https://bizintokyo.com/en/venues/shibuyaqws/) | Small to mid-size space (members' facility) | About 200 | Directly connected to Shibuya Station (15F, Shibuya Scramble Square) |
+| [Bellesalle Shibuya Garden](/en/venues/bellesalle-shibuya-garden/) | Rental hall | B1 full hall: 2,700 (theater) | About 10 min walk from Shibuya Station West Exit / about 6 min from Shinsen Station South Exit (Keio Inokashira Line) |
+| [The Westin Tokyo](/en/venues/westin-tokyo/) | Hotel | Galaxy: 1,440 (theater) / 570 (banquet) / 900 (standing) | Connected to JR Ebisu Station East Exit by a covered moving walkway (Ebisu Sky Walk) |
+| [Cerulean Tower Tokyu Hotel](/en/venues/cerulean-tower-tokyu/) | Hotel | Ballroom: 1,400 (theater) / 700 (seated) / 1,300 (standing) | About 5 min walk from Shibuya Station West Exit |
+| [Bellesalle Shibuya First](/en/venues/bellesalle-shibuya-first/) | Rental hall | B1 hall: 1,350 (theater) | About 6 min walk from Shibuya Station Exit C1 (subway and Tokyu lines) / about 8 min from JR Shibuya Station East Exit |
+| [Shibuya Hikarie (Hikarie Hall)](/en/venues/hikarie-hall/) | Rental hall | Hall A: 864 (theater) / about 600 (standing) | Directly connected to Shibuya Station |
+| [SHIBUYA QWS (SCRAMBLE HALL)](/en/venues/shibuya-qws/) | Small to mid-size space (members' facility) | About 200 | Directly connected to Shibuya Station (15F, Shibuya Scramble Square) |
 
 Capacities are the figures published on each venue's official website. The official sources are listed in each venue guide. Theater style (chairs only) holds the most people; layouts with desks or food hold fewer.
 
 Bellesalle Shibuya Garden and Bellesalle Shibuya First are two different venues in different locations. Their official websites also warn visitors not to mix them up.
 
-### Venue guides
+### [Venue guides](/en/venues/bellesalle-shibuya-garden/)
 
 https://bizintokyo.com/en/venues/bs_shibuyagarden/
 

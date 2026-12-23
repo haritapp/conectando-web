@@ -42,19 +42,19 @@ For directions to the other venues, and for journey times and fares, which chang
 
 | Venue | Type | Largest room capacity | From the nearest station |
 |---|---|---|---|
-| [Tokyo International Forum](https://bizintokyo.com/en/venues/international_forum/) | Large convention center | Hall A: 5,012 seats (fixed seating; 3,025 on the 1st floor and 1,987 on the 2nd floor) | About 1 min walk from JR Yurakucho Station / about 5 min from JR Tokyo Station |
-| [Imperial Hotel Tokyo](https://bizintokyo.com/en/venues/imperial-hotel-tokyo/) | Hotel | Peacock Room (East and West): 1,800 (theater) / 2,000 (standing) | About 3 min walk from Hibiya Station Exit A13 / about 3 min from Uchisaiwaicho Station Exit A5 / about 5 min from JR Yurakucho Station |
-| [Yomiuri Hall](https://bizintokyo.com/en/venues/yomiuri-hall/) | Hall (7F, Yomiuri Kaikan) | 1,100 seats (fixed seating; 522 on the 1st floor and 578 on the 2nd floor) | Right by JR Yurakucho Station Kokusai Forum Exit |
-| [Ginza Blossom Central Hall](https://bizintokyo.com/en/venues/ginza-blossom/) | Rental hall | Hall: 900 seats (fixed seating; 636 on the 1st floor and 264 on the 2nd floor) | About 1 min walk from Shintomicho Station Exit 1 (Yurakucho Line) / about 8 min from Higashi-ginza Station Exit 5 |
-| [Hulic Hall Tokyo](https://bizintokyo.com/en/venues/hulic-hall-tokyo/) | Rental hall | Hall: about 900 seats (theater-style hall) | About 3 min walk from JR Yurakucho Station |
-| [Tokyo Midtown Hibiya Hall](https://bizintokyo.com/en/venues/midtown_hibiya/) | Rental hall | HALL 1+2+3 (6F): 760 (theater) / 384 (standing) | Directly connected to Hibiya Station / directly connected to Yurakucho Station on the Yurakucho Line (about 4 min walk) / about 5 min walk from JR Yurakucho Station |
-| [TOKYO Convention Hall](https://bizintokyo.com/en/venues/tokyo_convention_hall/) | Rental hall | Main Hall: 500 (theater) | Directly connected to Kyobashi Station Exit 3 (Ginza Line) |
-| [The Peninsula Tokyo](https://bizintokyo.com/en/venues/peninsula-tokyo/) | Hotel | The Grand Ballroom: 304 (theater) / 250 (standing reception) | Connected to Hibiya Station Exits A6 and A7 by an underground passage / about 2 min walk from JR Yurakucho Station Central West Exit |
+| [Tokyo International Forum](/en/venues/tokyo-international-forum/) | Large convention center | Hall A: 5,012 seats (fixed seating; 3,025 on the 1st floor and 1,987 on the 2nd floor) | About 1 min walk from JR Yurakucho Station / about 5 min from JR Tokyo Station |
+| [Imperial Hotel Tokyo](/en/venues/imperial-hotel-tokyo/) | Hotel | Peacock Room (East and West): 1,800 (theater) / 2,000 (standing) | About 3 min walk from Hibiya Station Exit A13 / about 3 min from Uchisaiwaicho Station Exit A5 / about 5 min from JR Yurakucho Station |
+| [Yomiuri Hall](/en/venues/yomiuri-hall/) | Hall (7F, Yomiuri Kaikan) | 1,100 seats (fixed seating; 522 on the 1st floor and 578 on the 2nd floor) | Right by JR Yurakucho Station Kokusai Forum Exit |
+| [Ginza Blossom Central Hall](/en/venues/ginza-blossom/) | Rental hall | Hall: 900 seats (fixed seating; 636 on the 1st floor and 264 on the 2nd floor) | About 1 min walk from Shintomicho Station Exit 1 (Yurakucho Line) / about 8 min from Higashi-ginza Station Exit 5 |
+| [Hulic Hall Tokyo](/en/venues/hulic-hall-tokyo/) | Rental hall | Hall: about 900 seats (theater-style hall) | About 3 min walk from JR Yurakucho Station |
+| [Tokyo Midtown Hibiya Hall](/en/venues/tokyo-midtown-hibiya-hall/) | Rental hall | HALL 1+2+3 (6F): 760 (theater) / 384 (standing) | Directly connected to Hibiya Station / directly connected to Yurakucho Station on the Yurakucho Line (about 4 min walk) / about 5 min walk from JR Yurakucho Station |
+| [TOKYO Convention Hall](/en/venues/tokyo-convention-hall/) | Rental hall | Main Hall: 500 (theater) | Directly connected to Kyobashi Station Exit 3 (Ginza Line) |
+| [The Peninsula Tokyo](/en/venues/peninsula-tokyo/) | Hotel | The Grand Ballroom: 304 (theater) / 250 (standing reception) | Connected to Hibiya Station Exits A6 and A7 by an underground passage / about 2 min walk from JR Yurakucho Station Central West Exit |
 | [Tokyo Innovation Base (TIB)](https://bizintokyo.com/en/venues/tokyo-innovation-base/) | Startup support facility (run by the Tokyo Metropolitan Government) | Capacity not listed in the venue guide | About 1 min walk from JR Yurakucho Station Kyobashi Exit |
 
 Capacities are the figures published on each venue's official website. The official sources are listed in each venue guide. Theater style (chairs only) holds the most people; layouts with desks or food hold fewer. In halls with fixed seating, the number of seats is set.
 
-### Venue guides
+### [Venue guides](/en/venues/tokyo-international-forum/)
 
 https://bizintokyo.com/en/venues/international_forum/
 

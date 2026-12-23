@@ -46,14 +46,14 @@ Journey times and fares change by time of day, so check each operator's official
 
 | Venue | Type | Largest room capacity | From the nearest station |
 |---|---|---|---|
-| [Palace Hotel Tokyo](https://bizintokyo.com/en/venues/palace_hotel_tokyo/) | Hotel | Aoi: 1,440 (theater) / 1,200 (standing) | Connected to Otemachi Station Exit C13b by an underground passage / about 8 min walk from JR Tokyo Station Marunouchi North Exit |
-| [Bellesalle Tokyo Nihonbashi](https://bizintokyo.com/en/venues/bellesalle-tokyo-nihonbashi/) | Rental hall | Full hall: 1,329 (theater) | Directly connected to Nihombashi Station Exit B6 / about 6 min walk from JR Tokyo Station Yaesu North Exit |
-| [Royal Park Hotel](https://bizintokyo.com/en/venues/royal-park-hotel-nihombashi/) | Hotel | Royal Hall: 1,200 (theater) | Directly connected to Suitengumae Station Exit 4 |
-| [Otemachi Place Hall & Conference](https://bizintokyo.com/en/venues/otemachi_place/) | Rental hall | Hall A+B: 744 (theater, rows set lengthwise; 726 when set widthwise) | About 1 min walk from Otemachi Station Exit A5 / about 7 min from JR Tokyo Station Marunouchi North Exit |
-| [JP Tower Hall & Conference](https://bizintokyo.com/en/venues/jp_tower/) | Rental hall | Hall: 693 (theater) | About 1 min walk from JR Tokyo Station / about 2 min from Nijubashimae Station |
-| [Nihonbashi Mitsui Hall](https://bizintokyo.com/en/venues/nihonbashi-hall/) | Rental hall | 690 (theater) | Building directly connected to Mitsukoshimae Station and Shin-Nihombashi Station |
-| [Otemachi Mitsui Hall](https://bizintokyo.com/en/venues/otemachi-mitsui-hall/) | Rental hall | Hall: up to 638 (theater, with a portable stage) / 600 (standing) | Directly connected to Otemachi Station Exits C4 and C5 |
-| [Nikkei Hall](https://bizintokyo.com/en/venues/nikkei-hall/) | Rental hall | 610 seats (layout not stated) | Directly connected to Otemachi Station Exit C2b / about 2 min walk from Takebashi Station Exit 4 |
+| [Palace Hotel Tokyo](/en/venues/palace-hotel-tokyo/) | Hotel | Aoi: 1,440 (theater) / 1,200 (standing) | Connected to Otemachi Station Exit C13b by an underground passage / about 8 min walk from JR Tokyo Station Marunouchi North Exit |
+| [Bellesalle Tokyo Nihonbashi](/en/venues/bellesalle-tokyo-nihonbashi/) | Rental hall | Full hall: 1,329 (theater) | Directly connected to Nihombashi Station Exit B6 / about 6 min walk from JR Tokyo Station Yaesu North Exit |
+| [Royal Park Hotel](/en/venues/royal-park-hotel-nihombashi/) | Hotel | Royal Hall: 1,200 (theater) | Directly connected to Suitengumae Station Exit 4 |
+| [Otemachi Place Hall & Conference](/en/venues/otemachi-place/) | Rental hall | Hall A+B: 744 (theater, rows set lengthwise; 726 when set widthwise) | About 1 min walk from Otemachi Station Exit A5 / about 7 min from JR Tokyo Station Marunouchi North Exit |
+| [JP Tower Hall & Conference](/en/venues/jp-tower/) | Rental hall | Hall: 693 (theater) | About 1 min walk from JR Tokyo Station / about 2 min from Nijubashimae Station |
+| [Nihonbashi Mitsui Hall](/en/venues/nihonbashi-hall/) | Rental hall | 690 (theater) | Building directly connected to Mitsukoshimae Station and Shin-Nihombashi Station |
+| [Otemachi Mitsui Hall](/en/venues/otemachi-mitsui-hall/) | Rental hall | Hall: up to 638 (theater, with a portable stage) / 600 (standing) | Directly connected to Otemachi Station Exits C4 and C5 |
+| [Nikkei Hall](/en/venues/nikkei-hall/) | Rental hall | 610 seats (layout not stated) | Directly connected to Otemachi Station Exit C2b / about 2 min walk from Takebashi Station Exit 4 |
 | [Otemachi Sankei Plaza](https://bizintokyo.com/en/venues/otemachi-sankei-plaza/) | Rental hall | Hall (4F): 600 (theater) / 450 (standing) | Directly connected to Otemachi Station Exits A4 and E1 / about 7 min walk from JR Tokyo Station Marunouchi North Exit |
 | [TODA HALL & CONFERENCE TOKYO](https://bizintokyo.com/en/venues/toda-hall/) | Rental hall | Hall A: 504 (theater) | About 3 min walk from Kyobashi Station / about 7 min from JR Tokyo Station Yaesu Central Exit |
 | [Mandarin Oriental, Tokyo](https://bizintokyo.com/en/venues/mandarin-oriental-tokyo/) | Hotel | Grand Ballroom: 80–500 (layout not stated) | No station listed on the official website (inside Nihonbashi Mitsui Tower) |
@@ -77,7 +77,7 @@ For Otemachi Mitsui Hall, the official website also gives other figures, such as
 
 JP Tower is not taking bookings for its hall from January 1 to 31, 2027, because of work to replace the lighting equipment. The other rooms can still be used.
 
-### Venue guides
+### [Venue guides](/en/venues/palace-hotel-tokyo/)
 
 https://bizintokyo.com/en/venues/palace_hotel_tokyo/
 

@@ -46,14 +46,14 @@ Journey times and fares change by time of day, so check each operator's official
 
 | Venue | Type | Largest room capacity | From the nearest station |
 |---|---|---|---|
-| [Tokyo Dome City](https://bizintokyo.com/en/venues/tokyo_dome_city/) | Mixed-use complex (Tokyo Dome, halls and more) | Tokyo Dome: up to 55,000 for baseball / Prism Hall: about 2,000 (layout not stated) | About 5 min walk from JR Suidobashi Station West Exit (via Korakuen Bridge) / about 2 min from Tokyo Metro Korakuen Station Exit 2 |
-| [Hotel Chinzanso Tokyo](https://bizintokyo.com/en/venues/hotel-chinzanso-tokyo/) | Hotel | Grand Hall Tsubaki: 2,000 (theater) / 2,000 (standing) | About 10 min walk from Edogawabashi Station Exit 1a (Yurakucho Line) |
-| [Tokyo Dome Hotel](https://bizintokyo.com/en/venues/tokyo-dome-hotel/) | Hotel | Tenku (B1): 1,266 (theater) / 1,000 (buffet) | About 1 min walk from Suidobashi Station Exit A2 (Toei Mita Line) / about 2 min from Suidobashi Station East Exit (JR Sobu Line) / about 5 min from Korakuen Station Exit 2 (Marunouchi and Namboku Lines) / about 6 min from Kasuga Station Exit 6 (Oedo Line) |
-| [Bellesalle Akihabara](https://bizintokyo.com/en/venues/bellesalle-akihabara/) | Rental hall | Full 2F HALL: 865 (theater) | 3 min walk from JR Akihabara Station Electric Town Gate North Exit / 4 min from Suehirocho Station Exits 1 and 3 (Ginza Line) |
-| [JEC Hitotsubashi Hall](https://bizintokyo.com/en/venues/nihon-kyoiku-kaikan-hall/) | Rental hall | Hitotsubashi Hall (Japan Education Center): 802 seats (mostly fixed seating; some rows are movable) | 3 min walk from Jimbocho Station Exit A1 |
-| [Bellesalle Iidabashi First](https://bizintokyo.com/en/venues/bellesalle-iidabashi-first/) | Rental hall | Full hall: 712 (theater) | 3 min walk from Iidabashi Station Exit C3 (Oedo Line) / 5 min from JR Iidabashi Station East Exit |
-| [Ochanomizu Sola City Conference Center](https://bizintokyo.com/en/venues/ochanomizu_solacity/) | Rental hall | Full sola city Hall: 624 (theater) | Directly connected to Shin-Ochanomizu Station Exit B2 (Chiyoda Line) / 1 min walk from JR Ochanomizu Station Hijiribashi Exit |
-| [Akihabara UDX](https://bizintokyo.com/en/venues/akihabara_udx/) | Rental hall | UDX Square Hall (formerly Akiba Square), indoor space: 600 (theater) / 700 (standing) | 3 min walk from JR Akihabara Station Electric Town Exit / 3 min from Suehirocho Station Exit 1 (Ginza Line) |
+| [Tokyo Dome City](/en/venues/tokyo-dome-city/) | Mixed-use complex (Tokyo Dome, halls and more) | Tokyo Dome: up to 55,000 for baseball / Prism Hall: about 2,000 (layout not stated) | About 5 min walk from JR Suidobashi Station West Exit (via Korakuen Bridge) / about 2 min from Tokyo Metro Korakuen Station Exit 2 |
+| [Hotel Chinzanso Tokyo](/en/venues/hotel-chinzanso-tokyo/) | Hotel | Grand Hall Tsubaki: 2,000 (theater) / 2,000 (standing) | About 10 min walk from Edogawabashi Station Exit 1a (Yurakucho Line) |
+| [Tokyo Dome Hotel](/en/venues/tokyo-dome-hotel/) | Hotel | Tenku (B1): 1,266 (theater) / 1,000 (buffet) | About 1 min walk from Suidobashi Station Exit A2 (Toei Mita Line) / about 2 min from Suidobashi Station East Exit (JR Sobu Line) / about 5 min from Korakuen Station Exit 2 (Marunouchi and Namboku Lines) / about 6 min from Kasuga Station Exit 6 (Oedo Line) |
+| [Bellesalle Akihabara](/en/venues/bellesalle-akihabara/) | Rental hall | Full 2F HALL: 865 (theater) | 3 min walk from JR Akihabara Station Electric Town Gate North Exit / 4 min from Suehirocho Station Exits 1 and 3 (Ginza Line) |
+| [JEC Hitotsubashi Hall](/en/venues/nihon-kyoiku-kaikan-hall/) | Rental hall | Hitotsubashi Hall (Japan Education Center): 802 seats (mostly fixed seating; some rows are movable) | 3 min walk from Jimbocho Station Exit A1 |
+| [Bellesalle Iidabashi First](/en/venues/bellesalle-iidabashi-first/) | Rental hall | Full hall: 712 (theater) | 3 min walk from Iidabashi Station Exit C3 (Oedo Line) / 5 min from JR Iidabashi Station East Exit |
+| [Ochanomizu Sola City Conference Center](/en/venues/ochanomizu-solacity/) | Rental hall | Full sola city Hall: 624 (theater) | Directly connected to Shin-Ochanomizu Station Exit B2 (Chiyoda Line) / 1 min walk from JR Ochanomizu Station Hijiribashi Exit |
+| [Akihabara UDX](/en/venues/akihabara-udx/) | Rental hall | UDX Square Hall (formerly Akiba Square), indoor space: 600 (theater) / 700 (standing) | 3 min walk from JR Akihabara Station Electric Town Exit / 3 min from Suehirocho Station Exit 1 (Ginza Line) |
 | [Bellesalle Kanda](https://bizintokyo.com/en/venues/bellesalle-kanda/) | Rental hall | Full 2F HALL: 572 (theater) | 2 min walk from Exit B6 of Ogawamachi, Shin-Ochanomizu and Awajicho Stations |
 | [Bellesalle Iidabashi Ekimae](https://bizintokyo.com/en/venues/bellesalle-iidabashi-ekimae/) | Rental hall | Full hall: 540 (theater) | 2 min walk from Iidabashi Station Exit A2 / 3 min from JR Iidabashi Station East Exit |
 | [Hitotsubashi Hall](https://bizintokyo.com/en/venues/hitotsubashi-hall/) | Rental hall | Hitotsubashi Hall: 521 seats (fixed seating, with a fold-out desk at every seat) | 4 min walk from Jimbocho Station Exits A8 and A9 / 4 min from Takebashi Station Exit 1b (Tozai Line) |
@@ -69,7 +69,7 @@ Capacities are the figures published on each venue's official website. The offic
 
 Bellesalle Iidabashi Ekimae (Iidabashi, Chiyoda City) and Bellesalle Iidabashi First (Koraku, Bunkyo City) are two different venues in different locations. Bellesalle Jimbocho and Bellesalle Jimbocho Annex are also two different venues.
 
-### Venue guides
+### [Venue guides](/en/venues/tokyo-dome-city/)
 
 https://bizintokyo.com/en/venues/tokyo_dome_city/
 

@@ -50,14 +50,14 @@ Journey times and fares change by time of day, so check each operator's official
 
 | Venue | Type | Largest room capacity | From the nearest station |
 |---|---|---|---|
-| [Prince Park Tower Tokyo](https://bizintokyo.com/en/venues/prince-park-tower-tokyo/) | Hotel | Ballroom: 3,600 (theater) / 1,200 (seated banquet) / 3,000 (standing) | About 2 min walk from Akabanebashi Station Akabanebashi Exit (Oedo Line) / about 3 min from Shibakoen Station Exit A4 (Mita Line) |
-| [Tokyo Prince Hotel](https://bizintokyo.com/en/venues/tokyo_prince_hotel/) | Hotel | Ho-o: 1,500 (theater) / 900 (seated banquet) / 2,000 (standing) | 1 min walk from Onarimon Station Exit A1 (Mita Line) / 7 min from Daimon Station Exit A6 (Asakusa and Oedo lines) / 10 min from Hamamatsucho Station (JR and Tokyo Monorail) |
-| [Bellesalle Shiodome](https://bizintokyo.com/en/venues/bellesalle_shiodome/) | Rental hall | B1F HALL: 1,260 (theater) | 4 min walk from Shiodome Station Exit 5 (Oedo Line) / 7 min from JR Shimbashi Station Shiodome Exit |
-| [Sanbo Hamamatsucho](https://bizintokyo.com/en/venues/sanbo-hamamatsucho/) | Large convention center | Exhibition halls (all): 880 (layout not stated) | 2 min walk from Takeshiba Station (Yurikamome) / 5 min from JR Hamamatsucho Station North Exit / 7 min from Daimon Station |
-| [New Pier Hall](https://bizintokyo.com/en/venues/newpier-hall/) | Rental hall | Hall: 796 (theater, including 396 movable seats) / about 200 (standing) | About 1 min walk from Takeshiba Station (Yurikamome) / about 7 min from Hamamatsucho Station North Exit (JR and Tokyo Monorail) |
-| [Bellesalle Onarimon Tower](https://bizintokyo.com/en/venues/bellesalle-onarimon-tower/) | Rental hall | 3F full hall and 4F full hall (same capacity): 572 (theater) | Directly connected to Onarimon Station Exit A3b (Mita Line) / 6 min walk from Daimon Station Exit A6 |
-| [Conrad Tokyo](https://bizintokyo.com/en/venues/conrad_tokyo/) | Hotel | Kazanami: 504 (theater) / 243 (seated banquet) / 480 (standing reception) | 1 min walk from Shiodome Station (Oedo Line and Yurikamome) / 7 min from JR Shimbashi Station |
-| [Hotel InterContinental Tokyo Bay](https://bizintokyo.com/en/venues/intercontinental-tokyo-bay/) | Hotel | Willard: 428 (theater) / about 250 (buffet) | Directly connected to Takeshiba Station (Yurikamome) / 8 min walk from JR Hamamatsucho Station |
+| [Prince Park Tower Tokyo](/en/venues/prince-park-tower-tokyo/) | Hotel | Ballroom: 3,600 (theater) / 1,200 (seated banquet) / 3,000 (standing) | About 2 min walk from Akabanebashi Station Akabanebashi Exit (Oedo Line) / about 3 min from Shibakoen Station Exit A4 (Mita Line) |
+| [Tokyo Prince Hotel](/en/venues/tokyo-prince-hotel/) | Hotel | Ho-o: 1,500 (theater) / 900 (seated banquet) / 2,000 (standing) | 1 min walk from Onarimon Station Exit A1 (Mita Line) / 7 min from Daimon Station Exit A6 (Asakusa and Oedo lines) / 10 min from Hamamatsucho Station (JR and Tokyo Monorail) |
+| [Bellesalle Shiodome](/en/venues/bellesalle-shiodome/) | Rental hall | B1F HALL: 1,260 (theater) | 4 min walk from Shiodome Station Exit 5 (Oedo Line) / 7 min from JR Shimbashi Station Shiodome Exit |
+| [Sanbo Hamamatsucho](/en/venues/sanbo-hamamatsucho/) | Large convention center | Exhibition halls (all): 880 (layout not stated) | 2 min walk from Takeshiba Station (Yurikamome) / 5 min from JR Hamamatsucho Station North Exit / 7 min from Daimon Station |
+| [New Pier Hall](/en/venues/newpier-hall/) | Rental hall | Hall: 796 (theater, including 396 movable seats) / about 200 (standing) | About 1 min walk from Takeshiba Station (Yurikamome) / about 7 min from Hamamatsucho Station North Exit (JR and Tokyo Monorail) |
+| [Bellesalle Onarimon Tower](/en/venues/bellesalle-onarimon-tower/) | Rental hall | 3F full hall and 4F full hall (same capacity): 572 (theater) | Directly connected to Onarimon Station Exit A3b (Mita Line) / 6 min walk from Daimon Station Exit A6 |
+| [Conrad Tokyo](/en/venues/conrad-tokyo/) | Hotel | Kazanami: 504 (theater) / 243 (seated banquet) / 480 (standing reception) | 1 min walk from Shiodome Station (Oedo Line and Yurikamome) / 7 min from JR Shimbashi Station |
+| [Hotel InterContinental Tokyo Bay](/en/venues/intercontinental-tokyo-bay/) | Hotel | Willard: 428 (theater) / about 250 (buffet) | Directly connected to Takeshiba Station (Yurikamome) / 8 min walk from JR Hamamatsucho Station |
 | [Bellesalle Shibakoen](https://bizintokyo.com/en/venues/bellesalle-shibakoen/) | Rental hall | Room 4+5: 360 (theater) | Directly connected to Shibakoen Station Exit A1b (Toei Mita Line) |
 | [Royal Park Hotel Iconic Shiodome](https://bizintokyo.com/en/venues/royal-park-hotel-iconic-shiodome/) | Hotel | Shiosai A+B (25F): 180 (theater) / 120 (seated banquet) / 160 (standing) | About 3 min walk from JR Shimbashi Station Shiodome Exit |
 | [Bellesalle Tokyo Shiodome Conference Center](https://bizintokyo.com/en/venues/bellesalle-tokyo-shiodome-cc/) | Rental meeting rooms | Meeting Room 1+2+3 (combined): 80 (classroom) | About 1 min walk from Shiodome Station (Oedo Line and Yurikamome) |
@@ -72,7 +72,7 @@ For directions to Bellesalle Shibakoen, the venue page on the official website s
 
 Bellesalle Shiodome and Bellesalle Tokyo Shiodome Conference Center are two different venues in different locations. Tokyo Prince Hotel and Prince Park Tower Tokyo are also two different hotels.
 
-### Venue guides
+### [Venue guides](/en/venues/prince-park-tower-tokyo/)
 
 https://bizintokyo.com/en/venues/prince-park-tower-tokyo/
 

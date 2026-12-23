@@ -48,14 +48,14 @@ Journey times and fares change by time of day, so check each operator's official
 
 | Venue | Type | Largest room capacity | From the nearest station |
 |---|---|---|---|
-| [Grand Prince Shin Takanawa](https://bizintokyo.com/en/venues/grand_prince_takanawa/) | Hotel | Konron (International Convention Center Pamir): 2,880 (theater) | About 3 min walk from Takanawadai Station Exit A1 (Toei Asakusa Line) / about 5 min from JR Shinagawa Station Takanawa Exit |
-| [TAKANAWA GATEWAY Convention Center](https://bizintokyo.com/en/venues/takanawagateway/) | Convention facility | LINKPILLAR Hall A, B and C: 1,924 (theater) (1,656 with rows set sideways) | Directly connected to JR Takanawa Gateway Station (from the South Gate) |
-| [Bellesalle Haneda Airport](https://bizintokyo.com/en/venues/bellesalle_haneda/) | Rental hall | Full hall: 1,000 (theater) | About 4 min walk from Haneda Airport Terminal 3 Station (connected to Terminal 3) |
+| [Grand Prince Shin Takanawa](/en/venues/grand-prince-takanawa/) | Hotel | Konron (International Convention Center Pamir): 2,880 (theater) | About 3 min walk from Takanawadai Station Exit A1 (Toei Asakusa Line) / about 5 min from JR Shinagawa Station Takanawa Exit |
+| [TAKANAWA GATEWAY Convention Center](/en/venues/takanawagateway/) | Convention facility | LINKPILLAR Hall A, B and C: 1,924 (theater) (1,656 with rows set sideways) | Directly connected to JR Takanawa Gateway Station (from the South Gate) |
+| [Bellesalle Haneda Airport](/en/venues/bellesalle-haneda/) | Rental hall | Full hall: 1,000 (theater) | About 4 min walk from Haneda Airport Terminal 3 Station (connected to Terminal 3) |
 | [Tennoz Galaxy Theatre](https://bizintokyo.com/en/venues/tennoz-galaxy-theatre/) | Rental hall | Theater: 746 seats | 1 min walk from Tennozu Isle Station Central Gate (Tokyo Monorail) / 5 min from Tennozu Isle Station Exit A (Rinkai Line) |
-| [Shinagawa Intercity Hall](https://bizintokyo.com/en/venues/shinagawa_intercity/) | Rental hall | Hall: 700 seats (theater) | 5 min walk from JR Shinagawa Station Konan Exit / 8 min from Keikyu Shinagawa Station |
-| [Warehouse TERRADA Tennoz](https://bizintokyo.com/en/venues/warehouse-terrada-tennoz/) | Event space | G1-5F and B&C HALL: 600 each (including staff; layout not stated) | 5 min walk from Tennozu Isle Station Central Exit (Tokyo Monorail) |
-| [Shinagawa The Grand Hall](https://bizintokyo.com/en/venues/shinagawa-the-grand-hall/) | Rental hall | Main Hall: 484 seats (theater) / about 350 (standing) | 3 min walk from JR Shinagawa Station Konan Exit |
-| [Osaki Bright Core Hall](https://bizintokyo.com/en/venues/osaki-bright-core-hall/) | Rental hall | Full hall: 460 (theater) | 5 min walk from Osaki Station (JR and Rinkai Line) |
+| [Shinagawa Intercity Hall](/en/venues/shinagawa-intercity/) | Rental hall | Hall: 700 seats (theater) | 5 min walk from JR Shinagawa Station Konan Exit / 8 min from Keikyu Shinagawa Station |
+| [Warehouse TERRADA Tennoz](/en/venues/warehouse-terrada-tennoz/) | Event space | G1-5F and B&C HALL: 600 each (including staff; layout not stated) | 5 min walk from Tennozu Isle Station Central Exit (Tokyo Monorail) |
+| [Shinagawa The Grand Hall](/en/venues/shinagawa-the-grand-hall/) | Rental hall | Main Hall: 484 seats (theater) / about 350 (standing) | 3 min walk from JR Shinagawa Station Konan Exit |
+| [Osaki Bright Core Hall](/en/venues/osaki-bright-core-hall/) | Rental hall | Full hall: 460 (theater) | 5 min walk from Osaki Station (JR and Rinkai Line) |
 | [Tokyo Conference Center Shinagawa](https://bizintokyo.com/en/venues/tokyo-cc-shinagawa/) | Conference center | Full Main Hall: 420 (classroom, with desks) | 2 min walk from JR Shinagawa Station Konan Exit (East Exit) |
 | [The Prince Sakura Tower Tokyo](https://bizintokyo.com/en/venues/prince-sakura-tower-tokyo/) | Hotel | Conference floor: 360 (theater) | About 3 min walk from JR Shinagawa Station Takanawa Exit |
 | [Bellesalle Mita Garden](https://bizintokyo.com/en/venues/bellesalle-mita-garden/) | Rental hall | Room A+B+C: 301 (theater) | 4 min walk from Mita Station Exit A3 (Toei) / 5 min from JR Tamachi Station Mita Exit (West Exit) |
@@ -69,7 +69,7 @@ The capacity for Campus Innovation Center Tokyo is the figure in its BizinTokyo 
 
 Tennoz Galaxy Theatre is only rented out on days with no theater performances. Apply through the email form if the date is 12 months or more away, and by submitting an application form after that. The program is screened in advance.
 
-### Venue guides
+### [Venue guides](/en/venues/grand-prince-takanawa/)
 
 https://bizintokyo.com/en/venues/grand_prince_takanawa/
 

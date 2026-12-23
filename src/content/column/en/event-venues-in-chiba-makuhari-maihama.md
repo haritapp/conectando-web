@@ -46,10 +46,10 @@ Journey times and fares change by time of day, so check each operator's official
 
 | Venue | Type | Largest room capacity | From the nearest station |
 |---|---|---|---|
-| [Makuhari Messe](https://bizintokyo.com/en/venues/makuhari/) | Large convention facility | Makuhari Event Hall: 3,948 fixed seats (including box seats, plus 912 movable seats) | About 5 min walk from Kaihin-Makuhari Station (JR Keiyo Line) |
-| [Grand Nikko Tokyo Bay Maihama](https://bizintokyo.com/en/venues/grand-nikko-tokyo-bay-maihama/) | Hotel | Grand Ballroom: 2,500 (theater) / 1,500 (seated, formal dinner) / 2,500 (standing) | About 7 min by free shuttle bus from JR Maihama Station South Exit / about 4 min walk from Bayside Station (Disney Resort Line) |
-| [Sheraton Grande Tokyo Bay Hotel](https://bizintokyo.com/en/venues/sheraton-grande-tokyo-bay/) | Hotel | THE CLUB Fuji: 2,000 (theater) / 2,000 (standing) | About 1 min walk from Bayside Station (Disney Resort Line; change at JR Maihama Station) |
-| [Hilton Tokyo Bay](https://bizintokyo.com/en/venues/hilton-tokyo-bay/) | Hotel | Soarer (full room): 1,400 (theater) | About 7 min by free shuttle bus from JR Maihama Station South Exit / about 1 min from Bayside Station (Disney Resort Line) |
+| [Makuhari Messe](/en/venues/makuhari-messe/) | Large convention facility | Makuhari Event Hall: 3,948 fixed seats (including box seats, plus 912 movable seats) | About 5 min walk from Kaihin-Makuhari Station (JR Keiyo Line) |
+| [Grand Nikko Tokyo Bay Maihama](/en/venues/grand-nikko-tokyo-bay-maihama/) | Hotel | Grand Ballroom: 2,500 (theater) / 1,500 (seated, formal dinner) / 2,500 (standing) | About 7 min by free shuttle bus from JR Maihama Station South Exit / about 4 min walk from Bayside Station (Disney Resort Line) |
+| [Sheraton Grande Tokyo Bay Hotel](/en/venues/sheraton-grande-tokyo-bay/) | Hotel | THE CLUB Fuji: 2,000 (theater) / 2,000 (standing) | About 1 min walk from Bayside Station (Disney Resort Line; change at JR Maihama Station) |
+| [Hilton Tokyo Bay](/en/venues/hilton-tokyo-bay/) | Hotel | Soarer (full room): 1,400 (theater) | About 7 min by free shuttle bus from JR Maihama Station South Exit / about 1 min from Bayside Station (Disney Resort Line) |
 
 Capacities are the figures published on each venue's official website. The official sources are listed in each venue guide. Theater style (chairs only) holds the most people; layouts with desks or food hold fewer.
 
@@ -57,7 +57,7 @@ Makuhari Messe's official website does not give chairs-only capacities for the e
 
 For chairs-only capacity in the Convention Hall of the International Conference Hall, the official facility page gives 1,664 and the official sample layout page gives 1,660 (no stage), so the figure differs from page to page.
 
-### Venue guides
+### [Venue guides](/en/venues/makuhari-messe/)
 
 https://bizintokyo.com/en/venues/makuhari/
 
