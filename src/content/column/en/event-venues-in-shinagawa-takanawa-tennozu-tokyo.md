@@ -56,11 +56,11 @@ Journey times and fares change by time of day, so check each operator's official
 | [Warehouse TERRADA Tennoz](/en/venues/warehouse-terrada-tennoz/) | Event space | G1-5F and B&C HALL: 600 each (including staff; layout not stated) | 5 min walk from Tennozu Isle Station Central Exit (Tokyo Monorail) |
 | [Shinagawa The Grand Hall](/en/venues/shinagawa-the-grand-hall/) | Rental hall | Main Hall: 484 seats (theater) / about 350 (standing) | 3 min walk from JR Shinagawa Station Konan Exit |
 | [Osaki Bright Core Hall](/en/venues/osaki-bright-core-hall/) | Rental hall | Full hall: 460 (theater) | 5 min walk from Osaki Station (JR and Rinkai Line) |
-| [Tokyo Conference Center Shinagawa](https://bizintokyo.com/en/venues/tokyo-cc-shinagawa/) | Conference center | Full Main Hall: 420 (classroom, with desks) | 2 min walk from JR Shinagawa Station Konan Exit (East Exit) |
-| [The Prince Sakura Tower Tokyo](https://bizintokyo.com/en/venues/prince-sakura-tower-tokyo/) | Hotel | Conference floor: 360 (theater) | About 3 min walk from JR Shinagawa Station Takanawa Exit |
-| [Bellesalle Mita Garden](https://bizintokyo.com/en/venues/bellesalle-mita-garden/) | Rental hall | Room A+B+C: 301 (theater) | 4 min walk from Mita Station Exit A3 (Toei) / 5 min from JR Tamachi Station Mita Exit (West Exit) |
-| [Shinagawa Season Terrace Conference](https://bizintokyo.com/en/venues/shinagawa-season-terrace-conference/) | Small to mid-size space | Conference A+B+C: 247 (theater) / 200 (standing) | 6 min walk from JR Shinagawa Station Konan Exit |
-| [Minato City Gender Equality Center Libra](https://bizintokyo.com/en/venues/minato-libra-hall/) | Rental hall | Libra Hall: 208 (layout not stated) | 5 min walk from JR Tamachi Station East Exit / 6 min from Mita Station Exit A6 (Toei) |
+| [Tokyo Conference Center Shinagawa](/en/venues/tokyo-conference-center-shinagawa/) | Conference center | Full Main Hall: 420 (classroom, with desks) | 2 min walk from JR Shinagawa Station Konan Exit (East Exit) |
+| [The Prince Sakura Tower Tokyo](/en/venues/prince-sakura-tower-tokyo/) | Hotel | Conference floor: 360 (theater) | About 3 min walk from JR Shinagawa Station Takanawa Exit |
+| [Bellesalle Mita Garden](/en/venues/bellesalle-mita-garden/) | Rental hall | Room A+B+C: 301 (theater) | 4 min walk from Mita Station Exit A3 (Toei) / 5 min from JR Tamachi Station Mita Exit (West Exit) |
+| [Shinagawa Season Terrace Conference](/en/venues/shinagawa-season-terrace-conference/) | Small to mid-size space | Conference A+B+C: 247 (theater) / 200 (standing) | 6 min walk from JR Shinagawa Station Konan Exit |
+| [Minato City Gender Equality Center Libra](/en/venues/minato-libra-hall/) | Rental hall | Libra Hall: 208 (layout not stated) | 5 min walk from JR Tamachi Station East Exit / 6 min from Mita Station Exit A6 (Toei) |
 | [Campus Innovation Center Tokyo](https://bizintokyo.com/en/venues/cic-tokyo-tamachi/) | Industry-academia facility (coworking and meeting rooms) | International Conference Room: up to 100 (layout not stated) | 2 min walk from JR Tamachi Station Shibaura Exit |
 
 Capacities are the figures published on each venue's official website. The official sources are listed in each venue guide. Theater style (chairs only) holds the most people; layouts with desks or food hold fewer.

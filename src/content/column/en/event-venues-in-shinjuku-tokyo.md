@@ -53,12 +53,12 @@ Journey times and fares change by time of day, so check each operator's official
 | [Bellesalle Shinjuku Grand](/en/venues/bellesalle-shinjuku-grand/) | Rental hall | Full hall: 1,404 (theater) / about 890 (standing) | About 4 min walk from Nishi-Shinjuku Station Exit 1 (Marunouchi Line) / about 8 min from Tochomae Station Exit A5 (Oedo Line) |
 | [Waseda University Okuma Auditorium](/en/venues/waseda-okuma-auditorium/) | Rental hall | Main Auditorium: 1,121 seats (layout not stated) | About 5 min walk from Waseda Station (Tozai Line) / about 5 min from Waseda Station (Toden Arakawa Line) |
 | [Shinjuku Sumitomo Hall](/en/venues/shinjuku-sumitomo-hall/) | Rental hall | Full hall: 1,050 (theater) / 660 (standing) | Directly connected to Tochomae Station Exit A6 (Oedo Line) / about 4 min walk from Nishi-Shinjuku Station Exit 2 (Marunouchi Line) |
-| [Hilton Tokyo](https://bizintokyo.com/en/venues/hilton_tokyo/) | Hotel | Kiku (full room): 1,000 (theater) / 650 (standing) | About 2 min walk from Nishi-Shinjuku Station Exit C8 (Marunouchi Line) / about 3 min from Tochomae Station Exit A7 (Oedo Line) |
-| [Bellesalle Shinjuku Minamiguchi](https://bizintokyo.com/en/venues/bellesalle-shinjuku-minamiguchi/) | Rental hall | 3F HALL: 684 (theater) | About 2 min walk from Shinjuku-sanchome Station Exit E8 / about 4 min from JR Shinjuku Station New South Exit |
-| [Kinokuniya Hall](https://bizintokyo.com/en/venues/kinokuniya-hall/) | Rental hall | Hall (4F, Kinokuniya Books Shinjuku Main Store): 427 seats (fixed seating) | Right by Shinjuku Station East Exit |
-| [Bellesalle Nishi-Shinjuku](https://bizintokyo.com/en/venues/bellesalle-nishi-shinjuku/) | Rental hall | Room 6: 378 (theater) | About 4 min walk from Tochomae Station Exit A5 (Oedo Line) |
-| [Hotel Sunroute Plaza Shinjuku](https://bizintokyo.com/en/venues/hotel-sunroute-plaza-shinjuku/) | Hotel | Fuyo (full room): 250 (theater) / 150 (standing) | About 1 min walk from Shinjuku Station Exit A1 (Oedo Line) / about 3 min from JR Shinjuku Station South Exit |
-| [K-Stage O!](https://bizintokyo.com/en/venues/k-stage-o/) | Small to mid-size space | Large Hall: 207 seats (seated; layout not stated) | About 3 min walk from Higashi-Shinjuku Station Exit A1 |
+| [Hilton Tokyo](/en/venues/hilton-tokyo/) | Hotel | Kiku (full room): 1,000 (theater) / 650 (standing) | About 2 min walk from Nishi-Shinjuku Station Exit C8 (Marunouchi Line) / about 3 min from Tochomae Station Exit A7 (Oedo Line) |
+| [Bellesalle Shinjuku Minamiguchi](/en/venues/bellesalle-shinjuku-minamiguchi/) | Rental hall | 3F HALL: 684 (theater) | About 2 min walk from Shinjuku-sanchome Station Exit E8 / about 4 min from JR Shinjuku Station New South Exit |
+| [Kinokuniya Hall](/en/venues/kinokuniya-hall/) | Rental hall | Hall (4F, Kinokuniya Books Shinjuku Main Store): 427 seats (fixed seating) | Right by Shinjuku Station East Exit |
+| [Bellesalle Nishi-Shinjuku](/en/venues/bellesalle-nishi-shinjuku/) | Rental hall | Room 6: 378 (theater) | About 4 min walk from Tochomae Station Exit A5 (Oedo Line) |
+| [Hotel Sunroute Plaza Shinjuku](/en/venues/hotel-sunroute-plaza-shinjuku/) | Hotel | Fuyo (full room): 250 (theater) / 150 (standing) | About 1 min walk from Shinjuku Station Exit A1 (Oedo Line) / about 3 min from JR Shinjuku Station South Exit |
+| [K-Stage O!](/en/venues/k-stage-o/) | Small to mid-size space | Large Hall: 207 seats (seated; layout not stated) | About 3 min walk from Higashi-Shinjuku Station Exit A1 |
 
 Capacities are the figures published on each venue's official website. The official sources are listed in each venue guide. Theater style (chairs only) holds the most people; layouts with desks or food hold fewer.
 

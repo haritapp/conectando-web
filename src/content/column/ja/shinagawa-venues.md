@@ -56,11 +56,11 @@ keywords: ["品川 イベント会場", "高輪 イベント会場", "田町 イ
 | [寺田倉庫 天王洲](/venues/warehouse-terrada-tennoz/) | イベントスペース | G1-5F・B&C HALL：各600人（スタッフ込み。並べ方の記載なし） | 東京モノレール 天王洲アイル駅 中央口から徒歩5分 |
 | [品川ザ・グランドホール](/venues/shinagawa-the-grand-hall/) | 貸しホール | メインホール：シアター形式 484席／立食 約350人 | JR品川駅 港南口から徒歩3分 |
 | [大崎ブライトコアホール](/venues/osaki-bright-core-hall/) | 貸しホール | ホール全体：椅子だけ（シアター形式）460人 | JR・りんかい線 大崎駅から徒歩5分 |
-| [東京コンファレンスセンター・品川](https://bizintokyo.com/venues/tokyo-cc-shinagawa/) | コンファレンスセンター | 大ホール全体：スクール形式（机を置く形）420人 | JR品川駅 港南口（東口）から徒歩2分 |
-| [ザ・プリンス さくらタワー東京](https://bizintokyo.com/venues/prince-sakura-tower-tokyo/) | ホテル | コンファレンスフロア：シアター形式 360人 | JR品川駅 高輪口から徒歩約3分 |
-| [ベルサール三田ガーデン](https://bizintokyo.com/venues/bellesalle-mita-garden/) | 貸しホール | Room A+B+C：シアター形式 301人 | 都営三田駅 A3出口から徒歩4分／JR田町駅 三田口（西口）から徒歩5分 |
-| [品川シーズンテラスカンファレンス](https://bizintokyo.com/venues/shinagawa-season-terrace-conference/) | 小〜中規模のスペース | カンファレンス A+B+C：シアター形式 247人／立食 200人 | JR品川駅 港南口から徒歩6分 |
-| [リーブラホール（港区立男女平等参画センター）](https://bizintokyo.com/venues/minato-libra-hall/) | 貸しホール | リーブラホール：208人（並べ方の記載なし） | JR田町駅 東口から徒歩5分／都営三田駅 A6出口から徒歩6分 |
+| [東京コンファレンスセンター・品川](/venues/tokyo-conference-center-shinagawa/) | コンファレンスセンター | 大ホール全体：スクール形式（机を置く形）420人 | JR品川駅 港南口（東口）から徒歩2分 |
+| [ザ・プリンス さくらタワー東京](/venues/prince-sakura-tower-tokyo/) | ホテル | コンファレンスフロア：シアター形式 360人 | JR品川駅 高輪口から徒歩約3分 |
+| [ベルサール三田ガーデン](/venues/bellesalle-mita-garden/) | 貸しホール | Room A+B+C：シアター形式 301人 | 都営三田駅 A3出口から徒歩4分／JR田町駅 三田口（西口）から徒歩5分 |
+| [品川シーズンテラスカンファレンス](/venues/shinagawa-season-terrace-conference/) | 小〜中規模のスペース | カンファレンス A+B+C：シアター形式 247人／立食 200人 | JR品川駅 港南口から徒歩6分 |
+| [リーブラホール（港区立男女平等参画センター）](/venues/minato-libra-hall/) | 貸しホール | リーブラホール：208人（並べ方の記載なし） | JR田町駅 東口から徒歩5分／都営三田駅 A6出口から徒歩6分 |
 | [キャンパス・イノベーションセンター東京](https://bizintokyo.com/venues/cic-tokyo-tamachi/) | 産学連携の施設（コワーキングと会議室） | 国際会議室：最大100人（並べ方の記載なし） | JR田町駅 芝浦口から徒歩2分 |
 
 ※人数は各会場の公式サイトの数字です。出典の公式ページは、各会場のガイド記事に載せています。シアター形式（椅子だけを並べる形）が一番多く入り、机を置く形や食事を出す形では少なくなります。

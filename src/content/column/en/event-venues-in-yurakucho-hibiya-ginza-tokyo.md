@@ -50,7 +50,7 @@ For directions to the other venues, and for journey times and fares, which chang
 | [Tokyo Midtown Hibiya Hall](/en/venues/tokyo-midtown-hibiya-hall/) | Rental hall | HALL 1+2+3 (6F): 760 (theater) / 384 (standing) | Directly connected to Hibiya Station / directly connected to Yurakucho Station on the Yurakucho Line (about 4 min walk) / about 5 min walk from JR Yurakucho Station |
 | [TOKYO Convention Hall](/en/venues/tokyo-convention-hall/) | Rental hall | Main Hall: 500 (theater) | Directly connected to Kyobashi Station Exit 3 (Ginza Line) |
 | [The Peninsula Tokyo](/en/venues/peninsula-tokyo/) | Hotel | The Grand Ballroom: 304 (theater) / 250 (standing reception) | Connected to Hibiya Station Exits A6 and A7 by an underground passage / about 2 min walk from JR Yurakucho Station Central West Exit |
-| [Tokyo Innovation Base (TIB)](https://bizintokyo.com/en/venues/tokyo-innovation-base/) | Startup support facility (run by the Tokyo Metropolitan Government) | Capacity not listed in the venue guide | About 1 min walk from JR Yurakucho Station Kyobashi Exit |
+| [Tokyo Innovation Base (TIB)](/en/venues/tokyo-innovation-base/) | Startup support facility (run by the Tokyo Metropolitan Government) | Capacity not listed in the venue guide | About 1 min walk from JR Yurakucho Station Kyobashi Exit |
 
 Capacities are the figures published on each venue's official website. The official sources are listed in each venue guide. Theater style (chairs only) holds the most people; layouts with desks or food hold fewer. In halls with fixed seating, the number of seats is set.
 

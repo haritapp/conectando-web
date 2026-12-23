@@ -58,9 +58,9 @@ Journey times and fares change by time of day, so check each operator's official
 | [Bellesalle Onarimon Tower](/en/venues/bellesalle-onarimon-tower/) | Rental hall | 3F full hall and 4F full hall (same capacity): 572 (theater) | Directly connected to Onarimon Station Exit A3b (Mita Line) / 6 min walk from Daimon Station Exit A6 |
 | [Conrad Tokyo](/en/venues/conrad-tokyo/) | Hotel | Kazanami: 504 (theater) / 243 (seated banquet) / 480 (standing reception) | 1 min walk from Shiodome Station (Oedo Line and Yurikamome) / 7 min from JR Shimbashi Station |
 | [Hotel InterContinental Tokyo Bay](/en/venues/intercontinental-tokyo-bay/) | Hotel | Willard: 428 (theater) / about 250 (buffet) | Directly connected to Takeshiba Station (Yurikamome) / 8 min walk from JR Hamamatsucho Station |
-| [Bellesalle Shibakoen](https://bizintokyo.com/en/venues/bellesalle-shibakoen/) | Rental hall | Room 4+5: 360 (theater) | Directly connected to Shibakoen Station Exit A1b (Toei Mita Line) |
-| [Royal Park Hotel Iconic Shiodome](https://bizintokyo.com/en/venues/royal-park-hotel-iconic-shiodome/) | Hotel | Shiosai A+B (25F): 180 (theater) / 120 (seated banquet) / 160 (standing) | About 3 min walk from JR Shimbashi Station Shiodome Exit |
-| [Bellesalle Tokyo Shiodome Conference Center](https://bizintokyo.com/en/venues/bellesalle-tokyo-shiodome-cc/) | Rental meeting rooms | Meeting Room 1+2+3 (combined): 80 (classroom) | About 1 min walk from Shiodome Station (Oedo Line and Yurikamome) |
+| [Bellesalle Shibakoen](/en/venues/bellesalle-shibakoen/) | Rental hall | Room 4+5: 360 (theater) | Directly connected to Shibakoen Station Exit A1b (Toei Mita Line) |
+| [Royal Park Hotel Iconic Shiodome](/en/venues/royal-park-hotel-iconic-shiodome/) | Hotel | Shiosai A+B (25F): 180 (theater) / 120 (seated banquet) / 160 (standing) | About 3 min walk from JR Shimbashi Station Shiodome Exit |
+| [Bellesalle Tokyo Shiodome Conference Center](/en/venues/bellesalle-tokyo-shiodome-cc/) | Rental meeting rooms | Meeting Room 1+2+3 (combined): 80 (classroom) | About 1 min walk from Shiodome Station (Oedo Line and Yurikamome) |
 
 Capacities are the figures published on each venue's official website. The official sources are listed in each venue guide. Theater style (chairs only) holds the most people; layouts with desks or food hold fewer. Classroom style means rows of desks with chairs.
 

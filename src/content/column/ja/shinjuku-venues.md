@@ -53,12 +53,12 @@ keywords: ["新宿 イベント会場", "西新宿 イベント会場", "新宿 
 | [ベルサール新宿グランド](/venues/bellesalle-shinjuku-grand/) | 貸しホール | HALL全体：シアター形式 1,404人／立食 約890人 | 丸ノ内線 西新宿駅 1番出口から徒歩約4分／大江戸線 都庁前駅 A5出口から徒歩約8分 |
 | [早稲田大学大隈記念講堂](/venues/waseda-okuma-auditorium/) | 貸しホール | 大講堂：1,121席（並べ方の記載なし） | 東西線 早稲田駅から徒歩約5分／都電荒川線 早稲田駅から徒歩約5分 |
 | [新宿住友ホール](/venues/shinjuku-sumitomo-hall/) | 貸しホール | HALL全体：シアター形式 1,050人／立食 660人 | 大江戸線 都庁前駅 A6出口に直結／丸ノ内線 西新宿駅 2番出口から徒歩約4分 |
-| [ヒルトン東京](https://bizintokyo.com/venues/hilton_tokyo/) | ホテル | 菊の間（全室）：シアター形式 1,000人／立食 650人 | 丸ノ内線 西新宿駅 C8出口から徒歩約2分／大江戸線 都庁前駅 A7出口から徒歩約3分 |
-| [ベルサール新宿南口](https://bizintokyo.com/venues/bellesalle-shinjuku-minamiguchi/) | 貸しホール | 3F HALL：シアター形式 684人 | 新宿三丁目駅 E8出口から徒歩約2分／JR新宿駅 新南口から徒歩約4分 |
-| [紀伊國屋ホール](https://bizintokyo.com/venues/kinokuniya-hall/) | 貸しホール | ホール（紀伊國屋書店 新宿本店 4階）：427席（固定席） | 新宿駅 東口からすぐ |
-| [ベルサール西新宿](https://bizintokyo.com/venues/bellesalle-nishi-shinjuku/) | 貸しホール | Room 6：シアター形式 378人 | 大江戸線 都庁前駅 A5出口から徒歩約4分 |
-| [ホテルサンルートプラザ新宿](https://bizintokyo.com/venues/hotel-sunroute-plaza-shinjuku/) | ホテル | 芙蓉（全室）：シアター形式 250人／立食 150人 | 大江戸線 新宿駅 A1出口から徒歩約1分／JR新宿駅 南口から徒歩約3分 |
-| [K-Stage O!](https://bizintokyo.com/venues/k-stage-o/) | 中小規模のスペース | 大ホール：207席（着席時。並べ方の記載なし） | 東新宿駅 A1出口から徒歩約3分 |
+| [ヒルトン東京](/venues/hilton-tokyo/) | ホテル | 菊の間（全室）：シアター形式 1,000人／立食 650人 | 丸ノ内線 西新宿駅 C8出口から徒歩約2分／大江戸線 都庁前駅 A7出口から徒歩約3分 |
+| [ベルサール新宿南口](/venues/bellesalle-shinjuku-minamiguchi/) | 貸しホール | 3F HALL：シアター形式 684人 | 新宿三丁目駅 E8出口から徒歩約2分／JR新宿駅 新南口から徒歩約4分 |
+| [紀伊國屋ホール](/venues/kinokuniya-hall/) | 貸しホール | ホール（紀伊國屋書店 新宿本店 4階）：427席（固定席） | 新宿駅 東口からすぐ |
+| [ベルサール西新宿](/venues/bellesalle-nishi-shinjuku/) | 貸しホール | Room 6：シアター形式 378人 | 大江戸線 都庁前駅 A5出口から徒歩約4分 |
+| [ホテルサンルートプラザ新宿](/venues/hotel-sunroute-plaza-shinjuku/) | ホテル | 芙蓉（全室）：シアター形式 250人／立食 150人 | 大江戸線 新宿駅 A1出口から徒歩約1分／JR新宿駅 南口から徒歩約3分 |
+| [K-Stage O!](/venues/k-stage-o/) | 中小規模のスペース | 大ホール：207席（着席時。並べ方の記載なし） | 東新宿駅 A1出口から徒歩約3分 |
 
 ※人数は各会場の公式サイトの数字です。出典の公式ページは、各会場のガイド記事に載せています。シアター形式（椅子だけを並べる形）が一番多く入り、机を置く形や食事を出す形では少なくなります。
 
