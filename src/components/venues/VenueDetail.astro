@@ -5,7 +5,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import ContactCTA from '../ContactCTA.astro';
 import { COMMON_I } from '../../data/venue-common';
 import VENUE_HOTELS from '../../data/venue-hotels.json';
-import { getVenue, maxCapacity, maxArea, verifiedShops, OPS_ORDER, type Shop } from '../../lib/venues';
+import { getVenue, maxCapacity, maxArea, verifiedShops, OPS_ORDER, layoutLabels, type Shop } from '../../lib/venues';
 import {
   localizeVenue, UI, TYPE_LABEL_I, LAYOUT_LABEL_I, AREA_LABEL_I, OPS_LABEL_I,
   areaColumnPathI, formatNumberI, formatCeilingI, formatDateI, firstSentence, venuesRoot, type Lang,
@@ -17,12 +17,12 @@ const { slug, lang } = Astro.props;
 const t = UI[lang];
 const common = COMMON_I[lang];
 const TYPE_LABEL = TYPE_LABEL_I[lang];
-const LAYOUT_LABEL = LAYOUT_LABEL_I[lang];
 const AREA_LABEL = AREA_LABEL_I[lang];
 const OPS_LABEL = OPS_LABEL_I[lang];
 const fmt = (n: number | string | null | undefined) => formatNumberI(n, lang);
 
 const v = localizeVenue(getVenue(slug)!, lang);
+const LAYOUT_LABEL = layoutLabels(v, LAYOUT_LABEL_I[lang], lang);
 const name = lang === 'en' ? v.nameEn! : v.nameJa;
 const subName = lang === 'en' ? v.nameJa : v.nameEn;
 const cap = maxCapacity(v);

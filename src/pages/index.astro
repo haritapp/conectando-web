@@ -5,7 +5,7 @@ import { imageSize } from '../lib/image-size';
 import { formatDateDot } from '../lib/date';
 import ContactCTA from '../components/ContactCTA.astro';
 import { newsItems, formatNewsDateDot } from '../data/news';
-import { getVenues, maxCapacity, TYPE_LABEL, LAYOUT_LABEL, AREA_LABEL, formatNumber } from '../lib/venues';
+import { getVenues, maxCapacity, TYPE_LABEL, LAYOUT_LABEL, AREA_LABEL, formatNumber, layoutLabels } from '../lib/venues';
 
 // 会場リストの欄：最大収容人数の多い順に3会場（データで決める）
 const topVenues = getVenues().slice(0, 3).map((v) => ({ v, cap: maxCapacity(v) }));
@@ -209,7 +209,7 @@ const news = newsItems.slice(0, 3).map(n => ({
           {v.photo && <img src={v.photo.src} alt={v.nameJa} class="col-img" loading="lazy" {...imageSize(v.photo.src)} />}
           <span class="col-date">{TYPE_LABEL[v.type]}・{AREA_LABEL[v.area] ?? ''}</span>
           <span class="col-title">{v.nameJa}</span>
-          {cap && <span class="col-date">最大 {formatNumber(cap.people)}人（{LAYOUT_LABEL[cap.layout]}）</span>}
+          {cap && <span class="col-date">最大 {formatNumber(cap.people)}人（{layoutLabels(v, LAYOUT_LABEL)[cap.layout]}）</span>}
         </a>
       ))}
     </div>

@@ -3,7 +3,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../PageHero.astro';
 import ContactCTA from '../ContactCTA.astro';
-import { getVenues, maxCapacity, maxArea, capacityByLayout, venueFlags, type Layout } from '../../lib/venues';
+import { getVenues, maxCapacity, maxArea, capacityByLayout, venueFlags, layoutLabels, type Layout } from '../../lib/venues';
 import { localizeVenue, UI, TYPE_LABEL_I, LAYOUT_LABEL_I, AREA_LABEL_I, venuePathI, formatNumberI, type Lang } from '../../lib/venues-i18n';
 
 import VENUE_NAMES from '../../data/venue-names.json';
@@ -139,7 +139,7 @@ const jsonLd = [{
             </div>
             <h2 class="vl-name">{name}</h2>
             <dl class="vl-specs">
-              <div><dt>{t.specMax}</dt><dd>{cap ? `${t.people(fmt(cap.people))}${t.capLayout(LAYOUT_LABEL[cap.layout])}` : '—'}</dd></div>
+              <div><dt>{t.specMax}</dt><dd>{cap ? `${t.people(fmt(cap.people))}${t.capLayout(layoutLabels(v, LAYOUT_LABEL, lang)[cap.layout])}` : '—'}</dd></div>
               <div><dt>{t.specRoom}</dt><dd>{area ? `${fmt(area)}㎡` : '—'}</dd></div>
               <div><dt>{t.specRooms}</dt><dd>{v.rooms.length ? `${v.rooms.length}` : '—'}</dd></div>
             </dl>
@@ -312,6 +312,8 @@ const jsonLd = [{
 .vl-badge { font-size: .75rem; font-weight: 700; color: #fff; background: var(--color-brand); padding: .125rem .5rem; border-radius: 999px; }
 .vl-areaname { font-size: .75rem; color: var(--color-text-muted); }
 .vl-name { font-size: 1.125rem; font-weight: 700; color: var(--color-heading); margin: 0; line-height: 1.4; }
+/* 「スタンディング」などの形式名が語の途中で折り返さないようにする */
+.vl-specs dd { word-break: keep-all; }
 .vl-specs { display: grid; grid-template-columns: repeat(3, auto); gap: .25rem 1rem; margin: 0; justify-content: start; }
 .vl-specs div { min-width: 0; }
 .vl-specs dt { font-size: .6875rem; color: var(--color-text-muted); }
