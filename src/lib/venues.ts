@@ -71,6 +71,8 @@ export interface Venue {
   photo?: { src: string; credit: string; sourceUrl?: string | null } | null;
   /** この会場だけ形式名を言い換える（日本語表示のみ） */
   layoutLabels?: Partial<Record<Layout, string>>;
+  /** 部屋の一覧表の見出しだけを言い換える（部屋によって形式の呼び方が違う会場用。日本語表示のみ） */
+  tableLayoutLabels?: Partial<Record<Layout, string>>;
   checkedAt: string;
 }
 

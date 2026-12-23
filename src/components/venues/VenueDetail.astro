@@ -57,7 +57,7 @@ const showCol = (k: 'areaM2' | 'ceilingM' | 'theater' | 'school' | 'ushape' | 's
   v.rooms.some((r) => typeof r[k] === 'number' || (typeof r[k] === 'string' && r[k] !== ''));
 const cols = (['areaM2', 'ceilingM', 'theater', 'school', 'ushape', 'standing', 'banquet'] as const).filter(showCol);
 const colLabel: Record<(typeof cols)[number], string> = {
-  areaM2: t.areaCol, ceilingM: t.ceilingCol, ...LAYOUT_LABEL,
+  areaM2: t.areaCol, ceilingM: t.ceilingCol, ...LAYOUT_LABEL, ...(lang === 'ja' ? v.tableLayoutLabels : {}),
 };
 const checked = formatDateI(v.checkedAt, lang);
 const hotelData = (VENUE_HOTELS as Record<string, { pageJa: string | null; pageEn: string | null; hotels: { nameJa: string; nameEn: string; accessJa: string; accessEn: string; urlJa: string; urlEn: string }[] }>)[slug];

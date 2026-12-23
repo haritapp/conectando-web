@@ -283,6 +283,8 @@
    "url": "https://www.tokyo-dome.co.jp/files/business/event-space/prism/prism_buffet_670seat.pdf"
   }
  ],
+ "layoutLabels": {"standing": "スタンディング"},
+ "tableLayoutLabels": {"standing": "立食・スタンディング"},
  "checkedAt": "2026-11-02",
  "lat": 35.702899,
  "lng": 139.754487,
