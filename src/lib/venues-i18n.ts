@@ -226,17 +226,33 @@ export const capRoom = (cap: MaxCapacity, lang: Lang) => (cap.headline && lang =
 type DetailInfo = {
   cap: { people: number; approx: boolean; seats: boolean; room: string; layout: string } | null;
   hideNumber: boolean;
-  hasFee: boolean; hasLoad: boolean;
+  hasRoomPeople: boolean; hasRoomArea: boolean; hasPlan: boolean; hasFee: boolean;
+  hasLoad: boolean; hasWaiting: boolean; hasParking: boolean; hasShops: boolean;
 };
 
 /** 全角=2、半角=1 で数えた幅（説明文が長くなりすぎるときは部屋名を省く） */
 const textWidth = (s: string) => [...s].reduce((n, ch) => n + (ch.charCodeAt(0) > 0x2e7f ? 2 : 1), 0);
 
+/** 説明文の後半：その会場のページに実際にあるものだけを並べる */
 function contentsJa(info: DetailInfo): string {
-  return `部屋ごとの人数と広さ、図面${info.hasFee ? '・料金表' : ''}、搬入・控室・駐車場の公式ルールを、イベント運営者向けにまとめました。`;
+  const rooms = info.hasRoomPeople && info.hasRoomArea ? '部屋ごとの人数と広さ' : info.hasRoomPeople ? '部屋ごとの人数' : info.hasRoomArea ? '部屋ごとの広さ' : '';
+  const docs = [info.hasPlan && '図面', info.hasFee && '料金表'].filter(Boolean).join('・');
+  const ops = [info.hasLoad && '搬入', info.hasWaiting && '控室', info.hasParking && '駐車場'].filter(Boolean).join('・');
+  const items = [rooms, docs, ops && `${ops}の公式ルール`].filter(Boolean) as string[];
+  // 書けることが少ない会場は、ページにある近くの店も挙げる
+  if (items.length < 2 && info.hasShops) items.push('近くの店の情報');
+  const list = items.join('、') || '所在地・公式サイトなどの会場情報';
+  return `${list}を、イベント運営者向けにまとめました。`;
 }
 function contentsEn(info: DetailInfo): string {
-  return `room sizes, floor plans${info.hasFee ? ', rate cards' : ''} and official load-in, waiting-room and parking rules for event organizers.`;
+  const rooms = info.hasRoomArea ? 'room sizes' : info.hasRoomPeople ? 'room capacities' : '';
+  const ops = [info.hasLoad && 'load-in', info.hasWaiting && 'waiting-room', info.hasParking && 'parking'].filter(Boolean) as string[];
+  const opsText = ops.length ? `official ${ops.length > 1 ? `${ops.slice(0, -1).join(', ')} and ${ops[ops.length - 1]}` : ops[0]} rules` : '';
+  const items = [rooms, info.hasPlan ? 'floor plans' : '', info.hasFee ? 'rate cards' : '', opsText].filter(Boolean);
+  if (items.length < 2 && info.hasShops) items.push('nearby shops');
+  if (!items.length) items.push('address, official website and other venue details');
+  const list = items.length > 1 ? `${items.slice(0, -1).join(', ')} and ${items[items.length - 1]}` : items[0];
+  return `${list} for event organizers.`;
 }
 
 export const UI = {

@@ -71,6 +71,11 @@ const hotels = (hotelData?.hotels ?? []).map((h) => ({
 const hotelsPage = lang === 'en' ? hotelData?.pageEn : hotelData?.pageJa;
 const FEE_RE = /料金|利用料|使用料|価格|rate|fee|price|tariff/i;
 const baseDocs = getVenue(slug)!.documents ?? [];
+// 説明文には、このページに実際にあるものだけを書く
+const rooms = getVenue(slug)!.rooms;
+const linkedDocs = baseDocs.filter((d) => d.url);
+const PLAN_RE = /図面|平面図|レイアウト|フロアマップ|フロアプラン|座席表|断面図/;
+const filled = (x: unknown) => typeof x === 'string' && x.trim() !== '';
 const detailInfo = {
   cap: cap
     ? {
@@ -82,8 +87,14 @@ const detailInfo = {
       }
     : null,
   hideNumber: Boolean(v.titleNoCapacity),
-  hasFee: [...baseDocs, ...(v.documents ?? [])].some((d) => FEE_RE.test(d.title ?? '')),
-  hasLoad: [v.ops?.loadingHours?.text, v.ops?.vehicleRules?.text].some((x) => typeof x === 'string' && x.trim() !== ''),
+  hasRoomPeople: rooms.some((r) => [r.theater, r.school, r.ushape, r.standing, r.banquet].some((n) => typeof n === 'number')),
+  hasRoomArea: rooms.some((r) => typeof r.areaM2 === 'number'),
+  hasPlan: linkedDocs.some((d) => PLAN_RE.test(d.title)),
+  hasFee: linkedDocs.some((d) => FEE_RE.test(d.title)),
+  hasLoad: filled(v.ops?.loadingHours?.text) || filled(v.ops?.vehicleRules?.text),
+  hasWaiting: filled(v.ops?.waitingRooms?.text),
+  hasParking: filled(v.ops?.parking?.text),
+  hasShops: Object.values(v.nearby ?? {}).some((list) => verifiedShops(list).length > 0),
 };
 const title = t.detailTitle(name, detailInfo);
 const description = t.detailDesc(name, detailInfo);
