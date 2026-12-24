@@ -1,5 +1,15 @@
 {
  "slug": "ariake-arena",
+ "headlineMax": {
+   "people": 15000,
+   "approx": true,
+   "unit": "seats",
+   "roomJa": "メインアリーナ",
+   "roomEn": "Main Arena",
+   "labelJa": "総観客席数",
+   "labelEn": "Total seating",
+   "source": "https://ariake-arena.tokyo/organizer/"
+ },
  "nameJa": "有明アリーナ",
  "nameEn": "ARIAKE ARENA",
  "type": "hall",

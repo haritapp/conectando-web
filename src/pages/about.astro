@@ -1,4 +1,5 @@
 ---
+import { responsive } from '../lib/responsive-image';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import AnchorNav from '../components/AnchorNav.astro';
 import ContactCTA from '../components/ContactCTA.astro';
@@ -42,7 +43,7 @@ const navItems = [
           私たちは、グローバルなネットワークを活かし、日本のビジネスと社会の発展を支援しています。これまでの豊富な経験をもとに、海外企業と日本企業を結びつけ、新たな成長の機会を創出しています。<br><br>
           海外の企業や人が日本と関わるとき、言葉や商習慣の違いが壁になります。私たちはその間に立ち、両方に伝わる形で仕事を進めることで、日本での成功を共に目指します。私たちのミッションは、ネットワークを強化し、日本の競争力をさらに高めることです。
         </p>
-        <img src="/images/about/event-group.webp" alt="国際的なネットワークイベントの様子" class="phil-photo" loading="lazy" />
+        <img src="/images/about/event-group.webp" {...responsive('/images/about/event-group.webp', '(max-width: 640px) 420px, 960px')} alt="国際的なネットワークイベントの様子" class="phil-photo" loading="lazy" />
       </div>
 
       <div class="philosophy-block phil-vision">
@@ -52,7 +53,7 @@ const navItems = [
           私たちは、日本の魅力を世界に発信し、国際社会における日本の存在感を高めています。世界各地から優れた人材や革新的な技術を日本に招き入れ、日本企業のさらなる成長を後押しします。<br><br>
           また、私たちは外貨を積極的に獲得し、経済的な発展を通じて日本全体の成長に貢献しています。グローバルな視点とネットワークを活用しながら、日本の未来をより持続可能で豊かなものへと導いていきます。
         </p>
-        <img src="/images/about/sakura-fuji.jpg" alt="桜と富士山" class="phil-photo" loading="lazy" />
+        <img src="/images/about/sakura-fuji.jpg" {...responsive('/images/about/sakura-fuji.jpg', '(max-width: 640px) 420px, 960px')} alt="桜と富士山" class="phil-photo" loading="lazy" />
       </div>
 
     </section>
@@ -83,7 +84,7 @@ const navItems = [
           </div>
         </div>
         <div class="ceo-photo-wrap">
-          <img src="/images/about/ceo.jpg" alt="Founder & CEO 播 信太郎" class="ceo-photo" loading="lazy" />
+          <img src="/images/about/ceo.jpg" {...responsive('/images/about/ceo.jpg', '(max-width: 640px) 545px, 635px')} alt="Founder & CEO 播 信太郎" class="ceo-photo" loading="lazy" />
         </div>
       </div>
     </section>
@@ -123,7 +124,7 @@ const navItems = [
             </tr>
           </tbody>
         </table>
-        <img src="/images/about/office.jpg" alt="Conectando オフィス" class="company-photo" loading="lazy" />
+        <img src="/images/about/office.jpg" {...responsive('/images/about/office.jpg', '420px')} alt="Conectando オフィス" class="company-photo" loading="lazy" />
       </div>
     </section>
 

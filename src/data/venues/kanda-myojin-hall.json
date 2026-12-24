@@ -1,5 +1,13 @@
 {
  "slug": "kanda-myojin-hall",
+ "headlineMax": {
+   "people": 650,
+   "roomJa": "ホール",
+   "roomEn": "Hall",
+   "labelJa": "コンサートのスタンディング",
+   "labelEn": "Standing concert",
+   "source": "https://myoujin-hall.jp/about-hall/"
+ },
  "nameJa": "神田明神ホール",
  "nameEn": "Kanda Myoujin Hall",
  "type": "hall",

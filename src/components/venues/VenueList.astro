@@ -1,10 +1,11 @@
 ---
 // src/components/venues/VenueList.astro — イベント運営者向け 会場リスト（検索つき一覧。日本語・英語共通）
+import { responsive } from '../../lib/responsive-image';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../PageHero.astro';
 import ContactCTA from '../ContactCTA.astro';
 import { getVenues, maxCapacity, maxArea, capacityByLayout, venueFlags, layoutLabels, type Layout } from '../../lib/venues';
-import { localizeVenue, UI, TYPE_LABEL_I, LAYOUT_LABEL_I, AREA_LABEL_I, venuePathI, formatNumberI, type Lang } from '../../lib/venues-i18n';
+import { localizeVenue, UI, TYPE_LABEL_I, LAYOUT_LABEL_I, AREA_LABEL_I, venuePathI, formatNumberI, capText, capKind, type Lang } from '../../lib/venues-i18n';
 
 import VENUE_NAMES from '../../data/venue-names.json';
 
@@ -132,14 +133,14 @@ const jsonLd = [{
           data-flags={data.flags}
         >
           <a href={venuePathI(v.slug, lang)} class="vl-card">
-            {v.photo ? <img class="vl-thumb" src={v.photo.src} alt="" loading="lazy" /> : <div class="vl-thumb vl-thumb-empty" aria-hidden="true"></div>}
+            {v.photo ? <img class="vl-thumb" src={v.photo.src} {...responsive(v.photo.src, '(min-width: 928px) 320px, (min-width: 624px) 50vw, calc(100vw - 2rem)', 960)} alt="" loading="lazy" /> : <div class="vl-thumb vl-thumb-empty" aria-hidden="true"></div>}
             <div class="vl-card-head">
               <span class="vl-badge">{TYPE_LABEL[v.type]}</span>
               <span class="vl-areaname">{AREA_LABEL[v.area] ?? ''}</span>
             </div>
             <h2 class="vl-name">{name}</h2>
             <dl class="vl-specs">
-              <div><dt>{t.specMax}</dt><dd>{cap ? `${t.people(fmt(cap.people))}${t.capLayout(layoutLabels(v, LAYOUT_LABEL, lang)[cap.layout])}` : '—'}</dd></div>
+              <div><dt>{t.specMax}</dt><dd>{cap ? `${capText(cap, lang)}${t.capLayout(capKind(v, cap, lang))}` : '—'}</dd></div>
               <div><dt>{t.specRoom}</dt><dd>{area ? `${fmt(area)}㎡` : '—'}</dd></div>
               <div><dt>{t.specRooms}</dt><dd>{v.rooms.length ? `${v.rooms.length}` : '—'}</dd></div>
             </dl>

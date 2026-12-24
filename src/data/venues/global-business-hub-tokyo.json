@@ -1,5 +1,14 @@
 {
  "slug": "global-business-hub-tokyo",
+ "headlineMax": {
+   "people": 200,
+   "approx": true,
+   "roomJa": "Field",
+   "roomEn": "Field",
+   "labelJa": "イベントスペースの規模",
+   "labelEn": "Event space scale",
+   "source": "https://www.gbh-tokyo.or.jp/floor/"
+ },
  "nameJa": "グローバルビジネスハブ東京",
  "nameEn": "Global Business Hub Tokyo",
  "type": "conference",

@@ -1,5 +1,13 @@
 {
  "slug": "sheraton-miyako-hotel-tokyo",
+ "headlineMax": {
+   "people": 1000,
+   "roomJa": "醍醐＋嵯峨",
+   "roomEn": "Daigo + Saga",
+   "labelJa": "パーティー・2会場併用",
+   "labelEn": "Party, two rooms combined",
+   "source": "https://www.miyakohotels.ne.jp/tokyo/banquet/daigo/"
+ },
  "nameJa": "シェラトン都ホテル東京",
  "nameEn": "Sheraton Miyako Hotel Tokyo",
  "type": "hotel",

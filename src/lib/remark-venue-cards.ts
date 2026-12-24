@@ -5,7 +5,11 @@
 // they are never the sole content of their paragraph.
 import { visit } from 'unist-util-visit';
 import type { Root, Paragraph, PhrasingContent } from 'mdast';
-import { getLinkCardData } from './linkcard-cache';
+import { getLinkCardData, type LinkCardData } from './linkcard-cache';
+import { existsSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+
+const PUBLIC_DIR = fileURLToPath(new URL('../../public', import.meta.url));
 
 const BIZINTOKYO_PREFIX = 'https://bizintokyo.com/';
 
@@ -37,13 +41,15 @@ function escapeAttr(str: string): string {
   return escapeHtml(str).replace(/'/g, '&#39;');
 }
 
-function renderCard(url: string, data: { title: string; description: string; image: string } | null): string {
+function renderCard(url: string, data: LinkCardData | null): string {
   const title = data?.title ?? url;
   const description = data?.description ?? '';
-  const image = data?.image ?? '';
+  const local = data?.localImage && existsSync(PUBLIC_DIR + data.localImage) ? data.localImage : undefined;
+  const image = local ?? data?.image ?? '';
+  const size = local ? ` width="${data!.width}" height="${data!.height}"` : '';
 
   return `<a class="venue-card" href="${escapeAttr(url)}" target="_blank" rel="noopener">
-${image ? `  <img class="venue-card-img" src="${escapeAttr(image)}" alt="${escapeAttr(title)}" loading="lazy" />` : ''}
+${image ? `  <img class="venue-card-img" src="${escapeAttr(image)}" alt="${escapeAttr(title)}"${size} loading="lazy" />` : ''}
   <span class="venue-card-body">
     <span class="venue-card-title">${escapeHtml(title)}</span>
     ${description ? `<span class="venue-card-desc">${escapeHtml(description)}</span>` : ''}

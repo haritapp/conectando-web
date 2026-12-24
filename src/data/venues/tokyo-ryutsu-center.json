@@ -1,5 +1,14 @@
 {
  "slug": "tokyo-ryutsu-center",
+ "headlineMax": {
+   "people": 4200,
+   "approx": true,
+   "roomJa": "A～Dホール一括",
+   "roomEn": "Halls A-D combined",
+   "labelJa": "収容人員の目安",
+   "labelEn": "Guideline capacity",
+   "source": "https://www.trc-event.jp/hall/hall01.html"
+ },
  "nameJa": "東京流通センター（TRC）",
  "nameEn": "Tokyo Ryutsu Center (TRC)",
  "type": "exhibition",

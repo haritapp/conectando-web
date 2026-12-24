@@ -1,4 +1,5 @@
 ---
+import { responsive } from '../../lib/responsive-image';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AnchorNav from '../../components/AnchorNav.astro';
 import ContactCTA from '../../components/ContactCTA.astro';
@@ -42,7 +43,7 @@ const navItems = [
           We use our global network to support the growth of Japanese business and society. Drawing on years of experience, we bring overseas companies and Japanese companies together and create new opportunities for growth.<br><br>
           When overseas companies and people engage with Japan, language and business customs get in the way. We stand in between and get the work done in a way both sides understand, so that you succeed in Japan. Our mission is to strengthen these networks and make Japan more competitive.
         </p>
-        <img src="/images/about/event-group.webp" alt="International network event" class="phil-photo" loading="lazy" />
+        <img src="/images/about/event-group.webp" {...responsive('/images/about/event-group.webp', '(max-width: 640px) 420px, 960px')} alt="International network event" class="phil-photo" loading="lazy" />
       </div>
 
       <div class="philosophy-block phil-vision">
@@ -52,7 +53,7 @@ const navItems = [
           We show the world what Japan has to offer and raise Japan's presence internationally. We bring talented people and new technology from around the world into Japan, and help Japanese companies grow further.<br><br>
           We also actively bring international business into Japan, contributing to the country's economic growth. With a global perspective and network, we work toward a more sustainable and prosperous future for Japan.
         </p>
-        <img src="/images/about/sakura-fuji.jpg" alt="Cherry blossoms and Mt. Fuji" class="phil-photo" loading="lazy" />
+        <img src="/images/about/sakura-fuji.jpg" {...responsive('/images/about/sakura-fuji.jpg', '(max-width: 640px) 420px, 960px')} alt="Cherry blossoms and Mt. Fuji" class="phil-photo" loading="lazy" />
       </div>
 
     </section>
@@ -83,7 +84,7 @@ const navItems = [
           </div>
         </div>
         <div class="ceo-photo-wrap">
-          <img src="/images/about/ceo.jpg" alt="Shintaro Hari, Founder & CEO" class="ceo-photo" loading="lazy" />
+          <img src="/images/about/ceo.jpg" {...responsive('/images/about/ceo.jpg', '(max-width: 640px) 545px, 635px')} alt="Shintaro Hari, Founder & CEO" class="ceo-photo" loading="lazy" />
         </div>
       </div>
     </section>
@@ -123,7 +124,7 @@ const navItems = [
             </tr>
           </tbody>
         </table>
-        <img src="/images/about/office.jpg" alt="Conectando office" class="company-photo" loading="lazy" />
+        <img src="/images/about/office.jpg" {...responsive('/images/about/office.jpg', '420px')} alt="Conectando office" class="company-photo" loading="lazy" />
       </div>
     </section>
 

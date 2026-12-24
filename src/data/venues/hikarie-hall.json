@@ -1,5 +1,13 @@
 {
  "slug": "hikarie-hall",
+ "headlineMax": {
+   "people": 1004,
+   "roomJa": "ホールA",
+   "roomEn": "Hall A",
+   "labelJa": "最大収容定員",
+   "labelEn": "Legal maximum occupancy",
+   "source": "https://space.hikarie.jp/hall/facility/"
+ },
  "nameJa": "ヒカリエホール",
  "nameEn": "Hikarie Hall",
  "type": "conference",

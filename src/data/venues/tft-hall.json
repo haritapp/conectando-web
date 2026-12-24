@@ -1,5 +1,14 @@
 {
  "slug": "tft-hall",
+ "headlineMax": {
+   "people": 986,
+   "unit": "seats",
+   "roomJa": "TFTホール1000",
+   "roomEn": "TFT Hall 1000",
+   "labelJa": "シアター参考レイアウト・ステージあり",
+   "labelEn": "Sample theater layout with stage",
+   "source": "https://www.bigsight.jp/organizer/buildings/tft/download.html"
+ },
  "nameJa": "TFTホール（TFTビル）",
  "nameEn": "TFT HALL",
  "type": "conference",

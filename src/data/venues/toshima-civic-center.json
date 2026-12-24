@@ -1,5 +1,13 @@
 {
  "slug": "toshima-civic-center",
+ "headlineMax": {
+   "people": 480,
+   "roomJa": "多目的ホール",
+   "roomEn": "Multipurpose Hall",
+   "labelJa": "最大収容定員",
+   "labelEn": "Legal maximum occupancy",
+   "source": "https://toshima-civic-center.jp/facilities/hall-multipurpose/"
+ },
  "nameJa": "としま区民センター",
  "nameEn": "Toshima Civic Center",
  "type": "hall",

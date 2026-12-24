@@ -1,5 +1,13 @@
 {
  "slug": "nippori-sunny-hall",
+ "headlineMax": {
+   "people": 500,
+   "roomJa": "ホール",
+   "roomEn": "Hall",
+   "labelJa": "フラット利用",
+   "labelEn": "Flat-floor use",
+   "source": "https://www.sunny-move.jp/sunny/facility/index.html"
+ },
  "nameJa": "荒川区日暮里サニーホール",
  "nameEn": "",
  "type": "public",

@@ -1,5 +1,13 @@
 {
  "slug": "sanbo-hamamatsucho",
+ "headlineMax": {
+   "people": 880,
+   "roomJa": "展示室・1フロア全室",
+   "roomEn": "Exhibition room, one full floor",
+   "labelJa": "展示室・1フロア全室",
+   "labelEn": "Exhibition room, one full floor",
+   "source": "https://www.sanbo.metro.tokyo.lg.jp/hamamatsucho/facilities/floor/02-05/"
+ },
  "nameJa": "東京都立産業貿易センター 浜松町館",
  "nameEn": "Tokyo Metropolitan Industrial Trade Center Hamamatsucho-Kan",
  "type": "exhibition",

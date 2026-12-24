@@ -1,5 +1,13 @@
 {
  "slug": "ariake-central-tower-hall",
+ "headlineMax": {
+   "people": 1500,
+   "roomJa": "3F+4F",
+   "roomEn": "3F+4F",
+   "labelJa": "全館貸切",
+   "labelEn": "Whole-facility hire",
+   "source": "https://ariake-hall.jp/overview-hall/"
+ },
  "nameJa": "有明セントラルタワーホール＆カンファレンス",
  "nameEn": "Ariake Central Tower Hall & Conference",
  "type": "conference",

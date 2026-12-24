@@ -1,5 +1,13 @@
 {
  "slug": "keio-plaza-hotel-hachioji",
+ "headlineMax": {
+   "people": 1000,
+   "roomJa": "翔王",
+   "roomEn": "Shouou",
+   "labelJa": "立食・ホワイエ併用",
+   "labelEn": "Standing, including foyer",
+   "source": "https://www.keioplaza.co.jp/hachioji/banquet/hall/shouou/"
+ },
  "nameJa": "京王プラザホテル八王子",
  "nameEn": "Keio Plaza Hotel Hachioji",
  "type": "hotel",

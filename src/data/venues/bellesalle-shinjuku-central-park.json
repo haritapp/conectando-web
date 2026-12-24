@@ -1,5 +1,14 @@
 {
  "slug": "bellesalle-shinjuku-central-park",
+ "headlineMax": {
+   "people": 990,
+   "unit": "seats",
+   "roomJa": "HALL全体",
+   "roomEn": "Entire hall",
+   "labelJa": "シアター",
+   "labelEn": "Theater",
+   "source": "https://www.bellesalle.co.jp/shisetsu/shinjuku/bs_shinjuku/"
+ },
  "nameJa": "ベルサール新宿セントラルパーク",
  "nameEn": "",
  "type": "conference",

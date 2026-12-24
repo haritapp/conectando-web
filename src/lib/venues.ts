@@ -74,6 +74,27 @@ export interface Venue {
   /** 部屋の一覧表の見出しだけを言い換える（部屋によって形式の呼び方が違う会場用。日本語表示のみ） */
   tableLayoutLabels?: Partial<Record<Layout, string>>;
   checkedAt: string;
+  /**
+   * 部屋の表の数字より大きい公式の収容人数があるときの「最大収容」。公式の資料で確認できたものだけを入れる。
+   * 詳細の最大収容・一覧のカード・並び順・タイトル・説明文・トップページがこの数字になる（部屋の表と形式別の絞り込みは表の数字のまま）
+   */
+  headlineMax?: HeadlineMax;
+  /** 表より大きい数字が公式にあるが「最大収容」にはしない会場。タイトルと説明文に人数を出さない */
+  titleNoCapacity?: boolean;
+}
+
+export interface HeadlineMax {
+  people: number;
+  /** 公式が「約」「規模」と書いている */
+  approx?: boolean;
+  /** 公式が席数で示している */
+  unit?: 'seats';
+  roomJa: string;
+  roomEn: string;
+  /** 何の数字か（総観客席数・ホワイエ併用 など） */
+  labelJa: string;
+  labelEn: string;
+  source: string;
 }
 
 // ---- ラベル ----
@@ -167,8 +188,11 @@ export const layoutLabels = (v: Venue, base: Record<Layout, string>, lang: 'ja' 
   lang === 'ja' ? { ...base, ...v.layoutLabels } : base;
 
 /** 全部屋・全レイアウトの中で最大の人数 */
-export function maxCapacity(v: Venue): { people: number; layout: Layout; room: string } | null {
-  let best: { people: number; layout: Layout; room: string } | null = null;
+export interface MaxCapacity { people: number; layout: Layout | null; room: string; headline?: HeadlineMax }
+export function maxCapacity(v: Venue): MaxCapacity | null {
+  const h = v.headlineMax;
+  if (h) return { people: h.people, layout: null, room: h.roomJa, headline: h };
+  let best: MaxCapacity | null = null;
   for (const r of (v.rooms ?? []).filter(rentable)) {
     for (const l of LAYOUTS) {
       const n = r[l];

@@ -1,6 +1,7 @@
 ---
 // src/components/venues/VenueDetail.astro — 会場ごとの運営者向けページ（日本語・英語共通）
 // 数字・URLは日本語データが正本。英語は src/lib/venues-i18n.ts で文字だけ重ねる。
+import { responsive } from '../../lib/responsive-image';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ContactCTA from '../ContactCTA.astro';
 import { COMMON_I } from '../../data/venue-common';
@@ -9,6 +10,7 @@ import { getVenue, maxCapacity, maxArea, verifiedShops, OPS_ORDER, layoutLabels,
 import {
   localizeVenue, UI, TYPE_LABEL_I, LAYOUT_LABEL_I, AREA_LABEL_I, OPS_LABEL_I,
   areaColumnPathI, formatNumberI, formatCeilingI, formatDateI, firstSentence, venuesRoot, type Lang,
+  capText, capKind, capRoom,
 } from '../../lib/venues-i18n';
 
 interface Props { slug: string; lang: Lang }
@@ -69,12 +71,30 @@ const hotels = (hotelData?.hotels ?? []).map((h) => ({
 const hotelsPage = lang === 'en' ? hotelData?.pageEn : hotelData?.pageJa;
 const FEE_RE = /料金|利用料|使用料|価格|rate|fee|price|tariff/i;
 const baseDocs = getVenue(slug)!.documents ?? [];
+// 説明文には、このページに実際にあるものだけを書く
+const rooms = getVenue(slug)!.rooms;
+const linkedDocs = baseDocs.filter((d) => d.url);
+const PLAN_RE = /図面|平面図|レイアウト|フロアマップ|フロアプラン|座席表|断面図/;
+const filled = (x: unknown) => typeof x === 'string' && x.trim() !== '';
 const detailInfo = {
   cap: cap
-    ? { people: cap.people, room: cap.room === name || v.rooms.length <= 1 ? '' : cap.room, layout: LAYOUT_LABEL[cap.layout] }
+    ? {
+        people: cap.people,
+        approx: Boolean(cap.headline?.approx),
+        seats: cap.headline?.unit === 'seats',
+        room: capRoom(cap, lang) === name || (!cap.headline && v.rooms.length <= 1) ? '' : capRoom(cap, lang),
+        layout: capKind(v, cap, lang),
+      }
     : null,
-  hasFee: [...baseDocs, ...(v.documents ?? [])].some((d) => FEE_RE.test(d.title ?? '')),
-  hasLoad: [v.ops?.loadingHours?.text, v.ops?.vehicleRules?.text].some((x) => typeof x === 'string' && x.trim() !== ''),
+  hideNumber: Boolean(v.titleNoCapacity),
+  hasRoomPeople: rooms.some((r) => [r.theater, r.school, r.ushape, r.standing, r.banquet].some((n) => typeof n === 'number')),
+  hasRoomArea: rooms.some((r) => typeof r.areaM2 === 'number'),
+  hasPlan: linkedDocs.some((d) => PLAN_RE.test(d.title)),
+  hasFee: linkedDocs.some((d) => FEE_RE.test(d.title)),
+  hasLoad: filled(v.ops?.loadingHours?.text) || filled(v.ops?.vehicleRules?.text),
+  hasWaiting: filled(v.ops?.waitingRooms?.text),
+  hasParking: filled(v.ops?.parking?.text),
+  hasShops: Object.values(v.nearby ?? {}).some((list) => verifiedShops(list).length > 0),
 };
 const title = t.detailTitle(name, detailInfo);
 const description = t.detailDesc(name, detailInfo);
@@ -126,7 +146,7 @@ const jsonLd = [{
 
     {v.photo && (
       <figure class="vd-photo">
-        <img src={v.photo.src} alt={t.photoAlt(name)} width="1200" loading="eager" />
+        <img src={v.photo.src} {...responsive(v.photo.src, '(min-width: 832px) 800px, calc(100vw - 2rem)')} alt={t.photoAlt(name)} width="1200" loading="eager" />
         <figcaption>{v.photo.sourceUrl ? <a href={v.photo.sourceUrl} target="_blank" rel="noopener">{v.photo.credit}</a> : v.photo.credit}</figcaption>
       </figure>
     )}
@@ -140,7 +160,7 @@ const jsonLd = [{
 
     <section class="vd-summary">
       <dl>
-        <div><dt>{t.maxCap}</dt><dd>{cap ? <>{t.people(fmt(cap.people))}<small>{t.capSmall(cap.room, LAYOUT_LABEL[cap.layout])}</small></> : '—'}</dd></div>
+        <div><dt>{t.maxCap}</dt><dd>{cap ? <>{capText(cap, lang)}<small>{capRoom(cap, lang) === capKind(v, cap, lang) ? t.capLayout(capKind(v, cap, lang)) : t.capSmall(capRoom(cap, lang), capKind(v, cap, lang))}</small></> : '—'}</dd></div>
         <div><dt>{t.largestRoom}</dt><dd>{area ? `${fmt(area)}㎡` : '—'}</dd></div>
         <div><dt>{t.address}</dt><dd>{v.address}</dd></div>
         {v.accessSummary && <div><dt>{t.station}</dt><dd>{v.accessSummary}</dd></div>}

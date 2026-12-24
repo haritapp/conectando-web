@@ -1,5 +1,13 @@
 {
  "slug": "tokyo-dome-city",
+ "headlineMax": {
+   "people": 55000,
+   "roomJa": "東京ドーム",
+   "roomEn": "Tokyo Dome",
+   "labelJa": "東京ドーム",
+   "labelEn": "Tokyo Dome",
+   "source": "https://www.tokyo-dome.co.jp/business/event-space"
+ },
  "nameJa": "東京ドームシティ",
  "nameEn": "TOKYO DOME CITY",
  "type": "hall",

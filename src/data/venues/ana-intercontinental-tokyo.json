@@ -1,5 +1,13 @@
 {
  "slug": "ana-intercontinental-tokyo",
+ "headlineMax": {
+   "people": 3000,
+   "roomJa": "プロミネンス",
+   "roomEn": "Prominence",
+   "labelJa": "立食・中宴会場とロビーを連結",
+   "labelEn": "Standing, with adjoining hall and lobby",
+   "source": "https://anaintercontinental-tokyo.jp/pdf/brochure/banquet_brochure_pc.pdf"
+ },
  "nameJa": "ANAインターコンチネンタルホテル東京",
  "nameEn": "ANA InterContinental Tokyo",
  "type": "hotel",

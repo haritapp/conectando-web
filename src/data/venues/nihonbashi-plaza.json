@@ -1,5 +1,13 @@
 {
  "slug": "nihonbashi-plaza",
+ "headlineMax": {
+   "people": 96,
+   "roomJa": "会議室2+3+4",
+   "roomEn": "Meeting Rooms 2+3+4",
+   "labelJa": "教室形式・詰めた配置",
+   "labelEn": "Classroom, tight layout",
+   "source": "http://www.nihonbashiplaza.co.jp/conference_room/c_room5-3.html"
+ },
  "nameJa": "日本橋プラザ",
  "nameEn": "Nihonbashi Plaza",
  "type": "exhibition",

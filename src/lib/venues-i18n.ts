@@ -2,8 +2,8 @@
 // 会場リストの日英対応。画面の文言・ラベル・英語データの重ね合わせをここに集める。
 // 数字・URL・座標など言語に関係ないデータは src/data/venues/{slug}.json（日本語）が正本。
 // 英語で書き換える文字だけを src/data/venues-en/{slug}.json に持ち、表示のときに重ねる。
-import type { Venue, Layout, VenueType, OpsKey, Shop } from './venues';
-import { rentable } from './venues';
+import type { Venue, Layout, VenueType, OpsKey, Shop, MaxCapacity } from './venues';
+import { rentable, layoutLabels } from './venues';
 
 export type Lang = 'ja' | 'en';
 
@@ -209,7 +209,51 @@ export function firstSentence(text: string, lang: Lang): string {
 }
 
 // ---- 画面の文言 ----
-type DetailInfo = { cap: { people: number; room: string; layout: string } | null; hasFee: boolean; hasLoad: boolean };
+/** 最大収容の表示（詳細・一覧・トップで共通）。「14,500人」「約15,000席」「approx. 4,200 people」 */
+export function capText(cap: MaxCapacity, lang: Lang): string {
+  const n = formatNumberI(cap.people, lang);
+  const seats = cap.headline?.unit === 'seats';
+  if (lang === 'ja') return `${cap.headline?.approx ? '約' : ''}${n}${seats ? '席' : '人'}`;
+  return `${cap.headline?.approx ? 'approx. ' : ''}${n} ${seats ? 'seats' : 'people'}`;
+}
+/** 何の数字か（形式名、または公式の数字の説明） */
+export function capKind(v: Venue, cap: MaxCapacity, lang: Lang): string {
+  if (cap.headline) return lang === 'ja' ? cap.headline.labelJa : cap.headline.labelEn;
+  return layoutLabels(v, LAYOUT_LABEL_I[lang], lang)[cap.layout!];
+}
+export const capRoom = (cap: MaxCapacity, lang: Lang) => (cap.headline && lang === 'en' ? cap.headline.roomEn : cap.room);
+
+type DetailInfo = {
+  cap: { people: number; approx: boolean; seats: boolean; room: string; layout: string } | null;
+  hideNumber: boolean;
+  hasRoomPeople: boolean; hasRoomArea: boolean; hasPlan: boolean; hasFee: boolean;
+  hasLoad: boolean; hasWaiting: boolean; hasParking: boolean; hasShops: boolean;
+};
+
+/** 全角=2、半角=1 で数えた幅（説明文が長くなりすぎるときは部屋名を省く） */
+const textWidth = (s: string) => [...s].reduce((n, ch) => n + (ch.charCodeAt(0) > 0x2e7f ? 2 : 1), 0);
+
+/** 説明文の後半：その会場のページに実際にあるものだけを並べる */
+function contentsJa(info: DetailInfo): string {
+  const rooms = info.hasRoomPeople && info.hasRoomArea ? '部屋ごとの人数と広さ' : info.hasRoomPeople ? '部屋ごとの人数' : info.hasRoomArea ? '部屋ごとの広さ' : '';
+  const docs = [info.hasPlan && '図面', info.hasFee && '料金表'].filter(Boolean).join('・');
+  const ops = [info.hasLoad && '搬入', info.hasWaiting && '控室', info.hasParking && '駐車場'].filter(Boolean).join('・');
+  const items = [rooms, docs, ops && `${ops}の公式ルール`].filter(Boolean) as string[];
+  // 書けることが少ない会場は、ページにある近くの店も挙げる
+  if (items.length < 2 && info.hasShops) items.push('近くの店の情報');
+  const list = items.join('、') || '所在地・公式サイトなどの会場情報';
+  return `${list}を、イベント運営者向けにまとめました。`;
+}
+function contentsEn(info: DetailInfo): string {
+  const rooms = info.hasRoomArea ? 'room sizes' : info.hasRoomPeople ? 'room capacities' : '';
+  const ops = [info.hasLoad && 'load-in', info.hasWaiting && 'waiting-room', info.hasParking && 'parking'].filter(Boolean) as string[];
+  const opsText = ops.length ? `official ${ops.length > 1 ? `${ops.slice(0, -1).join(', ')} and ${ops[ops.length - 1]}` : ops[0]} rules` : '';
+  const items = [rooms, info.hasPlan ? 'floor plans' : '', info.hasFee ? 'rate cards' : '', opsText].filter(Boolean);
+  if (items.length < 2 && info.hasShops) items.push('nearby shops');
+  if (!items.length) items.push('address, official website and other venue details');
+  const list = items.length > 1 ? `${items.slice(0, -1).join(', ')} and ${items[items.length - 1]}` : items[0];
+  return `${list} for event organizers.`;
+}
 
 export const UI = {
   ja: {
@@ -250,14 +294,21 @@ export const UI = {
     bizintokyoBase: 'https://bizintokyo.com/venues/',
     back: '← 会場リストに戻る',
     detailTitle: (n: string, info: DetailInfo) => {
-      const parts = [info.cap ? '収容人数（キャパ）' : null, info.hasFee ? '料金' : null, info.hasLoad ? '搬入' : null].filter(Boolean);
-      return parts.length > 0 ? `${n}の${parts.join('・')}｜イベント運営者向け会場情報` : `${n}｜イベント運営者向け会場情報（搬入・控室・近くの店）`;
+      const extra = [info.hasFee ? '料金' : null, info.hasLoad ? '搬入' : null].filter(Boolean).join('・');
+      const cap = info.cap;
+      if (!cap) return extra ? `${n}の${extra}｜イベント会場情報` : `${n}｜イベント会場情報`;
+      if (info.hideNumber) return `${n}のキャパ${extra ? `・${extra}` : ''}`;
+      return `${n}のキャパ ${cap.approx ? '約' : '最大'}${cap.people.toLocaleString('ja-JP')}${cap.seats ? '席' : '人'}${extra ? `｜${extra}` : ''}`;
     },
     detailDesc: (n: string, info: DetailInfo) => {
       const cap = info.cap;
-      const head = cap ? `${n}の収容人数は最大${cap.people.toLocaleString('ja-JP')}人（${cap.room ? cap.room + '・' : ''}${cap.layout}形式）。` : '';
-      const body = `部屋ごとの人数・広さ、公式の資料（図面・${info.hasFee ? '料金表・' : ''}規約など）、搬入・前日設営・控室・駐車場の公式ルール、近くの印刷店・コンビニ・100円ショップを、イベントを運営する人向けにまとめました。`;
-      return head + body;
+      const body = contentsJa(info);
+      if (!cap || info.hideNumber) return `${n}の${body}`;
+      const head = `${n}の${cap.seats ? '座席数' : '収容人数'}は${cap.approx ? '約' : '最大'}${cap.people.toLocaleString('ja-JP')}${cap.seats ? '席' : '人'}`;
+      const text = (room: string) => `${head}（${[room === cap.layout ? '' : room, cap.layout].filter(Boolean).join('・')}）。${body}`;
+      // 全角120字を超えるときは部屋名を省く
+      const full = text(cap.room);
+      return textWidth(full) <= 240 ? full : text('');
     },
     // 一覧ページ
     listTitle: 'イベント会場リスト（運営者向け）｜東京・横浜 | Conectando',
@@ -312,15 +363,27 @@ export const UI = {
     bizintokyoBase: 'https://bizintokyo.com/en/venues/',
     back: '← Back to the venue list',
     detailTitle: (n: string, info: DetailInfo) => {
-      const parts = [info.cap ? 'Capacity' : null, info.hasFee ? 'Rates' : null, info.hasLoad ? 'Load-in' : null].filter(Boolean) as string[];
-      const joined = parts.length === 3 ? `${parts[0]}, ${parts[1]} & ${parts[2]}` : parts.join(' & ');
-      return parts.length > 0 ? `${n}: ${joined} | Venue Info for Event Organizers` : `${n} | Venue information for event organizers (load-in, waiting rooms, nearby shops)`;
+      const extra = [info.hasFee ? 'Rates' : null, info.hasLoad ? 'Load-in' : null].filter(Boolean) as string[];
+      const cap = info.cap;
+      if (!cap) return extra.length ? `${n}: ${extra.join(' & ')}` : `${n} | Event Venue Information`;
+      if (info.hideNumber) {
+        const list = ['Capacity', ...extra];
+        return `${n}: ${list.length === 1 ? list[0] : `${list.slice(0, -1).join(', ')} & ${list[list.length - 1]}`}`;
+      }
+      const num = `${cap.approx ? 'approx.' : 'up to'} ${cap.people.toLocaleString('en-US')}${cap.seats ? ' seats' : ''}`;
+      return `${n}: Capacity (${num})${extra.length ? `, ${extra.join(' & ')}` : ''}`;
     },
     detailDesc: (n: string, info: DetailInfo) => {
       const cap = info.cap;
-      const head = cap ? `${n} holds up to ${cap.people.toLocaleString('en-US')} people (${cap.room ? cap.room + ', ' : ''}${cap.layout} layout). ` : '';
-      const body = `Room-by-room capacity and size, official documents (floor plans, ${info.hasFee ? 'rate cards, ' : ''}rules), the venue's official rules on load-in, day-before setup, waiting rooms and parking, and nearby print shops, convenience stores and 100-yen shops — for event organizers.`;
-      return head + body;
+      const body = contentsEn(info);
+      const rest = body.charAt(0).toUpperCase() + body.slice(1);
+      if (!cap || info.hideNumber) return `${n}: ${body}`;
+      const num = `${cap.approx ? 'approx.' : 'up to'} ${cap.people.toLocaleString('en-US')} ${cap.seats ? 'seats' : 'people'}`;
+      const head = `${n} ${cap.seats ? 'has' : 'holds'} ${num}`;
+      const text = (room: string) => `${head} (${[room === cap.layout ? '' : room, cap.layout].filter(Boolean).join(', ')}). ${rest}`;
+      // 200字を超えるときは部屋名、それでも超えるときは括弧ごと省く
+      const short = [text(cap.room), text('')].find((s) => s.length <= 200);
+      return short ?? `${head}. ${rest}`;
     },
     listTitle: 'Event Venue List for Organizers | Tokyo & Yokohama | Conectando',
     listDesc: 'A venue list for event organizers in Tokyo and Yokohama: search by capacity, room size and area, with each venue’s official rules on load-in, day-before setup, waiting rooms and parking, plus nearby print shops, 100-yen shops and Don Quijote.',

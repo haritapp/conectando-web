@@ -1,5 +1,13 @@
 {
  "slug": "makuhari-messe",
+ "headlineMax": {
+   "people": 9000,
+   "roomJa": "幕張イベントホール",
+   "roomEn": "Makuhari Event Hall",
+   "labelJa": "幕張イベントホール",
+   "labelEn": "Makuhari Event Hall",
+   "source": "https://www.m-messe.co.jp/organizers/guide/"
+ },
  "nameJa": "幕張メッセ",
  "nameEn": "MAKUHARI MESSE",
  "type": "exhibition",

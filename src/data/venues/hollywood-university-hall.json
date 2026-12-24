@@ -1,5 +1,13 @@
 {
  "slug": "hollywood-university-hall",
+ "headlineMax": {
+   "people": 1200,
+   "roomJa": "大ホール",
+   "roomEn": "Main Hall",
+   "labelJa": "大ホール",
+   "labelEn": "Main Hall",
+   "source": "https://hall.hollywood.ac.jp/"
+ },
  "nameJa": "ハリウッド大学ホール",
  "nameEn": "",
  "type": "public",

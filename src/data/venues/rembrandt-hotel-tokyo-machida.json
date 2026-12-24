@@ -1,5 +1,13 @@
 {
  "slug": "rembrandt-hotel-tokyo-machida",
+ "headlineMax": {
+   "people": 1000,
+   "roomJa": "珊瑚",
+   "roomEn": "Sango",
+   "labelJa": "珊瑚",
+   "labelEn": "Sango",
+   "source": "https://rembrandt-group.com/machida/machida_banquet/banquet_specs_m"
+ },
  "nameJa": "レンブラントホテル東京町田",
  "nameEn": "Rembrandt Hotel Tokyo Machida",
  "type": "hotel",

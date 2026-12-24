@@ -1,5 +1,13 @@
 {
  "slug": "sumida-sangyokaikan-sunrise-hall",
+ "headlineMax": {
+   "people": 800,
+   "roomJa": "Aホール",
+   "roomEn": "Hall A",
+   "labelJa": "Aホール",
+   "labelEn": "Hall A",
+   "source": "https://www.sumidasangyoukaikan.jp/organizar/hall/"
+ },
  "nameJa": "すみだ産業会館サンライズホール",
  "nameEn": "",
  "type": "public",
