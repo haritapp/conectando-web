@@ -60,6 +60,7 @@ export async function getStaticPaths() {
         { label: 'Event Report (Pilotboat)', href: 'https://pilotboat.jp/en/2024/06/ny-silicon-alley-meetup/' },
       ],
       img:      '/images/top/hero-main-nysiliconalley.webp',
+      flyer:    true, // 文字や顔の入った告知画像：切り抜かず全体を表示する
     },
     {
       slug:     'startupdiversityday',
@@ -77,6 +78,7 @@ export async function getStaticPaths() {
       venue:    'Google for Startups Campus Tokyo',
       articles: [],
       img:      '/images/top/hero-startupdiversityday.webp',
+      flyer:    true, // 文字や顔の入った告知画像：切り抜かず全体を表示する
     },
     {
       slug:     'gatetoindiaafrica2025',
@@ -136,6 +138,7 @@ export async function getStaticPaths() {
       venue:    'Kyoto',
       articles: [],
       img:      '/images/top/case-indiaafrica-kyoto.webp',
+      flyer:    true, // 文字や顔の入った告知画像：切り抜かず全体を表示する
     },
   ];
 
@@ -151,7 +154,7 @@ const ogImage = c.img ? new URL(c.img, Astro.site).toString() : undefined;
 
 <BaseLayout title={`${c.title} | Conectando`} rawTitle description={`Case study: ${c.title} (${c.date}).`} ogImage={ogImage} ogType="article">
 
-  <div class="detail-hero">
+  <div class:list={['detail-hero', { 'detail-hero--flyer': 'flyer' in c && c.flyer }]}>
     <img src={c.img} alt={c.title} class="hero-img" />
     <div class="hero-overlay">
       <span class="hero-badge">{c.service}</span>
@@ -274,6 +277,31 @@ const ogImage = c.img ? new URL(c.img, Astro.site).toString() : undefined;
   color: #fff;
   border-radius: 9999px;
 }
+/* 告知画像（flyer: true）：全体を中央に表示し、バッジは画像に重ねず下に置く */
+.detail-hero--flyer {
+  max-height: none;
+  padding: 1.5rem 2rem 1rem;
+  background: var(--color-accent);
+}
+.detail-hero--flyer .hero-img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 460px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+.detail-hero--flyer .hero-overlay {
+  position: static;
+  padding: 1rem 0 0;
+  background: none;
+  text-align: center;
+}
+@media (max-width: 640px) {
+  .detail-hero--flyer { padding: .75rem .75rem .625rem; }
+  .detail-hero--flyer .hero-overlay { padding-top: .625rem; }
+}
+
 .page-wrap {
   max-width: 52rem;
   margin: 0 auto;
