@@ -1,8 +1,15 @@
 // Build-time cache for og:title / og:description / og:image lookups used by
 // the venue-card remark plugin. Successful fetches are persisted to
 // src/data/linkcards.json so repeat builds don't hit the network again.
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+//
+// カードの画像は、姉妹サイト（bizintokyo.com）のものだけ、幅480pxまでの WebP を
+// public/images/linkcards/ に自動で作って使う（元の画像は1枚数百KBあるため）。
+// 記事を足したら手元で一度 `npm run build` し、linkcards.json と新しい画像を一緒にコミットする。
+// Cloudflare 上のビルドでは作らない（コミット済みの画像が無いカードは元の画像のまま）。
+import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { join } from 'node:path';
+import sharp from 'sharp';
 
 const CACHE_PATH = fileURLToPath(new URL('../data/linkcards.json', import.meta.url));
 
@@ -10,6 +17,39 @@ export interface LinkCardData {
   title: string;
   description: string;
   image: string;
+  /** サイト内に作った軽い画像（/images/linkcards/…）とその実寸 */
+  localImage?: string;
+  width?: number;
+  height?: number;
+}
+
+const OWN_IMAGE_HOSTS = new Set(['bizintokyo.com']);
+const publicPath = (p: string) => join(fileURLToPath(new URL('../../public', import.meta.url)), p);
+
+/** 画像のサイト内コピーが無ければ作る。失敗したら元の画像のまま */
+async function ensureLocalImage(data: LinkCardData): Promise<void> {
+  if (process.env.CF_PAGES || !data.image) return;
+  if (data.localImage && existsSync(publicPath(data.localImage))) return;
+  try {
+    const url = new URL(data.image);
+    if (!OWN_IMAGE_HOSTS.has(url.hostname)) return;
+    const name = url.pathname.replace(/^\/(images\/)?/, '').replace(/\.\w+$/, '').replace(/[^A-Za-z0-9_-]+/g, '-');
+    const res = await fetch(url, { signal: AbortSignal.timeout(20_000) });
+    if (!res.ok) return;
+    const { data: webp, info } = await sharp(Buffer.from(await res.arrayBuffer()))
+      .rotate()
+      .resize({ width: 480, withoutEnlargement: true })
+      .webp({ quality: 78 })
+      .toBuffer({ resolveWithObject: true });
+    mkdirSync(publicPath('/images/linkcards'), { recursive: true });
+    data.localImage = `/images/linkcards/${name}.webp`;
+    data.width = info.width;
+    data.height = info.height;
+    writeFileSync(publicPath(data.localImage), webp);
+    saveCache();
+  } catch {
+    // 次のビルドでもう一度試す
+  }
 }
 
 let cache: Record<string, LinkCardData> | null = null;
@@ -63,7 +103,10 @@ function decodeEntities(str: string): string {
 /** Returns cached/fetched og data for a URL, or null if it could not be fetched. */
 export async function getLinkCardData(url: string): Promise<LinkCardData | null> {
   const store = loadCache();
-  if (store[url]) return store[url];
+  if (store[url]) {
+    await ensureLocalImage(store[url]);
+    return store[url];
+  }
 
   // Cloudflare Pages builds can't reach the outside network reliably (a
   // request can hang well past its abort timeout instead of failing fast).
@@ -89,6 +132,7 @@ export async function getLinkCardData(url: string): Promise<LinkCardData | null>
     };
 
     store[url] = data;
+    await ensureLocalImage(data);
     saveCache();
     return data;
   } catch {
