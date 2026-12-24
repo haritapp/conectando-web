@@ -74,6 +74,7 @@ const detailInfo = {
   cap: cap
     ? { people: cap.people, room: cap.room === name || v.rooms.length <= 1 ? '' : cap.room, layout: LAYOUT_LABEL[cap.layout] }
     : null,
+  hideNumber: Boolean(v.titleNoCapacity),
   hasFee: [...baseDocs, ...(v.documents ?? [])].some((d) => FEE_RE.test(d.title ?? '')),
   hasLoad: [v.ops?.loadingHours?.text, v.ops?.vehicleRules?.text].some((x) => typeof x === 'string' && x.trim() !== ''),
 };

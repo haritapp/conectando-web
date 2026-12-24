@@ -74,6 +74,8 @@ export interface Venue {
   /** 部屋の一覧表の見出しだけを言い換える（部屋によって形式の呼び方が違う会場用。日本語表示のみ） */
   tableLayoutLabels?: Partial<Record<Layout, string>>;
   checkedAt: string;
+  /** 部屋の表の最大人数より大きい公式の数字が別にある会場。検索結果のタイトルにだけ人数を出さない */
+  titleNoCapacity?: boolean;
 }
 
 // ---- ラベル ----
