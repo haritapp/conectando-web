@@ -4,6 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
 import rehypeExternalLinks from 'rehype-external-links';
 import { remarkVenueCards } from './src/lib/remark-venue-cards.ts';
+import { rehypeTableLabels } from './src/lib/rehype-table-labels.ts';
 
 const SITE_HOSTNAMES = new Set(['conec-tando.com', 'www.conec-tando.com']);
 
@@ -38,6 +39,7 @@ export default defineConfig({
     smartypants: false,
     remarkPlugins: [remarkVenueCards],
     rehypePlugins: [
+      rehypeTableLabels,
       [
         rehypeExternalLinks,
         {

@@ -200,27 +200,78 @@ const jsonLd = [{
   margin: 1.5rem 0;
 }
 
+/* 表：PCは本文の幅に収まる普通の表（セル内で折り返す）。スマホは1行を1枚のカードにする（下の @media） */
 .detail-body-wrap :global(table) {
-  display: block;
   width: 100%;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
   border-collapse: collapse;
   margin: 1.5rem 0;
-  font-size: .9375rem;
+  font-size: .875rem;
+  line-height: 1.6;
 }
 .detail-body-wrap :global(th),
 .detail-body-wrap :global(td) {
-  padding: .625rem .75rem;
+  padding: .5rem .625rem;
   border: 1px solid #e5e7eb;
   text-align: left;
-  white-space: nowrap;
+  vertical-align: top;
+  overflow-wrap: break-word;
   color: var(--color-text);
 }
 .detail-body-wrap :global(th) {
   background: var(--color-accent);
   color: var(--color-brand);
   font-weight: 700;
+  word-break: auto-phrase;
+}
+@media (min-width: 641px) {
+  .detail-body-wrap :global(td:first-child) { min-width: 9.5em; }
+  .detail-body-wrap :global(td:last-child:not([data-short])) { min-width: 10em; }
+  .detail-body-wrap :global(td[data-short]) { white-space: nowrap; }
+  /* 列が多い表（料金表など）は、文字と余白を少し詰める */
+  .detail-body-wrap :global(table:has(th:nth-child(6))) { font-size: .75rem; }
+  .detail-body-wrap :global(table:has(th:nth-child(6)) :is(th, td)) { padding: .375rem; min-width: 0; white-space: normal; }
+}
+@media (max-width: 640px) {
+  .detail-body-wrap :global(table),
+  .detail-body-wrap :global(tbody),
+  .detail-body-wrap :global(tr),
+  .detail-body-wrap :global(td) { display: block; }
+  /* 見出し行は画面には出さず、読み上げ用に残す */
+  .detail-body-wrap :global(thead) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .detail-body-wrap :global(tr) {
+    border: 1px solid #e5e7eb;
+    border-radius: var(--radius-md);
+    padding: .625rem .75rem;
+    margin-bottom: .5rem;
+  }
+  .detail-body-wrap :global(td) {
+    display: flex;
+    gap: .625rem;
+    align-items: baseline;
+    border: 0;
+    padding: .0625rem 0;
+  }
+  .detail-body-wrap :global(td > span) { flex: 1; min-width: 0; }
+  .detail-body-wrap :global(td:first-child) {
+    font-weight: 700;
+    font-size: .9375rem;
+    margin-bottom: .25rem;
+  }
+  .detail-body-wrap :global(td:not(:first-child))::before {
+    content: attr(data-label);
+    content: attr(data-label) / "";
+    flex: 0 0 6.5rem;
+    font-size: .75rem;
+    color: var(--color-text-muted);
+    word-break: auto-phrase;
+  }
 }
 
 .detail-body-wrap :global(a.venue-card) {
