@@ -1,6 +1,14 @@
 {
  "slug": "tokyo-international-exchange-center-plaza-heisei",
- "titleNoCapacity": true,
+ "headlineMax": {
+   "people": 479,
+   "unit": "seats",
+   "roomJa": "国際交流会議場",
+   "roomEn": "International Conference Hall",
+   "labelJa": "座席数",
+   "labelEn": "Fixed and movable seats",
+   "source": "https://www.jasso.go.jp/ryugaku/kyoten/tiec/plazaheisei/facility/hall.html"
+ },
  "nameJa": "東京国際交流館 プラザ平成",
  "nameEn": "Tokyo International Exchange Center Plaza Heisei",
  "type": "public",

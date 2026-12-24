@@ -1,6 +1,14 @@
 {
  "slug": "sakura-deeptech-shibuya",
- "titleNoCapacity": true,
+ "headlineMax": {
+   "people": 200,
+   "approx": true,
+   "roomJa": "施設全面",
+   "roomEn": "Entire facility",
+   "labelJa": "全面利用",
+   "labelEn": "Full-facility use",
+   "source": "https://www.sakuradeeptechshibuya.com/space-lp001/"
+ },
  "nameJa": "SAKURA DEEPTECH SHIBUYA",
  "nameEn": "SAKURA DEEPTECH SHIBUYA",
  "type": "conference",

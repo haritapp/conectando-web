@@ -1,6 +1,13 @@
 {
  "slug": "hulic-hall-asakusabashi",
- "titleNoCapacity": true,
+ "headlineMax": {
+   "people": 500,
+   "roomJa": "ホール",
+   "roomEn": "Hall",
+   "labelJa": "シアター",
+   "labelEn": "Theater",
+   "source": "https://hulic-hall.com/usage/capacity_hall/"
+ },
  "nameJa": "浅草橋ヒューリックホール",
  "nameEn": "",
  "type": "hall",

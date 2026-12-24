@@ -1,6 +1,14 @@
 {
  "slug": "station-conference-tokyo",
- "titleNoCapacity": true,
+ "headlineMax": {
+   "people": 500,
+   "approx": true,
+   "roomJa": "サピアホール",
+   "roomEn": "Sapia Hall",
+   "labelJa": "シアター",
+   "labelEn": "Theater",
+   "source": "https://www.tstc.jp/tokyo/"
+ },
  "nameJa": "ステーションコンファレンス東京",
  "nameEn": "",
  "type": "conference",

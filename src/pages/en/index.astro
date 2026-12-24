@@ -6,7 +6,7 @@ import { imageSize } from '../../lib/image-size';
 import { formatDateDot } from '../../lib/date';
 import ContactCTA from '../../components/ContactCTA.astro';
 import { getVenues, maxCapacity } from '../../lib/venues';
-import { localizeVenue, UI, TYPE_LABEL_I, LAYOUT_LABEL_I, AREA_LABEL_I, venuePathI, formatNumberI } from '../../lib/venues-i18n';
+import { localizeVenue, TYPE_LABEL_I, AREA_LABEL_I, venuePathI, capText, capKind } from '../../lib/venues-i18n';
 import { newsItemsEN, formatNewsDateDotEN } from '../../data/news-en';
 
 const services = [
@@ -203,7 +203,7 @@ const news = newsItemsEN.slice(0, 3).map(n => ({ date: formatNewsDateDotEN(n.dat
             {v.photo && <img src={v.photo.src} {...responsive(v.photo.src, '(min-width: 1280px) 384px, (min-width: 769px) calc((100vw - 8rem) / 3), calc(100vw - 2.5rem)')} alt={v.nameEn} class="col-img" loading="lazy" {...imageSize(v.photo.src)} />}
             <span class="col-date">{TYPE_LABEL_I.en[v.type]} · {AREA_LABEL_I.en[v.area] ?? ''}</span>
             <span class="col-title">{v.nameEn}</span>
-            {cap && <span class="col-date">Up to {formatNumberI(cap.people, 'en')} people ({LAYOUT_LABEL_I.en[cap.layout]})</span>}
+            {cap && <span class="col-date">{cap.headline?.approx ? 'Approx.' : 'Up to'} {capText(cap, 'en').replace('approx. ', '')} ({capKind(v, cap, 'en')})</span>}
           </a>
         ))}
       </div>

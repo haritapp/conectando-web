@@ -1,6 +1,13 @@
 {
  "slug": "kioi-terrace",
- "titleNoCapacity": true,
+ "headlineMax": {
+   "people": 500,
+   "roomJa": "メインルーム全体",
+   "roomEn": "Entire Main Room",
+   "labelJa": "立食",
+   "labelEn": "Standing",
+   "source": "https://conference.tgt-kioicho.jp/faq/"
+ },
  "nameJa": "東京ガーデンテラス紀尾井町 紀尾井カンファレンス",
  "nameEn": "Tokyo Garden Terrace Kioi Conference",
  "type": "conference",

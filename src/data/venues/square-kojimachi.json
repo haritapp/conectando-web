@@ -1,6 +1,14 @@
 {
  "slug": "square-kojimachi",
- "titleNoCapacity": true,
+ "headlineMax": {
+   "people": 400,
+   "unit": "seats",
+   "roomJa": "錦華",
+   "roomEn": "Kinka",
+   "labelJa": "シアター・旧サイト掲載値",
+   "labelEn": "Theater, figure from the old website",
+   "source": "http://www.square.or.jp/meeting/index.html"
+ },
  "nameJa": "スクワール麹町",
  "nameEn": "SQUARE KOJIMACHI",
  "type": "conference",

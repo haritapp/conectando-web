@@ -1,6 +1,13 @@
 {
  "slug": "shinjuku-ns-building",
- "titleNoCapacity": true,
+ "headlineMax": {
+   "people": 1300,
+   "roomJa": "NSイベントホール",
+   "roomEn": "NS Event Hall",
+   "labelJa": "人数規模の上限",
+   "labelEn": "Upper end of stated range",
+   "source": "https://www.shinjuku-ns.jp/rental/"
+ },
  "nameJa": "新宿NSビル",
  "nameEn": "SHINJUKU NS Building",
  "type": "conference",

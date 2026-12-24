@@ -2,8 +2,8 @@
 // 会場リストの日英対応。画面の文言・ラベル・英語データの重ね合わせをここに集める。
 // 数字・URL・座標など言語に関係ないデータは src/data/venues/{slug}.json（日本語）が正本。
 // 英語で書き換える文字だけを src/data/venues-en/{slug}.json に持ち、表示のときに重ねる。
-import type { Venue, Layout, VenueType, OpsKey, Shop } from './venues';
-import { rentable } from './venues';
+import type { Venue, Layout, VenueType, OpsKey, Shop, MaxCapacity } from './venues';
+import { rentable, layoutLabels } from './venues';
 
 export type Lang = 'ja' | 'en';
 
@@ -209,10 +209,35 @@ export function firstSentence(text: string, lang: Lang): string {
 }
 
 // ---- 画面の文言 ----
-type DetailInfo = { cap: { people: number; room: string; layout: string } | null; hideNumber: boolean; hasFee: boolean; hasLoad: boolean };
+/** 最大収容の表示（詳細・一覧・トップで共通）。「14,500人」「約15,000席」「approx. 4,200 people」 */
+export function capText(cap: MaxCapacity, lang: Lang): string {
+  const n = formatNumberI(cap.people, lang);
+  const seats = cap.headline?.unit === 'seats';
+  if (lang === 'ja') return `${cap.headline?.approx ? '約' : ''}${n}${seats ? '席' : '人'}`;
+  return `${cap.headline?.approx ? 'approx. ' : ''}${n} ${seats ? 'seats' : 'people'}`;
+}
+/** 何の数字か（形式名、または公式の数字の説明） */
+export function capKind(v: Venue, cap: MaxCapacity, lang: Lang): string {
+  if (cap.headline) return lang === 'ja' ? cap.headline.labelJa : cap.headline.labelEn;
+  return layoutLabels(v, LAYOUT_LABEL_I[lang], lang)[cap.layout!];
+}
+export const capRoom = (cap: MaxCapacity, lang: Lang) => (cap.headline && lang === 'en' ? cap.headline.roomEn : cap.room);
+
+type DetailInfo = {
+  cap: { people: number; approx: boolean; seats: boolean; room: string; layout: string } | null;
+  hideNumber: boolean;
+  hasFee: boolean; hasLoad: boolean;
+};
 
 /** 全角=2、半角=1 で数えた幅（説明文が長くなりすぎるときは部屋名を省く） */
 const textWidth = (s: string) => [...s].reduce((n, ch) => n + (ch.charCodeAt(0) > 0x2e7f ? 2 : 1), 0);
+
+function contentsJa(info: DetailInfo): string {
+  return `部屋ごとの人数と広さ、図面${info.hasFee ? '・料金表' : ''}、搬入・控室・駐車場の公式ルールを、イベント運営者向けにまとめました。`;
+}
+function contentsEn(info: DetailInfo): string {
+  return `room sizes, floor plans${info.hasFee ? ', rate cards' : ''} and official load-in, waiting-room and parking rules for event organizers.`;
+}
 
 export const UI = {
   ja: {
@@ -254,15 +279,17 @@ export const UI = {
     back: '← 会場リストに戻る',
     detailTitle: (n: string, info: DetailInfo) => {
       const extra = [info.hasFee ? '料金' : null, info.hasLoad ? '搬入' : null].filter(Boolean).join('・');
-      if (!info.cap) return extra ? `${n}の${extra}｜イベント会場情報` : `${n}｜イベント会場情報`;
+      const cap = info.cap;
+      if (!cap) return extra ? `${n}の${extra}｜イベント会場情報` : `${n}｜イベント会場情報`;
       if (info.hideNumber) return `${n}のキャパ${extra ? `・${extra}` : ''}`;
-      return `${n}のキャパ 最大${info.cap.people.toLocaleString('ja-JP')}人${extra ? `｜${extra}` : ''}`;
+      return `${n}のキャパ ${cap.approx ? '約' : '最大'}${cap.people.toLocaleString('ja-JP')}${cap.seats ? '席' : '人'}${extra ? `｜${extra}` : ''}`;
     },
     detailDesc: (n: string, info: DetailInfo) => {
       const cap = info.cap;
-      const rest = `図面${info.hasFee ? '・料金表' : ''}、搬入・控室・駐車場の公式ルールを、イベント運営者向けにまとめました。`;
-      if (!cap) return `${n}の部屋ごとの広さ、${rest}`;
-      const text = (room: string) => `${n}の収容人数は最大${cap.people.toLocaleString('ja-JP')}人（${room ? `${room}・` : ''}${cap.layout}）。部屋ごとの人数と広さ、${rest}`;
+      const body = contentsJa(info);
+      if (!cap || info.hideNumber) return `${n}の${body}`;
+      const head = `${n}の${cap.seats ? '座席数' : '収容人数'}は${cap.approx ? '約' : '最大'}${cap.people.toLocaleString('ja-JP')}${cap.seats ? '席' : '人'}`;
+      const text = (room: string) => `${head}（${[room === cap.layout ? '' : room, cap.layout].filter(Boolean).join('・')}）。${body}`;
       // 全角120字を超えるときは部屋名を省く
       const full = text(cap.room);
       return textWidth(full) <= 240 ? full : text('');
@@ -321,21 +348,26 @@ export const UI = {
     back: '← Back to the venue list',
     detailTitle: (n: string, info: DetailInfo) => {
       const extra = [info.hasFee ? 'Rates' : null, info.hasLoad ? 'Load-in' : null].filter(Boolean) as string[];
-      if (!info.cap) return extra.length ? `${n}: ${extra.join(' & ')}` : `${n} | Event Venue Information`;
+      const cap = info.cap;
+      if (!cap) return extra.length ? `${n}: ${extra.join(' & ')}` : `${n} | Event Venue Information`;
       if (info.hideNumber) {
         const list = ['Capacity', ...extra];
         return `${n}: ${list.length === 1 ? list[0] : `${list.slice(0, -1).join(', ')} & ${list[list.length - 1]}`}`;
       }
-      return `${n}: Capacity (up to ${info.cap.people.toLocaleString('en-US')})${extra.length ? `, ${extra.join(' & ')}` : ''}`;
+      const num = `${cap.approx ? 'approx.' : 'up to'} ${cap.people.toLocaleString('en-US')}${cap.seats ? ' seats' : ''}`;
+      return `${n}: Capacity (${num})${extra.length ? `, ${extra.join(' & ')}` : ''}`;
     },
     detailDesc: (n: string, info: DetailInfo) => {
       const cap = info.cap;
-      const rest = `floor plans${info.hasFee ? ', rate cards' : ''} and official load-in, waiting-room and parking rules for event organizers.`;
-      if (!cap) return `${n}: room sizes, ${rest}`;
-      const text = (room: string) => `${n} holds up to ${cap.people.toLocaleString('en-US')} people (${room ? `${room}, ` : ''}${cap.layout}). Room sizes, ${rest}`;
-      // 200字を超えるときは部屋名を省く
-      const full = text(cap.room);
-      return full.length <= 200 ? full : text('');
+      const body = contentsEn(info);
+      const rest = body.charAt(0).toUpperCase() + body.slice(1);
+      if (!cap || info.hideNumber) return `${n}: ${body}`;
+      const num = `${cap.approx ? 'approx.' : 'up to'} ${cap.people.toLocaleString('en-US')} ${cap.seats ? 'seats' : 'people'}`;
+      const head = `${n} ${cap.seats ? 'has' : 'holds'} ${num}`;
+      const text = (room: string) => `${head} (${[room === cap.layout ? '' : room, cap.layout].filter(Boolean).join(', ')}). ${rest}`;
+      // 200字を超えるときは部屋名、それでも超えるときは括弧ごと省く
+      const short = [text(cap.room), text('')].find((s) => s.length <= 200);
+      return short ?? `${head}. ${rest}`;
     },
     listTitle: 'Event Venue List for Organizers | Tokyo & Yokohama | Conectando',
     listDesc: 'A venue list for event organizers in Tokyo and Yokohama: search by capacity, room size and area, with each venue’s official rules on load-in, day-before setup, waiting rooms and parking, plus nearby print shops, 100-yen shops and Don Quijote.',

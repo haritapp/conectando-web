@@ -1,6 +1,13 @@
 {
  "slug": "jiyu-gakuen-myonichikan",
- "titleNoCapacity": true,
+ "headlineMax": {
+   "people": 272,
+   "roomJa": "講堂",
+   "roomEn": "Auditorium",
+   "labelJa": "定員",
+   "labelEn": "Seated capacity",
+   "source": "https://jiyu.jp/facility-guide/"
+ },
  "nameJa": "自由学園明日館",
  "nameEn": "Jiyu Gakuen Myonichikan",
  "type": "public",

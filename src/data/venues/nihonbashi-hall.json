@@ -1,6 +1,13 @@
 {
  "slug": "nihonbashi-hall",
- "titleNoCapacity": true,
+ "headlineMax": {
+   "people": 1000,
+   "roomJa": "5F ホール",
+   "roomEn": "5F Hall",
+   "labelJa": "エンタメ利用のスタンディング",
+   "labelEn": "Standing, entertainment use",
+   "source": "https://www.nihonbashi-hall.jp/pdf/layout/entertainment/standing.pdf"
+ },
  "nameJa": "日本橋三井ホール",
  "nameEn": "Nihonbashi Mitsui Hall",
  "type": "hall",

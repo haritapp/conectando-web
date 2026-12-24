@@ -1,6 +1,13 @@
 {
  "slug": "akihabara-udx",
- "titleNoCapacity": true,
+ "headlineMax": {
+   "people": 800,
+   "roomJa": "UDXスクエアホール",
+   "roomEn": "UDX Square Hall",
+   "labelJa": "スタンディング",
+   "labelEn": "Standing",
+   "source": "https://udx-akibaspace.jp/"
+ },
  "nameJa": "秋葉原UDX（UDXアキハバラスペース）",
  "nameEn": "UDX AKIHABARA SPACE",
  "type": "exhibition",

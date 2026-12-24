@@ -10,6 +10,7 @@ import { getVenue, maxCapacity, maxArea, verifiedShops, OPS_ORDER, layoutLabels,
 import {
   localizeVenue, UI, TYPE_LABEL_I, LAYOUT_LABEL_I, AREA_LABEL_I, OPS_LABEL_I,
   areaColumnPathI, formatNumberI, formatCeilingI, formatDateI, firstSentence, venuesRoot, type Lang,
+  capText, capKind, capRoom,
 } from '../../lib/venues-i18n';
 
 interface Props { slug: string; lang: Lang }
@@ -72,7 +73,13 @@ const FEE_RE = /料金|利用料|使用料|価格|rate|fee|price|tariff/i;
 const baseDocs = getVenue(slug)!.documents ?? [];
 const detailInfo = {
   cap: cap
-    ? { people: cap.people, room: cap.room === name || v.rooms.length <= 1 ? '' : cap.room, layout: LAYOUT_LABEL[cap.layout] }
+    ? {
+        people: cap.people,
+        approx: Boolean(cap.headline?.approx),
+        seats: cap.headline?.unit === 'seats',
+        room: capRoom(cap, lang) === name || (!cap.headline && v.rooms.length <= 1) ? '' : capRoom(cap, lang),
+        layout: capKind(v, cap, lang),
+      }
     : null,
   hideNumber: Boolean(v.titleNoCapacity),
   hasFee: [...baseDocs, ...(v.documents ?? [])].some((d) => FEE_RE.test(d.title ?? '')),
@@ -142,7 +149,7 @@ const jsonLd = [{
 
     <section class="vd-summary">
       <dl>
-        <div><dt>{t.maxCap}</dt><dd>{cap ? <>{t.people(fmt(cap.people))}<small>{t.capSmall(cap.room, LAYOUT_LABEL[cap.layout])}</small></> : '—'}</dd></div>
+        <div><dt>{t.maxCap}</dt><dd>{cap ? <>{capText(cap, lang)}<small>{capRoom(cap, lang) === capKind(v, cap, lang) ? t.capLayout(capKind(v, cap, lang)) : t.capSmall(capRoom(cap, lang), capKind(v, cap, lang))}</small></> : '—'}</dd></div>
         <div><dt>{t.largestRoom}</dt><dd>{area ? `${fmt(area)}㎡` : '—'}</dd></div>
         <div><dt>{t.address}</dt><dd>{v.address}</dd></div>
         {v.accessSummary && <div><dt>{t.station}</dt><dd>{v.accessSummary}</dd></div>}
