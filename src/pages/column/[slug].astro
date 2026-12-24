@@ -30,12 +30,14 @@ const updatedDisplay = hasUpdate ? formatDateJP(entry.data.updated!) : undefined
 const enAltPath = entry.data.altSlug ? `/en/column/${entry.data.altSlug}/` : undefined;
 const ogImage = entry.data.heroImage ? new URL(entry.data.heroImage, Astro.site).toString() : undefined;
 
+// 構造化データの日付はタイムゾーン付きにする（日付そのものは記事の日付と同じ）
+const jstDate = (d: Date) => `${d.toISOString().slice(0, 10)}T00:00:00+09:00`;
 const publisher = { '@type': 'Organization', name: 'Conectando', url: new URL('/', Astro.site).toString() };
 const jsonLd = [{
   '@type': 'Article',
   headline: entry.data.title,
-  datePublished: entry.data.date.toISOString().slice(0, 10),
-  ...(hasUpdate && { dateModified: entry.data.updated!.toISOString().slice(0, 10) }),
+  datePublished: jstDate(entry.data.date),
+  ...(hasUpdate && { dateModified: jstDate(entry.data.updated!) }),
   ...(ogImage && { image: ogImage }),
   author: publisher,
   publisher,
