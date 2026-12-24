@@ -1,5 +1,7 @@
 ---
 // src/pages/column/[slug].astro
+import { responsive } from '../../lib/responsive-image';
+import { imageSize } from '../../lib/image-size';
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ContactCTA from '../../components/ContactCTA.astro';
@@ -45,7 +47,7 @@ const jsonLd = [{
 
   {entry.data.heroImage && (
     <div class="detail-hero">
-      <img src={entry.data.heroImage} alt={entry.data.title} class="hero-img" />
+      <img src={entry.data.heroImage} {...responsive(entry.data.heroImage, '(min-width: 832px) 768px, calc(100vw - 4rem)')} {...imageSize(entry.data.heroImage)} alt={entry.data.title} class="hero-img" />
       {entry.data.heroCredit && <p class="hero-credit">{entry.data.heroCredit}</p>}
     </div>
   )}

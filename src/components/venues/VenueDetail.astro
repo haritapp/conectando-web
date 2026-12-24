@@ -1,6 +1,7 @@
 ---
 // src/components/venues/VenueDetail.astro — 会場ごとの運営者向けページ（日本語・英語共通）
 // 数字・URLは日本語データが正本。英語は src/lib/venues-i18n.ts で文字だけ重ねる。
+import { responsive } from '../../lib/responsive-image';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ContactCTA from '../ContactCTA.astro';
 import { COMMON_I } from '../../data/venue-common';
@@ -126,7 +127,7 @@ const jsonLd = [{
 
     {v.photo && (
       <figure class="vd-photo">
-        <img src={v.photo.src} alt={t.photoAlt(name)} width="1200" loading="eager" />
+        <img src={v.photo.src} {...responsive(v.photo.src, '(min-width: 832px) 800px, calc(100vw - 2rem)')} alt={t.photoAlt(name)} width="1200" loading="eager" />
         <figcaption>{v.photo.sourceUrl ? <a href={v.photo.sourceUrl} target="_blank" rel="noopener">{v.photo.credit}</a> : v.photo.credit}</figcaption>
       </figure>
     )}

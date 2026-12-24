@@ -4,6 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
 import rehypeExternalLinks from 'rehype-external-links';
 import { remarkVenueCards } from './src/lib/remark-venue-cards.ts';
+import { imageVariants } from './src/integrations/image-variants.ts';
 import { rehypeTableLabels } from './src/lib/rehype-table-labels.ts';
 
 const SITE_HOSTNAMES = new Set(['conec-tando.com', 'www.conec-tando.com']);
@@ -31,7 +32,7 @@ export default defineConfig({
     locales: ['ja', 'en'],
     routing: { prefixDefaultLocale: false },
   },
-  integrations: [sitemap({ filter: (page) => !/\/404\/?$/.test(page) })],
+  integrations: [sitemap({ filter: (page) => !/\/404\/?$/.test(page) }), imageVariants()],
   // Column articles migrated from hand-written .astro to Markdown must render
   // with byte-identical text (straight quotes/apostrophes as written), so the
   // default smartypants typographic transform is disabled site-wide.

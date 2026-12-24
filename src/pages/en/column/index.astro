@@ -1,4 +1,5 @@
 ---
+import { responsive } from '../../../lib/responsive-image';
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PageHero from '../../../components/PageHero.astro';
@@ -28,7 +29,7 @@ const columns = entries.map((entry) => ({
         <li class="column-item">
           <a href={c.href} class="column-link">
             {c.img && (
-              <img src={c.img} alt={c.title} class="column-thumb" loading="lazy" />
+              <img src={c.img} {...responsive(c.img, '(max-width: 640px) 5rem, 7.5rem')} alt={c.title} class="column-thumb" loading="lazy" />
             )}
             <span class="column-body">
               <time class="column-date">{c.date}</time>

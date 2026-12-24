@@ -1,4 +1,5 @@
 ---
+import { responsive } from '../../lib/responsive-image';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../../components/PageHero.astro';
 import AnchorNav from '../../components/AnchorNav.astro';
@@ -44,7 +45,7 @@ const cases = [
       <h3 class="sub-heading">Key Features</h3>
       <div class="features">
         <div class="feature-row">
-          <img src="/images/service/feature-event-1.webp" alt="You talk to us directly, in English" class="feature-img" loading="lazy" />
+          <img src="/images/service/feature-event-1.webp" {...responsive('/images/service/feature-event-1.webp', '(max-width: 640px) calc(100vw - 4rem), 400px')} alt="You talk to us directly, in English" class="feature-img" loading="lazy" />
           <div class="feature-text">
             <span class="feature-num">01</span>
             <h4 class="feature-title">You talk to us directly, in English</h4>
@@ -52,7 +53,7 @@ const cases = [
           </div>
         </div>
         <div class="feature-row">
-          <img src="/images/service/feature-event-2.webp" alt="We make Japanese venues work for English-speaking clients" class="feature-img" loading="lazy" />
+          <img src="/images/service/feature-event-2.webp" {...responsive('/images/service/feature-event-2.webp', '(max-width: 640px) calc(100vw - 4rem), 400px')} alt="We make Japanese venues work for English-speaking clients" class="feature-img" loading="lazy" />
           <div class="feature-text">
             <span class="feature-num">02</span>
             <h4 class="feature-title">We make Japanese venues work for English-speaking clients</h4>
@@ -60,7 +61,7 @@ const cases = [
           </div>
         </div>
         <div class="feature-row">
-          <img src="/images/service/feature-event-3-international-group.webp" alt="We make the event work for Japanese attendees too" class="feature-img" loading="lazy" />
+          <img src="/images/service/feature-event-3-international-group.webp" {...responsive('/images/service/feature-event-3-international-group.webp', '(max-width: 640px) calc(100vw - 4rem), 400px')} alt="We make the event work for Japanese attendees too" class="feature-img" loading="lazy" />
           <div class="feature-text">
             <span class="feature-num">03</span>
             <h4 class="feature-title">We make the event work for Japanese attendees too</h4>
@@ -117,7 +118,7 @@ const cases = [
       <h3 class="sub-heading">Key Features</h3>
       <div class="features">
         <div class="feature-row">
-          <img src="/images/service/feature-media-1.jpg" alt="Event listing and promotion (English and Japanese)" class="feature-img" loading="lazy" />
+          <img src="/images/service/feature-media-1.jpg" {...responsive('/images/service/feature-media-1.jpg', '(max-width: 640px) calc(100vw - 4rem), 400px')} alt="Event listing and promotion (English and Japanese)" class="feature-img" loading="lazy" />
           <div class="feature-text">
             <span class="feature-num">01</span>
             <h4 class="feature-title">Event listing and promotion (English and Japanese)</h4>
@@ -125,7 +126,7 @@ const cases = [
           </div>
         </div>
         <div class="feature-row">
-          <img src="/images/service/feature-media-2.jpg" alt="Venue, hotel and access guidance for attendees" class="feature-img" loading="lazy" />
+          <img src="/images/service/feature-media-2.jpg" {...responsive('/images/service/feature-media-2.jpg', '(max-width: 640px) calc(100vw - 4rem), 400px')} alt="Venue, hotel and access guidance for attendees" class="feature-img" loading="lazy" />
           <div class="feature-text">
             <span class="feature-num">02</span>
             <h4 class="feature-title">Venue, hotel and access guidance for attendees</h4>
@@ -133,7 +134,7 @@ const cases = [
           </div>
         </div>
         <div class="feature-row">
-          <img src="/images/service/feature-media-3.webp" alt="Venue data that feeds your event" class="feature-img" loading="lazy" />
+          <img src="/images/service/feature-media-3.webp" {...responsive('/images/service/feature-media-3.webp', '(max-width: 640px) calc(100vw - 4rem), 400px')} alt="Venue data that feeds your event" class="feature-img" loading="lazy" />
           <div class="feature-text">
             <span class="feature-num">03</span>
             <h4 class="feature-title">Venue data that feeds your event</h4>
@@ -183,7 +184,7 @@ const cases = [
       <h3 class="sub-heading">Key Features</h3>
       <div class="features">
         <div class="feature-row">
-          <img src="/images/service/feature-tour-1-seminar-venue.webp" alt="Visits and curated meetings" class="feature-img" loading="lazy" />
+          <img src="/images/service/feature-tour-1-seminar-venue.webp" {...responsive('/images/service/feature-tour-1-seminar-venue.webp', '(max-width: 640px) calc(100vw - 4rem), 400px')} alt="Visits and curated meetings" class="feature-img" loading="lazy" />
           <div class="feature-text">
             <span class="feature-num">01</span>
             <h4 class="feature-title">Visits and curated meetings</h4>
@@ -191,7 +192,7 @@ const cases = [
           </div>
         </div>
         <div class="feature-row">
-          <img src="/images/service/feature-tour-2.jpg" alt="English-speaking accompaniment on the day" class="feature-img" loading="lazy" />
+          <img src="/images/service/feature-tour-2.jpg" {...responsive('/images/service/feature-tour-2.jpg', '(max-width: 640px) calc(100vw - 4rem), 400px')} alt="English-speaking accompaniment on the day" class="feature-img" loading="lazy" />
           <div class="feature-text">
             <span class="feature-num">02</span>
             <h4 class="feature-title">English-speaking accompaniment on the day</h4>
@@ -199,7 +200,7 @@ const cases = [
           </div>
         </div>
         <div class="feature-row">
-          <img src="/images/service/feature-tour-3.webp" alt="Practical Tokyo know-how" class="feature-img" loading="lazy" />
+          <img src="/images/service/feature-tour-3.webp" {...responsive('/images/service/feature-tour-3.webp', '(max-width: 640px) calc(100vw - 4rem), 400px')} alt="Practical Tokyo know-how" class="feature-img" loading="lazy" />
           <div class="feature-text">
             <span class="feature-num">03</span>
             <h4 class="feature-title">Practical Tokyo know-how</h4>
@@ -255,7 +256,7 @@ const cases = [
       <h3 class="sub-heading">Key Features</h3>
       <div class="features">
         <div class="feature-row">
-          <img src="/images/service/feature-expansion-1.webp" alt="An honest first read" class="feature-img" loading="lazy" />
+          <img src="/images/service/feature-expansion-1.webp" {...responsive('/images/service/feature-expansion-1.webp', '(max-width: 640px) calc(100vw - 4rem), 400px')} alt="An honest first read" class="feature-img" loading="lazy" />
           <div class="feature-text">
             <span class="feature-num">01</span>
             <h4 class="feature-title">An honest first read</h4>
@@ -263,7 +264,7 @@ const cases = [
           </div>
         </div>
         <div class="feature-row">
-          <img src="/images/service/feature-expansion-2.webp" alt="Experts and candidates" class="feature-img" loading="lazy" />
+          <img src="/images/service/feature-expansion-2.webp" {...responsive('/images/service/feature-expansion-2.webp', '(max-width: 640px) calc(100vw - 4rem), 400px')} alt="Experts and candidates" class="feature-img" loading="lazy" />
           <div class="feature-text">
             <span class="feature-num">02</span>
             <h4 class="feature-title">Experts and candidates</h4>
@@ -271,7 +272,7 @@ const cases = [
           </div>
         </div>
         <div class="feature-row">
-          <img src="/images/service/feature-expansion-3.jpg" alt="Continuity from your event or visit" class="feature-img" loading="lazy" />
+          <img src="/images/service/feature-expansion-3.jpg" {...responsive('/images/service/feature-expansion-3.jpg', '(max-width: 640px) calc(100vw - 4rem), 400px')} alt="Continuity from your event or visit" class="feature-img" loading="lazy" />
           <div class="feature-text">
             <span class="feature-num">03</span>
             <h4 class="feature-title">Continuity from your event or visit</h4>
@@ -323,7 +324,7 @@ const cases = [
       <div class="cases-grid">
         {cases.map(c => (
           <a href={c.href} class="case-card">
-            <img src={c.img} alt={c.title} class="case-img" loading="lazy" />
+            <img src={c.img} {...responsive(c.img, '(max-width: 640px) calc(100vw - 4rem), 400px')} alt={c.title} class="case-img" loading="lazy" />
             <div class="case-body">
               <time class="case-date">{c.date}</time>
               <p class="case-title">{c.title}</p>

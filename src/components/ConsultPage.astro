@@ -2,6 +2,7 @@
 // イベント専用の相談ページ（日本語・英語共通）。/consult/ と /en/consult/ から使う。
 // 事例の事実（種類・規模・主催・写真・リンク先）は src/pages/case/index.astro と
 // src/pages/case/detail/[slug].astro（英語は en/ 側）にある値だけを使っている。
+import { responsive } from '../lib/responsive-image';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
 interface Props { lang: 'ja' | 'en' }
@@ -307,7 +308,7 @@ const js = {
       <div class="cs-cases">
         {cases.map((c) => (
           <article class="cs-case">
-            <img src={c.img} alt={c.title} width="640" height="360" loading="lazy" />
+            <img src={c.img} {...responsive(c.img, '(max-width: 640px) calc(100vw - 2.5rem), 320px')} alt={c.title} width="640" height="360" loading="lazy" />
             <div class="cs-case-body">
               <h3>{c.title}</h3>
               <p>{c.meta}<br />{c.org}</p>

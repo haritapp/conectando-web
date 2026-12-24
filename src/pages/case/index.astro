@@ -1,4 +1,5 @@
 ---
+import { responsive } from '../../lib/responsive-image';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../../components/PageHero.astro';
 import ContactCTA from '../../components/ContactCTA.astro';
@@ -94,7 +95,7 @@ const cases = [
     <div class="case-grid">
       {cases.map(c => (
         <a href={c.href} class="case-card">
-          <img src={c.img} alt={c.title} class="case-img" loading="lazy" />
+          <img src={c.img} {...responsive(c.img, '(min-width: 1280px) 400px, (min-width: 640px) 50vw, 100vw')} alt={c.title} class="case-img" loading="lazy" />
           <div class="case-body">
             <time class="case-date">{c.date}</time>
             <p class="case-title">{c.title}</p>

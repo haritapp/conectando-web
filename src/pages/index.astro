@@ -1,4 +1,5 @@
 ---
+import { responsive } from '../lib/responsive-image';
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { imageSize } from '../lib/image-size';
@@ -151,7 +152,7 @@ const news = newsItems.slice(0, 3).map(n => ({
     <div class="case-grid">
       {cases.map(c => (
         <a href={c.href} class="case-card">
-          <img src={c.img} alt={c.title} class="case-img" loading="lazy" {...imageSize(c.img)} />
+          <img src={c.img} {...responsive(c.img, '(min-width: 1280px) 384px, (min-width: 769px) calc((100vw - 8rem) / 3), calc(100vw - 2.5rem)')} alt={c.title} class="case-img" loading="lazy" {...imageSize(c.img)} />
           <h3 class="case-title">{c.title}</h3>
           <p class="case-summary">{c.summary}</p>
         </a>
@@ -189,7 +190,7 @@ const news = newsItems.slice(0, 3).map(n => ({
       <div class="col-grid">
         {columns.map(c => (
           <a href={c.href} class="col-card">
-            {c.img && <img src={c.img} alt={c.title} class="col-img" loading="lazy" {...imageSize(c.img)} />}
+            {c.img && <img src={c.img} {...responsive(c.img, '(min-width: 1280px) 384px, (min-width: 769px) calc((100vw - 8rem) / 3), calc(100vw - 2.5rem)')} alt={c.title} class="col-img" loading="lazy" {...imageSize(c.img)} />}
             <span class="col-date">{c.date}</span>
             <span class="col-title">{c.title}</span>
           </a>
@@ -206,7 +207,7 @@ const news = newsItems.slice(0, 3).map(n => ({
     <div class="col-grid">
       {topVenues.map(({ v, cap }) => (
         <a href={`/venues/${v.slug}/`} class="col-card">
-          {v.photo && <img src={v.photo.src} alt={v.nameJa} class="col-img" loading="lazy" {...imageSize(v.photo.src)} />}
+          {v.photo && <img src={v.photo.src} {...responsive(v.photo.src, '(min-width: 1280px) 384px, (min-width: 769px) calc((100vw - 8rem) / 3), calc(100vw - 2.5rem)')} alt={v.nameJa} class="col-img" loading="lazy" {...imageSize(v.photo.src)} />}
           <span class="col-date">{TYPE_LABEL[v.type]}・{AREA_LABEL[v.area] ?? ''}</span>
           <span class="col-title">{v.nameJa}</span>
           {cap && <span class="col-date">最大 {formatNumber(cap.people)}人（{layoutLabels(v, LAYOUT_LABEL)[cap.layout]}）</span>}

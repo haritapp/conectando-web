@@ -1,5 +1,7 @@
 ---
 // src/pages/case/detail/[slug].astro
+import { responsive } from '../../../lib/responsive-image';
+import { imageSize } from '../../../lib/image-size';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ContactCTA from '../../../components/ContactCTA.astro';
 import ShareButtons from '../../../components/ShareButtons.astro';
@@ -150,12 +152,17 @@ export async function getStaticPaths() {
 
 const { caseData: c } = Astro.props;
 const ogImage = c.img ? new URL(c.img, Astro.site).toString() : undefined;
+// 告知画像は高さ 460px まで・切り抜きなし。写真は画面の幅いっぱい
+const { width: imgW, height: imgH } = imageSize(c.img);
+const heroSizes = 'flyer' in c && c.flyer && imgW && imgH
+  ? `(max-width: 640px) 100vw, ${Math.min(imgW, Math.round((460 * imgW) / imgH))}px`
+  : '100vw';
 ---
 
 <BaseLayout title={c.title} description={`${c.title}（${c.date}）の導入事例をご紹介します。`} ogImage={ogImage} ogType="article">
 
   <div class:list={['detail-hero', { 'detail-hero--flyer': 'flyer' in c && c.flyer }]}>
-    <img src={c.img} alt={c.title} class="hero-img" />
+    <img src={c.img} {...responsive(c.img, heroSizes)} alt={c.title} class="hero-img" />
     <div class="hero-overlay">
       <span class="hero-badge">{c.service}</span>
     </div>
