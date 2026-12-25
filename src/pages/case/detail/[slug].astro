@@ -32,15 +32,39 @@ export async function getStaticPaths() {
       title:    'Solana Super Tokyo - Main Conference',
       date:     '2024年8月18日開催',
       service:  'イベント運営支援',
-      services: ['会場手配', 'レイアウト設計', 'ケータリング手配'],
-      overview: '2024年8月18日に開催された「Super Tokyo Main Conference」は、650人を超えるSolanaの愛好者が集結した、成功裏に終わった大規模イベントです。\n\n本イベントは「私のSolana初体験 (My First Solana Experience)」をテーマに、ブロックチェーンや暗号資産、Web3に関心のある参加者に向けて企画されました。\n\nイベントでは、オープニングランチからスタートし、Solana Foundationのメンバーや有名プロジェクト創業者による講演、パネルディスカッション、そしてネットワーキングが行われました。イベントの最後には盛大なアフターパーティが開催され、参加者同士の交流がさらに深まりました。',
+      services: ['会場手配','レイアウト設計','ケータリング手配','翻訳字幕の手配','スタッフ配置','当日運営'],
+      overview: 'Solana Super Tokyoは、2024年8月17日から27日まで東京で開かれた、ブロックチェーン「Solana」のイベントです。8月18日のメインカンファレンスには、主催者の発表で1,000人を超える参加者が集まりました。\n\n本イベントは「私のSolana初体験 (My First Solana Experience)」をテーマに、ブロックチェーンや暗号資産、Web3に関心のある参加者に向けて企画されました。\n\nイベントでは、オープニングランチからスタートし、Solana Foundationのメンバーや有名プロジェクト創業者による講演、パネルディスカッション、そしてネットワーキングが行われました。最後は同じ会場でアフターパーティが開かれました。',
       organizers: [
         { label: 'Superteam Japan', href: 'https://superteamjp.fun/' },
       ],
       coorganizers: [],
       website:  '',
-      scale:    '650名',
+      scale:    '1,000名以上（主催者発表）',
       venue:    'DRAGON GATE',
+      challenge: '主催のSuperteam Japanは、2024年5月に立ち上がったばかりでした。それから約3か月で、初めての大型イベントを開くことになります。準備のあいだも、予算、スケジュール、会場のレイアウトは何度も変わりました。',
+      approach: {
+        lead: 'Conectandoは、会場まわりと当日の運営を担当しました。変更を受け入れながらも、「これ以上は予算を超えると危ない」「この日を過ぎると変更は難しい」という線を常に意識して進めました。',
+        steps: [
+          { title: '会場のレイアウト', body: '下見を重ね、大型画面の台数は本番の3日前まで、全体の配置は前日まで調整しました。照明の演出を増やすと決めたときは、ステージの移動をやめ、椅子の移動は運営スタッフで行う形に変えて、費用を抑えました。' },
+          { title: '食事と飲み物', body: '昼と夜をまとめて1社に頼む計画を、途中で見直しました。昼の弁当は別に手配し、その分の予算を夜の食事と飲み物に回しています。' },
+          { title: '台風への対応', body: '本番の直前に、台風の予報が出ました。会場に相談し、16日に届く予定だった荷物を前日の15日に受け取ってもらいました。' },
+          { title: '入場の混雑', body: '前日の時点で、申し込みは900人を超えていました。会場は18階にあるため、開始と終了の時間に混み合わないよう、エレベーター3台を専用で使えるように会場側と調整しました。' },
+          { title: '日本語と英語', body: '日本語の講演と英語の講演がありました。翻訳の字幕を、ステージ前の画面と参加者のスマートフォンで見られるようにしました。' },
+        ],
+      },
+      results: {
+        items: [
+          { label: '参加者（メインカンファレンス）', value: '1,000人以上' },
+          { label: '応募者（Super Tokyo全体）', value: '1,800人以上' },
+          { label: '満足度（Super Tokyo全体）', value: '5点満点で4.5' },
+        ],
+        note: 'いずれも主催者のSuperteam Japanが公表した数字です。',
+        sources: [
+          { label: 'Superteam Japanの投稿（X）', href: 'https://x.com/SuperteamJapan/status/1830538609730126298' },
+          { label: 'Superteam Japanの2024年8月のまとめ（英語）', href: 'https://superteamjp.fun/superteam-japan-monthly-recap-august-2024/' },
+        ],
+      },
+      metaDescription: 'Solana Super Tokyo（2024年8月18日、渋谷）の運営事例。約3か月の準備で、予算やレイアウトの変更、台風、入場の混雑にどう対応したかをまとめました。',
       articles: [],
       img:      '/images/top/case-solanasupertokyo.webp',
     },
@@ -150,7 +174,16 @@ export async function getStaticPaths() {
   }));
 }
 
+// 一部の事例だけが持つ任意の項目（無い事例は何も表示しない）
+type CaseStory = {
+  challenge?: string;
+  approach?: { lead: string; steps: { title: string; body: string }[] };
+  results?: { items: { label: string; value: string }[]; note: string; sources: { label: string; href: string }[] };
+  metaDescription?: string;
+};
+
 const { caseData: c } = Astro.props;
+const { challenge, approach, results, metaDescription } = c as CaseStory;
 const ogImage = c.img ? new URL(c.img, Astro.site).toString() : undefined;
 // 告知画像は高さ 460px まで・切り抜きなし。写真は画面の幅いっぱい
 const { width: imgW, height: imgH } = imageSize(c.img);
@@ -159,7 +192,7 @@ const heroSizes = 'flyer' in c && c.flyer && imgW && imgH
   : '100vw';
 ---
 
-<BaseLayout title={c.title} description={`${c.title}（${c.date}）の導入事例をご紹介します。`} ogImage={ogImage} ogType="article">
+<BaseLayout title={c.title} description={metaDescription ?? `${c.title}（${c.date}）の導入事例をご紹介します。`} ogImage={ogImage} ogType="article">
 
   <div class:list={['detail-hero', { 'detail-hero--flyer': 'flyer' in c && c.flyer }]}>
     <img src={c.img} {...responsive(c.img, heroSizes)} alt={c.title} class="hero-img" />
@@ -185,7 +218,64 @@ const heroSizes = 'flyer' in c && c.flyer && imgW && imgH
     <section class="detail-section">
       <h2 class="detail-h2">イベント概要</h2>
       {c.overview.split('\n\n').map(p => <p class="detail-body">{p}</p>)}
-    </section>
+    </section>{(challenge || approach || results) && (
+    <>
+      {/* 任意項目のある事例だけに出力する（他の事例のHTMLは変えない） */}
+      <style is:inline>
+        .step-list { margin-top: 1.5rem; }
+        .step + .step { margin-top: 1.25rem; padding-top: 1.25rem; border-top: 1px solid #e5e7eb; }
+        .step-title { font-size: .9375rem; font-weight: 700; color: var(--color-text); margin-bottom: .375rem; }
+        .meta-dl.results-dl { grid-template-columns: 16rem 1fr; }
+        .results-note { font-size: .8125rem; color: var(--color-text-muted); margin: 1.25rem 0 .5rem; }
+        @media (max-width: 640px) {
+          .meta-dl.results-dl { grid-template-columns: 1fr; gap: .25rem; }
+          .results-dl dd { margin-bottom: .75rem; }
+          .results-dl dd:last-child { margin-bottom: 0; }
+        }
+      </style>
+      {challenge && (
+        <section class="detail-section">
+          <h2 class="detail-h2">難しかったこと</h2>
+          {challenge.split('\n\n').map(p => <p class="detail-body">{p}</p>)}
+        </section>
+      )}
+
+      {approach && (
+        <section class="detail-section">
+          <h2 class="detail-h2">どう進めたか</h2>
+          <p class="detail-body">{approach.lead}</p>
+          <div class="step-list">
+            {approach.steps.map(s => (
+              <div class="step">
+                <h3 class="step-title">{s.title}</h3>
+                <p class="detail-body">{s.body}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {results && (
+        <section class="detail-section">
+          <h2 class="detail-h2">結果</h2>
+          <dl class="meta-dl results-dl">
+            {results.items.map(r => (
+              <>
+                <dt>{r.label}</dt>
+                <dd>{r.value}</dd>
+              </>
+            ))}
+          </dl>
+          <p class="results-note">{results.note}</p>
+          <ul class="link-list">
+            {results.sources.map(s => (
+              <li><a href={s.href} class="ext-link" target="_blank" rel="noopener noreferrer">{s.label}</a></li>
+            ))}
+          </ul>
+        </section>
+      )}
+    </>
+    )}
 
     {c.organizers.length > 0 && (
       <section class="detail-section">
