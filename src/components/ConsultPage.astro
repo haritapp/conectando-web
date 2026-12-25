@@ -103,12 +103,12 @@ const T = isEn
 const cases = isEn
   ? [
       { slug: 'gatetoindiaafrica2025', title: 'Gate to India & Africa 2025', meta: 'Conference ・ about 200 attendees', org: 'Organizer: SGgrow Pte Ltd／Uncovered Fund', img: '/images/top/case-gatetoindiaafrica2025.webp' },
-      { slug: 'solanasupertokyo', title: 'Solana Super Tokyo', meta: 'Conference ・ 650+ attendees', org: 'Organizer: Superteam Japan', img: '/images/top/case-solanasupertokyo.webp' },
+      { slug: 'solanasupertokyo', title: 'Solana Super Tokyo', meta: 'Conference ・ 1,000+ attendees', metaSpace: ' ', metaNote: '(organizer figure)', org: 'Organizer: Superteam Japan', img: '/images/top/case-solanasupertokyo.webp' },
       { slug: 'indoafrica2025', title: 'India & Africa Founders and Investors Meetup (Kyoto)', meta: 'Mixer ・ 100 attendees', org: 'Organizer: SGgrow Pte Ltd／Uncovered Fund', img: '/images/top/case-indiaafrica-kyoto.webp' },
     ]
   : [
       { slug: 'gatetoindiaafrica2025', title: 'Gate to India & Africa 2025', meta: 'カンファレンス ・ 約200名', org: '主催：SGgrow Pte Ltd／Uncovered Fund', img: '/images/top/case-gatetoindiaafrica2025.webp' },
-      { slug: 'solanasupertokyo', title: 'Solana Super Tokyo', meta: 'カンファレンス ・ 650名超', org: '主催：Superteam Japan', img: '/images/top/case-solanasupertokyo.webp' },
+      { slug: 'solanasupertokyo', title: 'Solana Super Tokyo', meta: 'カンファレンス ・ 1,000名以上', metaSpace: '', metaNote: '（主催者発表）', org: '主催：Superteam Japan', img: '/images/top/case-solanasupertokyo.webp' },
       { slug: 'indoafrica2025', title: 'インド・アフリカ 起業家・投資家交流会（京都）', meta: '交流会 ・ 100名', org: '主催：SGgrow Pte Ltd／Uncovered Fund', img: '/images/top/case-indiaafrica-kyoto.webp' },
     ];
 
@@ -311,7 +311,7 @@ const js = {
             <img src={c.img} {...responsive(c.img, '(max-width: 640px) calc(100vw - 2.5rem), 320px')} alt={c.title} width="640" height="360" loading="lazy" />
             <div class="cs-case-body">
               <h3>{c.title}</h3>
-              <p>{c.meta}<br />{c.org}</p>
+              <p>{c.meta}{'metaNote' in c && <>{c.metaSpace}<span style="white-space: nowrap">{c.metaNote}</span></>}<br />{c.org}</p>
               <a href={`${base}/case/detail/${c.slug}/`}>{T.viewCase}</a>
             </div>
           </article>
