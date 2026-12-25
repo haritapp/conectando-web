@@ -316,7 +316,8 @@ const heroSizes = 'flyer' in c && c.flyer && imgW && imgH
           {c.scale && (
             <>
               <dt>イベント規模</dt>
-              <dd>{c.scale}</dd>
+              {/* 「（主催者発表）」が途中で折り返さないようにする */}
+              <dd>{c.scale.includes('（') ? c.scale.split(/(?=（)/).map(t => <span style="display: inline-block">{t}</span>) : c.scale}</dd>
             </>
           )}
           {c.venue && (
